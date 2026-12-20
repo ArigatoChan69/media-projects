@@ -1,0 +1,381 @@
+1
+00:00:01,000 --> 00:00:03,750
+Pernahkah anda terfikir,
+dari manakah datangnya
+
+2
+00:00:03,750 --> 00:00:07,283
+tenaga elektrik yang mengecas
+telefon anda setiap hari?
+
+3
+00:00:08,300 --> 00:00:11,217
+Bagaimana jika perjalanan
+itu sebenarnya bermula
+
+4
+00:00:11,217 --> 00:00:14,000
+hampir seratus lima puluh
+juta kilometer dari Bumi?
+
+5
+00:00:15,483 --> 00:00:18,200
+Di pusat Matahari,
+proses pelakuran nuklear
+
+6
+00:00:18,200 --> 00:00:21,567
+membebaskan tenaga dalam
+jumlah yang sangat besar.
+
+7
+00:00:22,033 --> 00:00:25,017
+Nukleus hidrogen bergabung
+untuk membentuk helium.
+
+8
+00:00:25,500 --> 00:00:29,350
+Sebahagian tenaga ini akhirnya
+dipancarkan sebagai cahaya.
+
+9
+00:00:29,833 --> 00:00:34,150
+Selepas menempuh perjalanan kira-kira
+lapan minit dan dua puluh saat,
+
+10
+00:00:34,150 --> 00:00:36,033
+cahaya matahari tiba di Bumi.
+
+11
+00:00:36,500 --> 00:00:39,517
+Di sinilah perjalanan
+tenaga solar kita bermula.
+
+12
+00:00:40,500 --> 00:00:45,500
+Sebelum cahaya matahari dapat dimanfaatkan,
+sebuah ladang solar perlu dibina.
+
+13
+00:00:45,983 --> 00:00:48,350
+Kerja bermula dengan pengukuran tapak,
+
+14
+00:00:48,350 --> 00:00:51,283
+penyediaan tanah
+dan pembinaan sistem saliran.
+
+15
+00:00:51,783 --> 00:00:55,767
+Cerucuk dipasang untuk menyokong
+struktur keluli dan rel aluminium.
+
+16
+00:00:56,267 --> 00:01:00,350
+Setiap panel disusun untuk menerima
+cahaya matahari sebanyak mungkin.
+
+17
+00:01:00,833 --> 00:01:03,467
+Sistem diuji sebelum mula beroperasi.
+
+18
+00:01:03,967 --> 00:01:07,317
+Dalam contoh ini, sebanyak
+lapan puluh ribu panel solar
+
+19
+00:01:07,317 --> 00:01:10,983
+dipasang dengan jumlah kapasiti
+hampir lima puluh megawatt puncak.
+
+20
+00:01:11,467 --> 00:01:14,500
+Kuasa sebenar berubah
+mengikut keadaan cuaca.
+
+21
+00:01:15,350 --> 00:01:18,217
+Di dalam setiap panel solar
+terdapat sel fotovolta
+
+22
+00:01:18,217 --> 00:01:21,700
+yang diperbuat daripada bahan
+semikonduktor seperti silikon.
+
+23
+00:01:22,067 --> 00:01:25,400
+Kaca melindungi sel
+dan membenarkan cahaya masuk.
+
+24
+00:01:25,750 --> 00:01:27,717
+Apabila cahaya matahari diserap,
+
+25
+00:01:27,717 --> 00:01:31,717
+tenaganya boleh membebaskan pembawa
+cas di dalam bahan tersebut.
+
+26
+00:01:32,083 --> 00:01:35,367
+Medan elektrik dalaman
+membantu memisahkan cas ini.
+
+27
+00:01:35,717 --> 00:01:39,617
+Apabila litar disambungkan,
+arus elektrik mula mengalir.
+
+28
+00:01:39,983 --> 00:01:44,650
+Arus yang dihasilkan ini dikenali
+sebagai arus terus, atau DC.
+
+29
+00:01:45,467 --> 00:01:49,450
+Panel solar disambungkan secara
+bersiri untuk meningkatkan voltan.
+
+30
+00:01:49,917 --> 00:01:53,467
+Sambungan selari pula
+meningkatkan arus yang tersedia.
+
+31
+00:01:53,933 --> 00:01:56,033
+Arus ini masih arus terus.
+
+32
+00:01:56,500 --> 00:01:58,433
+Di sinilah peranan inverter.
+
+33
+00:01:58,900 --> 00:02:03,267
+Inverter mencari titik kuasa maksimum
+apabila keamatan cahaya berubah.
+
+34
+00:02:03,733 --> 00:02:08,450
+Suis elektronik dan penapis menukarkan
+arus terus kepada arus ulang-alik.
+
+35
+00:02:08,917 --> 00:02:11,150
+Keluarannya diselaraskan dengan grid
+
+36
+00:02:11,150 --> 00:02:14,533
+elektrik yang beroperasi
+pada frekuensi lima puluh hertz.
+
+37
+00:02:15,400 --> 00:02:19,150
+Untuk penghantaran jarak jauh,
+voltan perlu ditingkatkan.
+
+38
+00:02:19,533 --> 00:02:24,267
+Transformer menggunakan prinsip aruhan
+elektromagnet untuk mengubah aras voltan.
+
+39
+00:02:24,667 --> 00:02:28,850
+Perubahan fluks magnet dalam teras
+mengaruh voltan pada gegelung sekunder.
+
+40
+00:02:29,250 --> 00:02:32,067
+Nisbah lilitan menentukan nisbah voltan.
+
+41
+00:02:32,467 --> 00:02:35,400
+Bagi jumlah kuasa
+dan faktor kuasa yang sama,
+
+42
+00:02:35,400 --> 00:02:38,650
+voltan lebih tinggi
+membolehkan arus dikurangkan.
+
+43
+00:02:39,033 --> 00:02:40,550
+Apabila arus berkurang,
+
+44
+00:02:40,550 --> 00:02:44,600
+kehilangan tenaga dalam kabel juga
+dapat dikurangkan dengan ketara.
+
+45
+00:02:45,417 --> 00:02:47,400
+Tenaga elektrik daripada ladang solar
+
+46
+00:02:47,400 --> 00:02:50,367
+kini disalurkan ke dalam
+rangkaian grid elektrik.
+
+47
+00:02:50,800 --> 00:02:54,267
+Pemutus litar boleh mengasingkan
+bahagian yang rosak.
+
+48
+00:02:54,683 --> 00:02:57,400
+Melalui talian penghantaran voltan tinggi,
+
+49
+00:02:57,400 --> 00:03:00,767
+tenaga boleh diagihkan
+merentasi kawasan yang luas.
+
+50
+00:03:01,183 --> 00:03:03,950
+Grid menggabungkan tenaga
+daripada pelbagai sumber
+
+51
+00:03:03,950 --> 00:03:06,033
+untuk memenuhi permintaan pengguna.
+
+52
+00:03:06,450 --> 00:03:09,900
+Bekalan ke rumah kita dikongsi
+melalui rangkaian ini.
+
+53
+00:03:10,333 --> 00:03:14,583
+Penjanaan dan permintaan perlu
+sentiasa berada dalam keadaan seimbang.
+
+54
+00:03:15,650 --> 00:03:20,567
+Berhampiran kawasan pengguna, pencawang
+menurunkan voltan secara berperingkat.
+
+55
+00:03:21,233 --> 00:03:24,550
+Tenaga kini memasuki
+rangkaian pengagihan tempatan.
+
+56
+00:03:25,200 --> 00:03:27,833
+Dalam contoh ini, voltan diturunkan kepada
+
+57
+00:03:27,833 --> 00:03:31,233
+tiga puluh tiga kilovolt,
+kemudian sebelas kilovolt.
+
+58
+00:03:31,883 --> 00:03:33,817
+Akhirnya, transformer pengagihan
+
+59
+00:03:33,817 --> 00:03:37,367
+menyediakan bekalan empat
+ratus volt antara dua fasa.
+
+60
+00:03:38,033 --> 00:03:39,417
+Antara fasa dan neutral,
+
+61
+00:03:39,417 --> 00:03:44,350
+bekalan sekitar dua ratus tiga puluh
+volt sesuai untuk kegunaan di rumah.
+
+62
+00:03:45,600 --> 00:03:48,583
+Sebelum digunakan,
+tenaga elektrik melalui meter
+
+63
+00:03:48,583 --> 00:03:51,817
+yang merekodkan penggunaan
+tenaga dalam kilowatt jam.
+
+64
+00:03:52,433 --> 00:03:56,450
+Kilowatt pula mengukur kuasa
+yang digunakan pada sesuatu ketika.
+
+65
+00:03:57,050 --> 00:04:01,433
+Bekalan kemudiannya diagihkan melalui
+papan agihan elektrik di dalam rumah.
+
+66
+00:04:02,033 --> 00:04:05,017
+Peranti perlindungan
+membantu mengurangkan risiko
+
+67
+00:04:05,017 --> 00:04:08,817
+akibat arus berlebihan,
+litar pintas dan kebocoran arus.
+
+68
+00:04:09,433 --> 00:04:14,400
+Dari sini, tenaga elektrik sampai
+ke soket yang kita gunakan setiap hari.
+
+69
+00:04:15,583 --> 00:04:17,817
+Soket membekalkan arus ulang-alik,
+
+70
+00:04:17,817 --> 00:04:21,150
+tetapi bateri memerlukan
+arus terus yang terkawal.
+
+71
+00:04:21,750 --> 00:04:25,033
+Pengecas menukarkannya kepada
+voltan yang lebih rendah.
+
+72
+00:04:25,617 --> 00:04:29,483
+Telefon dan pengecas bersetuju
+tentang tahap kuasa yang sesuai.
+
+73
+00:04:30,083 --> 00:04:31,900
+Litar pengecasan di dalam telefon
+
+74
+00:04:31,900 --> 00:04:35,767
+kemudian mengawal arus dan voltan
+yang diterima oleh bateri.
+
+75
+00:04:36,350 --> 00:04:40,367
+Semasa pengecasan, ion litium
+bergerak melalui elektrolit.
+
+76
+00:04:40,967 --> 00:04:44,417
+Tenaga elektrik akhirnya disimpan
+dalam bentuk tenaga kimia.
+
+77
+00:04:45,550 --> 00:04:48,750
+Daripada cahaya matahari,
+melalui ribuan panel,
+
+78
+00:04:48,750 --> 00:04:53,467
+transformer dan rangkaian elektrik,
+sehinggalah ke dalam genggaman kita.
+
+79
+00:04:54,000 --> 00:04:56,133
+Satu sambungan yang kecil.
+
+80
+00:04:56,683 --> 00:04:59,467
+Sebuah perjalanan tenaga yang luar biasa.
+

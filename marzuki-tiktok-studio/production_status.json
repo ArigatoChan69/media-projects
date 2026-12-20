@@ -1,0 +1,210 @@
+{
+  "phase": "Finished five private review masters and production records",
+  "completed": [
+    "Environment discovery",
+    "Public format check",
+    "Reference Short",
+    "Malay ASR track",
+    "Reference sampling and measurements",
+    "Full transcript review",
+    "19 candidate evaluations",
+    "Five edit lists",
+    "Face and scene tracking",
+    "Rough cuts",
+    "Caption review and grouping",
+    "HyperFrames motion layers",
+    "Styled frame inspections",
+    "Two-pass dialogue and original scores",
+    "1080p source and both references verified",
+    "Five final portrait MP4s",
+    "Five SRTs, five PNGs, five post metadata files",
+    "Full-file validation, sampled visual review and normal-speed decoder checks",
+    "ASR on final AAC and six listening review windows",
+    "Per-pixel cover extraction checks",
+    "Seven local skills created and structure validated",
+    "Production report, asset ledger, configuration and rebuild instructions"
+  ],
+  "pending": [],
+  "installed": [
+    "FFmpeg",
+    "yt-dlp",
+    "OpenCV",
+    "Faster Whisper",
+    "Pillow",
+    "SciPy",
+    "@hyperframes/core",
+    "GSAP",
+    "Puppeteer Core",
+    "PyAV",
+    "NumPy",
+    "CTranslate2",
+    "OpenCV Zoo YuNet",
+    "Detailed versions in requirements.lock and package-lock.json"
+  ],
+  "source": "1080p 30000/1001 Rec.709 VP9 / 48 kHz Opus MKV acquired and probed",
+  "transcription": "Full source captions + complete small INT8 independent pass. Large v3 turbo on selects with additional spot checks. Edited SRT sidecars ready.",
+  "selected_clips": [
+    "01_Malam_Paling_Sedih",
+    "02_Tak_Tahu_Siang_Atau_Malam",
+    "03_Cinta_Dua_Minggu_Sekali",
+    "04_Pengorbanan_Wan_Azizah",
+    "05_Perdana_Menteri_Datang_Dan_Pergi"
+  ],
+  "renders": {
+    "01_Malam_Paling_Sedih.mp4": {
+      "status": "complete",
+      "seconds": 41.4414,
+      "frames": 1242,
+      "sha256": "ff12df37d5b4d24d9d776ca8a7e55c25ac56f10c97c434a1a5357977436080eb"
+    },
+    "02_Tak_Tahu_Siang_Atau_Malam.mp4": {
+      "status": "complete",
+      "seconds": 40.974267,
+      "frames": 1228,
+      "sha256": "baa125730d6cb1eb4d957d3f77f79734b65b563d40ac741c205e1c4bbbadbd03"
+    },
+    "03_Cinta_Dua_Minggu_Sekali.mp4": {
+      "status": "complete",
+      "seconds": 39.272567,
+      "frames": 1177,
+      "sha256": "09ff4d1537be70ffc9844b78ae947c369cf336c1db99c60557bf5bb4011c1e4f"
+    },
+    "04_Pengorbanan_Wan_Azizah.mp4": {
+      "status": "complete",
+      "seconds": 41.108,
+      "frames": 1232,
+      "sha256": "1caaa5448857d0d8f5074b36971fb08829732fbe7278f556e075cc75093370f6"
+    },
+    "05_Perdana_Menteri_Datang_Dan_Pergi.mp4": {
+      "status": "complete",
+      "seconds": 40.707333,
+      "frames": 1220,
+      "sha256": "75f2f19af146b46486dfcb6c3657d5561961f50f107e35a273de307641d92401"
+    }
+  },
+  "validation": {
+    "01_Malam_Paling_Sedih.mp4": {
+      "passed": true,
+      "tests": {
+        "format": true,
+        "dimensions": true,
+        "video_codec": true,
+        "rate": true,
+        "rec709": true,
+        "audio": true,
+        "duration": true,
+        "drift": true,
+        "faststart": true,
+        "loudness": true,
+        "decoded": true,
+        "no_black_or_freeze": true,
+        "captions": true
+      },
+      "cues": 22,
+      "LUFS": -14.18,
+      "dbtp": -1.59
+    },
+    "02_Tak_Tahu_Siang_Atau_Malam.mp4": {
+      "passed": true,
+      "tests": {
+        "format": true,
+        "dimensions": true,
+        "video_codec": true,
+        "rate": true,
+        "rec709": true,
+        "audio": true,
+        "duration": true,
+        "drift": true,
+        "faststart": true,
+        "loudness": true,
+        "decoded": true,
+        "no_black_or_freeze": true,
+        "captions": true
+      },
+      "cues": 24,
+      "LUFS": -13.92,
+      "dbtp": -1.48
+    },
+    "03_Cinta_Dua_Minggu_Sekali.mp4": {
+      "passed": true,
+      "tests": {
+        "format": true,
+        "dimensions": true,
+        "video_codec": true,
+        "rate": true,
+        "rec709": true,
+        "audio": true,
+        "duration": true,
+        "drift": true,
+        "faststart": true,
+        "loudness": true,
+        "decoded": true,
+        "no_black_or_freeze": true,
+        "captions": true
+      },
+      "cues": 23,
+      "LUFS": -14.05,
+      "dbtp": -1.54
+    },
+    "04_Pengorbanan_Wan_Azizah.mp4": {
+      "passed": true,
+      "tests": {
+        "format": true,
+        "dimensions": true,
+        "video_codec": true,
+        "rate": true,
+        "rec709": true,
+        "audio": true,
+        "duration": true,
+        "drift": true,
+        "faststart": true,
+        "loudness": true,
+        "decoded": true,
+        "no_black_or_freeze": true,
+        "captions": true
+      },
+      "cues": 22,
+      "LUFS": -14.2,
+      "dbtp": -1.74
+    },
+    "05_Perdana_Menteri_Datang_Dan_Pergi.mp4": {
+      "passed": true,
+      "tests": {
+        "format": true,
+        "dimensions": true,
+        "video_codec": true,
+        "rate": true,
+        "rec709": true,
+        "audio": true,
+        "duration": true,
+        "drift": true,
+        "faststart": true,
+        "loudness": true,
+        "decoded": true,
+        "no_black_or_freeze": true,
+        "captions": true
+      },
+      "cues": 18,
+      "LUFS": -14.17,
+      "dbtp": -1.75
+    }
+  },
+  "recoverable_errors": [
+    "Reference captions rate-limited. Both reference videos available.",
+    "Early Whisper processes terminated. Resumed from cached five-minute blocks in local transient unit.",
+    "Fixed fractional-rate timing on HTML caption layer before compositing.",
+    "Completed missing AVC transfer and primary tags in a lossless remux. Final files verified."
+  ],
+  "owner_review_before_posting": [
+    "Check six passages and subjective mix by ear. See reports/listening_notes.md.",
+    "Confirm source republication rights. Nothing was published."
+  ],
+  "source_media": {
+    "livestream": "4586.448000",
+    "short": "50.888000",
+    "workflow": "1162.268000"
+  },
+  "source_media_duration_unit": "seconds",
+  "review_method": "Full technical decode, objective normal-speed read, speech recognition, correlation and sampled image review. No human listening or real-time visual pass.",
+  "updated_utc": "2026-12-17T08:15:32+00:00"
+}

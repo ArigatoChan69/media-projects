@@ -1,0 +1,59 @@
+id,frame_in,exclusive_out,seconds,ms,en
+01_00,60,437,6.2688,"Pernahkah anda terfikir, dari manakah datangnya tenaga elektrik yang mengecas telefon anda setiap hari?",Have you ever wondered where the electricity that charges your phone each day comes from?
+01_01,498,840,5.6895,Bagaimana jika perjalanan itu sebenarnya bermula hampir seratus lima puluh juta kilometer dari Bumi?,What if that journey actually begins almost 150 million kilometres from Earth?
+02_00,929,1294,6.0695,"Di pusat Matahari, proses pelakuran nuklear membebaskan tenaga dalam jumlah yang sangat besar.","Deep inside the Sun, nuclear fusion releases vast amounts of energy."
+02_01,1322,1501,2.9725,Nukleus hidrogen bergabung untuk membentuk helium.,Hydrogen nuclei fuse to form helium.
+02_02,1530,1761,3.8449,Sebahagian tenaga ini akhirnya dipancarkan sebagai cahaya.,Some of this energy is eventually radiated as light.
+02_03,1790,2162,6.1862,"Selepas menempuh perjalanan kira-kira lapan minit dan dua puluh saat, cahaya matahari tiba di Bumi.","After travelling for about eight minutes and twenty seconds, sunlight reaches Earth."
+02_04,2190,2371,3.0153,Di sinilah perjalanan tenaga solar kita bermula.,This is where our solar energy story begins.
+03_00,2430,2730,4.9941,"Sebelum cahaya matahari dapat dimanfaatkan, sebuah ladang solar perlu dibina.","To harness sunlight at this scale, we first need a solar farm."
+03_01,2759,3077,5.2948,"Kerja bermula dengan pengukuran tapak, penyediaan tanah dan pembinaan sistem saliran.","Work begins with a site survey, ground preparation and drainage."
+03_02,3107,3346,3.9704,Cerucuk dipasang untuk menyokong struktur keluli dan rel aluminium.,Piles support steel frames and aluminium rails.
+03_03,3376,3621,4.075,Setiap panel disusun untuk menerima cahaya matahari sebanyak mungkin.,Each panel is arranged to capture as much sunlight as possible.
+03_04,3650,3808,2.6205,Sistem diuji sebelum mula beroperasi.,The system is tested before it goes into service.
+03_05,3838,4259,7.0045,"Dalam contoh ini, sebanyak lapan puluh ribu panel solar dipasang dengan jumlah kapasiti hampir lima puluh megawatt puncak.","In this example, eighty thousand solar panels have a combined peak capacity of almost fifty megawatts."
+03_06,4288,4470,3.0279,Kuasa sebenar berubah mengikut keadaan cuaca.,Actual output varies with the weather.
+04_00,4521,4902,6.3462,Di dalam setiap panel solar terdapat sel fotovolta yang diperbuat daripada bahan semikonduktor seperti silikon.,Inside each panel are photovoltaic cells made of a semiconductor such as silicon.
+04_01,4924,5124,3.3192,Kaca melindungi sel dan membenarkan cahaya masuk.,Glass protects the cells and lets light in.
+04_02,5145,5503,5.9634,"Apabila cahaya matahari diserap, tenaganya boleh membebaskan pembawa cas di dalam bahan tersebut.","When sunlight is absorbed, its energy can free charge carriers within the material."
+04_03,5525,5722,3.2823,Medan elektrik dalaman membantu memisahkan cas ini.,An internal electric field helps separate these charges.
+04_04,5743,5977,3.8958,"Apabila litar disambungkan, arus elektrik mula mengalir.","When the circuit is closed, current begins to flow."
+04_05,5999,6279,4.6617,"Arus yang dihasilkan ini dikenali sebagai arus terus, atau DC.","This is known as direct current, or DC."
+05_00,6328,6567,3.9732,Panel solar disambungkan secara bersiri untuk meningkatkan voltan.,Solar panels are connected in series to increase voltage.
+05_01,6595,6808,3.5394,Sambungan selari pula meningkatkan arus yang tersedia.,A parallel connection increases the available current.
+05_02,6836,6962,2.0945,Arus ini masih arus terus.,The current is still DC.
+05_03,6990,7106,1.9201,Di sinilah peranan inverter.,This is where the inverter comes in.
+05_04,7134,7396,4.3605,Inverter mencari titik kuasa maksimum apabila keamatan cahaya berubah.,It tracks the maximum power point as sunlight changes.
+05_05,7424,7707,4.711,Suis elektronik dan penapis menukarkan arus terus kepada arus ulang-alik.,Electronic switches and filters convert direct current into alternating current.
+05_06,7735,8072,5.6125,Keluarannya diselaraskan dengan grid elektrik yang beroperasi pada frekuensi lima puluh hertz.,"Its output is synchronised with the grid, which operates at fifty hertz."
+06_00,8124,8349,3.7379,"Untuk penghantaran jarak jauh, voltan perlu ditingkatkan.","For long-distance transmission, the voltage must rise."
+06_01,8372,8656,4.7327,Transformer menggunakan prinsip aruhan elektromagnet untuk mengubah aras voltan.,A transformer uses electromagnetic induction to change voltage levels.
+06_02,8680,8931,4.1798,Perubahan fluks magnet dalam teras mengaruh voltan pada gegelung sekunder.,Changing magnetic flux in the core induces a voltage in the secondary winding.
+06_03,8955,9124,2.8117,Nisbah lilitan menentukan nisbah voltan.,The turns ratio determines the voltage ratio.
+06_04,9148,9519,6.1832,"Bagi jumlah kuasa dan faktor kuasa yang sama, voltan lebih tinggi membolehkan arus dikurangkan.","At the same power and power factor, higher voltage allows lower current."
+06_05,9542,9876,5.5619,"Apabila arus berkurang, kehilangan tenaga dalam kabel juga dapat dikurangkan dengan ketara.",This greatly reduces the energy lost in the cables.
+07_00,9925,10222,4.9352,Tenaga elektrik daripada ladang solar kini disalurkan ke dalam rangkaian grid elektrik.,Electricity from the solar farm now feeds into the grid.
+07_01,10248,10456,3.4528,Pemutus litar boleh mengasingkan bahagian yang rosak.,Circuit breakers can isolate faulty sections.
+07_02,10481,10846,6.0685,"Melalui talian penghantaran voltan tinggi, tenaga boleh diagihkan merentasi kawasan yang luas.",High-voltage transmission lines carry energy across large areas.
+07_03,10871,11162,4.836,Grid menggabungkan tenaga daripada pelbagai sumber untuk memenuhi permintaan pengguna.,The grid combines energy from different sources to meet demand.
+07_04,11187,11394,3.4377,Bekalan ke rumah kita dikongsi melalui rangkaian ini.,Our homes draw from this shared network.
+07_05,11420,11675,4.2436,Penjanaan dan permintaan perlu sentiasa berada dalam keadaan seimbang.,Generation and demand must stay in balance.
+08_00,11739,12034,4.9015,"Berhampiran kawasan pengguna, pencawang menurunkan voltan secara berperingkat.","Near consumers, substations lower the voltage in stages."
+08_01,12074,12273,3.3043,Tenaga kini memasuki rangkaian pengagihan tempatan.,Power now enters the local distribution network.
+08_02,12312,12674,6.0283,"Dalam contoh ini, voltan diturunkan kepada tiga puluh tiga kilovolt, kemudian sebelas kilovolt.","In our example, the voltage drops to thirty-three kilovolts, then eleven kilovolts."
+08_03,12713,13042,5.4815,"Akhirnya, transformer pengagihan menyediakan bekalan empat ratus volt antara dua fasa.","Finally, the distribution transformer provides four hundred volts between two phases."
+08_04,13082,13461,6.3138,"Antara fasa dan neutral, bekalan sekitar dua ratus tiga puluh volt sesuai untuk kegunaan di rumah.","Between phase and neutral, about two hundred and thirty volts are available for household use."
+09_00,13536,13909,6.2064,"Sebelum digunakan, tenaga elektrik melalui meter yang merekodkan penggunaan tenaga dalam kilowatt jam.",The meter records how much electrical energy we use in kilowatt-hours.
+09_01,13946,14187,4.014,Kilowatt pula mengukur kuasa yang digunakan pada sesuatu ketika.,Kilowatts measure the power being used at any given moment.
+09_02,14223,14486,4.377,Bekalan kemudiannya diagihkan melalui papan agihan elektrik di dalam rumah.,The supply is then divided among circuits at the household distribution board.
+09_03,14522,14929,6.7821,"Peranti perlindungan membantu mengurangkan risiko akibat arus berlebihan, litar pintas dan kebocoran arus.","Protective devices help reduce the risks of overcurrent, short circuits and current leakage."
+09_04,14966,15264,4.963,"Dari sini, tenaga elektrik sampai ke soket yang kita gunakan setiap hari.","From here, electricity reaches the sockets we use every day."
+10_00,15335,15669,5.5585,"Soket membekalkan arus ulang-alik, tetapi bateri memerlukan arus terus yang terkawal.","The socket supplies AC, but the battery needs regulated DC."
+10_01,15705,15902,3.2777,Pengecas menukarkannya kepada voltan yang lebih rendah.,The charger converts it to a lower voltage.
+10_02,15937,16169,3.8537,Telefon dan pengecas bersetuju tentang tahap kuasa yang sesuai.,The phone and charger agree on a suitable power level.
+10_03,16205,16546,5.671,Litar pengecasan di dalam telefon kemudian mengawal arus dan voltan yang diterima oleh bateri.,Charging circuitry inside the phone then regulates the current and voltage supplied to the battery.
+10_04,16581,16822,4.0117,"Semasa pengecasan, ion litium bergerak melalui elektrolit.","As the battery charges, lithium ions move through the electrolyte."
+10_05,16858,17065,3.4462,Tenaga elektrik akhirnya disimpan dalam bentuk tenaga kimia.,Electrical energy is stored as chemical energy.
+11_00,17133,17608,7.9023,"Daripada cahaya matahari, melalui ribuan panel, transformer dan rangkaian elektrik, sehinggalah ke dalam genggaman kita.","From sunlight, through thousands of panels, transformers and power lines, right into our hands."
+11_01,17640,17768,2.1195,Satu sambungan yang kecil.,One small connection.
+11_02,17801,17968,2.7821,Sebuah perjalanan tenaga yang luar biasa.,An extraordinary journey of energy.

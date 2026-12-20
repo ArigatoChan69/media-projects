@@ -1,0 +1,1 @@
+{"name":"marzuki-tiktok-studio","private":true,"type":"module","dependencies":{"@hyperframes/core":"0.10.46","gsap":"3.15.1","puppeteer-core":"24.43.1"}}

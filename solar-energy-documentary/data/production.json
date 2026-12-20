@@ -1,0 +1,7 @@
+{
+ "format": "UHD",
+ "width": 3840, "height": 2160, "fps": 60, "frames": 18000,
+ "render": {"engine":"CYCLES","samples":64,"denoise":true,"color":"AgX"},
+ "audio":{"rate":48000,"channels":2},
+ "status":"configuration only"
+}

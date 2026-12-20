@@ -1,0 +1,82 @@
+[
+  {
+    "frame": 0,
+    "source": 44380,
+    "camera": 44296,
+    "centre": 713,
+    "zoom": 1,
+    "caption_y": 1400
+  },
+  {
+    "frame": 15,
+    "source": 44395,
+    "camera": 44395,
+    "centre": 1060,
+    "zoom": 1.02,
+    "caption_y": 1220
+  },
+  {
+    "frame": 102,
+    "source": 44482,
+    "camera": 44482,
+    "centre": 1000,
+    "zoom": 1.03,
+    "caption_y": 1220
+  },
+  {
+    "frame": 129,
+    "source": 44509,
+    "camera": 44509,
+    "centre": 1062,
+    "zoom": 1.05,
+    "caption_y": 1220
+  },
+  {
+    "frame": 213,
+    "source": 44593,
+    "camera": 44593,
+    "centre": 1144,
+    "zoom": 1,
+    "caption_y": 1370
+  },
+  {
+    "frame": 448,
+    "source": 44828,
+    "camera": 44828,
+    "centre": 1030,
+    "zoom": 1.015,
+    "caption_y": 1215
+  },
+  {
+    "frame": 773,
+    "source": 45153,
+    "camera": 45153,
+    "centre": 737,
+    "zoom": 1,
+    "caption_y": 1430
+  },
+  {
+    "frame": 823,
+    "source": 45203,
+    "camera": 45203,
+    "centre": 1027,
+    "zoom": 1.055,
+    "caption_y": 1215
+  },
+  {
+    "frame": 968,
+    "source": 45348,
+    "camera": 45348,
+    "centre": 1220,
+    "zoom": 1,
+    "caption_y": 1385
+  },
+  {
+    "frame": 1173,
+    "source": 45553,
+    "camera": 45553,
+    "centre": 1012,
+    "zoom": 1.035,
+    "caption_y": 1215
+  }
+]

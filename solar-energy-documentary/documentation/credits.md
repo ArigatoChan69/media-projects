@@ -1,0 +1,9 @@
+# Assets and tools
+
+The original brief and base Malay script came from the commissioning user. The revised script, English translation, scene models, drawings, procedural solar surface, score and sound design were made for this edition.
+
+- Lighting uses [Kloppenheim 03 Pure Sky](https://polyhaven.com/a/kloppenheim_03_puresky). The desk uses [Wood Table 001](https://polyhaven.com/a/wood_table_001). Both are [CC0 Poly Haven assets](https://polyhaven.com/).
+- The globe uses the [Earth colour map](https://github.com/mrdoob/three.js/blob/dev/examples/textures/planets/earth_atmos_2048.jpg) and [cloud alpha texture](https://github.com/mrdoob/three.js/blob/dev/examples/textures/planets/earth_clouds_1024.png) distributed in the Three.js examples. The [repository license](licenses/Three.txt) is included. See [NASA Earth Observatory Blue Marble](https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/) for the underlying global imagery tradition. No NASA endorsement is implied. Check separate texture provenance before redistribution outside the project.
+- Typography uses Inter and DejaVu Sans Mono. The included notices are [Inter](licenses/Inter.txt) and [DejaVu](licenses/DejaVu.txt). Install the fonts for exact rerenders.
+- Malaysian Malay synthetic speech was generated using ms-MY-YasminNeural. Generation used only the Malay narration text. Existing voice files allow offline editing. Confirm permitted distribution for the chosen use before public release.
+- The opening title uses [HyperFrames compositions](https://hyperframes.heygen.com/concepts/compositions) with GSAP. The timeline tables use [Motion easing](https://motion.dev/docs/easing-functions). External packages are installed with their own terms via the lock files. The Blender procedure uses [Instance on Points](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/instances/instance_on_points.html).

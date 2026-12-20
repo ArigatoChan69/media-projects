@@ -1,0 +1,326 @@
+1
+00:00:01,000 --> 00:00:04,300
+Have you ever wondered
+where the electricity
+
+2
+00:00:04,300 --> 00:00:07,283
+that charges your phone
+each day comes from?
+
+3
+00:00:08,300 --> 00:00:14,000
+What if that journey actually begins
+almost 150 million kilometres from Earth?
+
+4
+00:00:15,483 --> 00:00:21,567
+Deep inside the Sun, nuclear fusion
+releases vast amounts of energy.
+
+5
+00:00:22,033 --> 00:00:25,017
+Hydrogen nuclei fuse to form helium.
+
+6
+00:00:25,500 --> 00:00:29,350
+Some of this energy is
+eventually radiated as light.
+
+7
+00:00:29,833 --> 00:00:32,700
+After travelling for about eight minutes
+
+8
+00:00:32,700 --> 00:00:36,033
+and twenty seconds,
+sunlight reaches Earth.
+
+9
+00:00:36,500 --> 00:00:39,517
+This is where our solar
+energy story begins.
+
+10
+00:00:40,500 --> 00:00:45,500
+To harness sunlight at this scale,
+we first need a solar farm.
+
+11
+00:00:45,983 --> 00:00:51,283
+Work begins with a site survey,
+ground preparation and drainage.
+
+12
+00:00:51,783 --> 00:00:55,767
+Piles support steel frames
+and aluminium rails.
+
+13
+00:00:56,267 --> 00:01:00,350
+Each panel is arranged to capture
+as much sunlight as possible.
+
+14
+00:01:00,833 --> 00:01:03,467
+The system is tested before
+it goes into service.
+
+15
+00:01:03,967 --> 00:01:07,333
+In this example, eighty
+thousand solar panels have
+
+16
+00:01:07,333 --> 00:01:10,983
+a combined peak capacity
+of almost fifty megawatts.
+
+17
+00:01:11,467 --> 00:01:14,500
+Actual output varies with the weather.
+
+18
+00:01:15,350 --> 00:01:21,700
+Inside each panel are photovoltaic cells
+made of a semiconductor such as silicon.
+
+19
+00:01:22,067 --> 00:01:25,400
+Glass protects the cells
+and lets light in.
+
+20
+00:01:25,750 --> 00:01:28,617
+When sunlight is absorbed, its energy can
+
+21
+00:01:28,617 --> 00:01:31,717
+free charge carriers within the material.
+
+22
+00:01:32,083 --> 00:01:35,367
+An internal electric field
+helps separate these charges.
+
+23
+00:01:35,717 --> 00:01:39,617
+When the circuit is closed,
+current begins to flow.
+
+24
+00:01:39,983 --> 00:01:44,650
+This is known as direct current, or DC.
+
+25
+00:01:45,467 --> 00:01:49,450
+Solar panels are connected in
+series to increase voltage.
+
+26
+00:01:49,917 --> 00:01:53,467
+A parallel connection increases
+the available current.
+
+27
+00:01:53,933 --> 00:01:56,033
+The current is still DC.
+
+28
+00:01:56,500 --> 00:01:58,433
+This is where the inverter comes in.
+
+29
+00:01:58,900 --> 00:02:03,267
+It tracks the maximum power
+point as sunlight changes.
+
+30
+00:02:03,733 --> 00:02:08,450
+Electronic switches and filters convert
+direct current into alternating current.
+
+31
+00:02:08,917 --> 00:02:14,533
+Its output is synchronised with the grid,
+which operates at fifty hertz.
+
+32
+00:02:15,400 --> 00:02:19,150
+For long-distance transmission,
+the voltage must rise.
+
+33
+00:02:19,533 --> 00:02:24,267
+A transformer uses electromagnetic
+induction to change voltage levels.
+
+34
+00:02:24,667 --> 00:02:28,850
+Changing magnetic flux in the core induces
+a voltage in the secondary winding.
+
+35
+00:02:29,250 --> 00:02:32,067
+The turns ratio determines
+the voltage ratio.
+
+36
+00:02:32,467 --> 00:02:38,650
+At the same power and power factor,
+higher voltage allows lower current.
+
+37
+00:02:39,033 --> 00:02:44,600
+This greatly reduces
+the energy lost in the cables.
+
+38
+00:02:45,417 --> 00:02:50,367
+Electricity from the solar
+farm now feeds into the grid.
+
+39
+00:02:50,800 --> 00:02:54,267
+Circuit breakers can
+isolate faulty sections.
+
+40
+00:02:54,683 --> 00:03:00,767
+High-voltage transmission lines
+carry energy across large areas.
+
+41
+00:03:01,183 --> 00:03:06,033
+The grid combines energy from
+different sources to meet demand.
+
+42
+00:03:06,450 --> 00:03:09,900
+Our homes draw from this shared network.
+
+43
+00:03:10,333 --> 00:03:14,583
+Generation and demand
+must stay in balance.
+
+44
+00:03:15,650 --> 00:03:20,567
+Near consumers, substations
+lower the voltage in stages.
+
+45
+00:03:21,233 --> 00:03:24,550
+Power now enters the local
+distribution network.
+
+46
+00:03:25,200 --> 00:03:27,833
+In our example, the voltage drops to
+
+47
+00:03:27,833 --> 00:03:31,233
+thirty-three kilovolts,
+then eleven kilovolts.
+
+48
+00:03:31,883 --> 00:03:34,833
+Finally, the distribution
+transformer provides
+
+49
+00:03:34,833 --> 00:03:37,367
+four hundred volts between two phases.
+
+50
+00:03:38,033 --> 00:03:41,383
+Between phase and neutral,
+about two hundred and
+
+51
+00:03:41,383 --> 00:03:44,350
+thirty volts are available
+for household use.
+
+52
+00:03:45,600 --> 00:03:51,817
+The meter records how much electrical
+energy we use in kilowatt-hours.
+
+53
+00:03:52,433 --> 00:03:56,450
+Kilowatts measure the power
+being used at any given moment.
+
+54
+00:03:57,050 --> 00:04:01,433
+The supply is then divided among circuits
+at the household distribution board.
+
+55
+00:04:02,033 --> 00:04:06,167
+Protective devices help reduce
+the risks of overcurrent,
+
+56
+00:04:06,167 --> 00:04:08,817
+short circuits and current leakage.
+
+57
+00:04:09,433 --> 00:04:14,400
+From here, electricity reaches
+the sockets we use every day.
+
+58
+00:04:15,583 --> 00:04:21,150
+The socket supplies AC,
+but the battery needs regulated DC.
+
+59
+00:04:21,750 --> 00:04:25,033
+The charger converts
+it to a lower voltage.
+
+60
+00:04:25,617 --> 00:04:29,483
+The phone and charger agree
+on a suitable power level.
+
+61
+00:04:30,083 --> 00:04:32,833
+Charging circuitry inside
+the phone then regulates
+
+62
+00:04:32,833 --> 00:04:35,767
+the current and voltage
+supplied to the battery.
+
+63
+00:04:36,350 --> 00:04:40,367
+As the battery charges, lithium
+ions move through the electrolyte.
+
+64
+00:04:40,967 --> 00:04:44,417
+Electrical energy is
+stored as chemical energy.
+
+65
+00:04:45,550 --> 00:04:49,067
+From sunlight,
+through thousands of panels,
+
+66
+00:04:49,067 --> 00:04:53,467
+transformers and power lines,
+right into our hands.
+
+67
+00:04:54,000 --> 00:04:56,133
+One small connection.
+
+68
+00:04:56,683 --> 00:04:59,467
+An extraordinary journey of energy.
+

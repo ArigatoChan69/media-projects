@@ -1,0 +1,878 @@
+{
+  "delivery": [
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "frames": 18000,
+  "production": [
+    3840,
+    2160
+  ],
+  "scenes": [
+    {
+      "duration": 15,
+      "first": 0,
+      "frames": 900,
+      "id": 1,
+      "lines": [
+        {
+          "en": "Have you ever wondered where the electricity that charges your phone each day comes from?",
+          "end": 153933,
+          "frame": 60,
+          "id": "01_00",
+          "length": 377,
+          "ms": "Pernahkah anda terfikir, dari manakah datangnya tenaga elektrik yang mengecas telefon anda setiap hari?",
+          "sec": 6.268833333333333,
+          "trim": 3481
+        },
+        {
+          "en": "What if that journey actually begins almost 150 million kilometres from Earth?",
+          "end": 140161,
+          "frame": 498,
+          "id": "01_01",
+          "length": 342,
+          "ms": "Bagaimana jika perjalanan itu sebenarnya bermula hampir seratus lima puluh juta kilometer dari Bumi?",
+          "sec": 5.689541666666667,
+          "trim": 3612
+        }
+      ],
+      "start": 0,
+      "title": "Di hujung kabel"
+    },
+    {
+      "duration": 25,
+      "first": 900,
+      "frames": 1500,
+      "id": 2,
+      "lines": [
+        {
+          "en": "Deep inside the Sun, nuclear fusion releases vast amounts of energy.",
+          "end": 149367,
+          "frame": 929,
+          "id": "02_00",
+          "length": 365,
+          "ms": "Di pusat Matahari, proses pelakuran nuklear membebaskan tenaga dalam jumlah yang sangat besar.",
+          "sec": 6.069458333333333,
+          "trim": 3700
+        },
+        {
+          "en": "Hydrogen nuclei fuse to form helium.",
+          "end": 74855,
+          "frame": 1322,
+          "id": "02_01",
+          "length": 179,
+          "ms": "Nukleus hidrogen bergabung untuk membentuk helium.",
+          "sec": 2.9725,
+          "trim": 3515
+        },
+        {
+          "en": "Some of this energy is eventually radiated as light.",
+          "end": 96072,
+          "frame": 1530,
+          "id": "02_02",
+          "length": 231,
+          "ms": "Sebahagian tenaga ini akhirnya dipancarkan sebagai cahaya.",
+          "sec": 3.844875,
+          "trim": 3795
+        },
+        {
+          "en": "After travelling for about eight minutes and twenty seconds, sunlight reaches Earth.",
+          "end": 152047,
+          "frame": 1790,
+          "id": "02_03",
+          "length": 372,
+          "ms": "Selepas menempuh perjalanan kira-kira lapan minit dan dua puluh saat, cahaya matahari tiba di Bumi.",
+          "sec": 6.186166666666667,
+          "trim": 3579
+        },
+        {
+          "en": "This is where our solar energy story begins.",
+          "end": 75973,
+          "frame": 2190,
+          "id": "02_04",
+          "length": 181,
+          "ms": "Di sinilah perjalanan tenaga solar kita bermula.",
+          "sec": 3.0153333333333334,
+          "trim": 3605
+        }
+      ],
+      "start": 15,
+      "title": "Asal cahaya"
+    },
+    {
+      "duration": 35,
+      "first": 2400,
+      "frames": 2100,
+      "id": 3,
+      "lines": [
+        {
+          "en": "To harness sunlight at this scale, we first need a solar farm.",
+          "end": 123435,
+          "frame": 2430,
+          "id": "03_00",
+          "length": 300,
+          "ms": "Sebelum cahaya matahari dapat dimanfaatkan, sebuah ladang solar perlu dibina.",
+          "sec": 4.994125,
+          "trim": 3576
+        },
+        {
+          "en": "Work begins with a site survey, ground preparation and drainage.",
+          "end": 130499,
+          "frame": 2759,
+          "id": "03_01",
+          "length": 318,
+          "ms": "Kerja bermula dengan pengukuran tapak, penyediaan tanah dan pembinaan sistem saliran.",
+          "sec": 5.294833333333333,
+          "trim": 3423
+        },
+        {
+          "en": "Piles support steel frames and aluminium rails.",
+          "end": 98792,
+          "frame": 3107,
+          "id": "03_02",
+          "length": 239,
+          "ms": "Cerucuk dipasang untuk menyokong struktur keluli dan rel aluminium.",
+          "sec": 3.970375,
+          "trim": 3503
+        },
+        {
+          "en": "Each panel is arranged to capture as much sunlight as possible.",
+          "end": 101425,
+          "frame": 3376,
+          "id": "03_03",
+          "length": 245,
+          "ms": "Setiap panel disusun untuk menerima cahaya matahari sebanyak mungkin.",
+          "sec": 4.074958333333333,
+          "trim": 3626
+        },
+        {
+          "en": "The system is tested before it goes into service.",
+          "end": 65601,
+          "frame": 3650,
+          "id": "03_04",
+          "length": 158,
+          "ms": "Sistem diuji sebelum mula beroperasi.",
+          "sec": 2.6205416666666665,
+          "trim": 2708
+        },
+        {
+          "en": "In this example, eighty thousand solar panels have a combined peak capacity of almost fifty megawatts.",
+          "end": 171632,
+          "frame": 3838,
+          "id": "03_05",
+          "length": 421,
+          "ms": "Dalam contoh ini, sebanyak lapan puluh ribu panel solar dipasang dengan jumlah kapasiti hampir lima puluh megawatt puncak.",
+          "sec": 7.0045,
+          "trim": 3524
+        },
+        {
+          "en": "Actual output varies with the weather.",
+          "end": 76204,
+          "frame": 4288,
+          "id": "03_06",
+          "length": 182,
+          "ms": "Kuasa sebenar berubah mengikut keadaan cuaca.",
+          "sec": 3.027875,
+          "trim": 3535
+        }
+      ],
+      "start": 40,
+      "title": "Membina ladang solar"
+    },
+    {
+      "duration": 30,
+      "first": 4500,
+      "frames": 1800,
+      "id": 4,
+      "lines": [
+        {
+          "en": "Inside each panel are photovoltaic cells made of a semiconductor such as silicon.",
+          "end": 155923,
+          "frame": 4521,
+          "id": "04_00",
+          "length": 381,
+          "ms": "Di dalam setiap panel solar terdapat sel fotovolta yang diperbuat daripada bahan semikonduktor seperti silikon.",
+          "sec": 6.346208333333333,
+          "trim": 3614
+        },
+        {
+          "en": "Glass protects the cells and lets light in.",
+          "end": 83194,
+          "frame": 4924,
+          "id": "04_01",
+          "length": 200,
+          "ms": "Kaca melindungi sel dan membenarkan cahaya masuk.",
+          "sec": 3.3192083333333335,
+          "trim": 3533
+        },
+        {
+          "en": "When sunlight is absorbed, its energy can free charge carriers within the material.",
+          "end": 146830,
+          "frame": 5145,
+          "id": "04_02",
+          "length": 358,
+          "ms": "Apabila cahaya matahari diserap, tenaganya boleh membebaskan pembawa cas di dalam bahan tersebut.",
+          "sec": 5.963375,
+          "trim": 3709
+        },
+        {
+          "en": "An internal electric field helps separate these charges.",
+          "end": 82263,
+          "frame": 5525,
+          "id": "04_03",
+          "length": 197,
+          "ms": "Medan elektrik dalaman membantu memisahkan cas ini.",
+          "sec": 3.2822916666666666,
+          "trim": 3488
+        },
+        {
+          "en": "When the circuit is closed, current begins to flow.",
+          "end": 97187,
+          "frame": 5743,
+          "id": "04_04",
+          "length": 234,
+          "ms": "Apabila litar disambungkan, arus elektrik mula mengalir.",
+          "sec": 3.89575,
+          "trim": 3689
+        },
+        {
+          "en": "This is known as direct current, or DC.",
+          "end": 115481,
+          "frame": 5999,
+          "id": "04_05",
+          "length": 280,
+          "ms": "Arus yang dihasilkan ini dikenali sebagai arus terus, atau DC.",
+          "sec": 4.661666666666667,
+          "trim": 3601
+        }
+      ],
+      "start": 75,
+      "title": "Kesan fotovolta"
+    },
+    {
+      "duration": 30,
+      "first": 6300,
+      "frames": 1800,
+      "id": 5,
+      "lines": [
+        {
+          "en": "Solar panels are connected in series to increase voltage.",
+          "end": 98787,
+          "frame": 6328,
+          "id": "05_00",
+          "length": 239,
+          "ms": "Panel solar disambungkan secara bersiri untuk meningkatkan voltan.",
+          "sec": 3.9731666666666663,
+          "trim": 3431
+        },
+        {
+          "en": "A parallel connection increases the available current.",
+          "end": 88630,
+          "frame": 6595,
+          "id": "05_01",
+          "length": 213,
+          "ms": "Sambungan selari pula meningkatkan arus yang tersedia.",
+          "sec": 3.539416666666667,
+          "trim": 3684
+        },
+        {
+          "en": "The current is still DC.",
+          "end": 53967,
+          "frame": 6836,
+          "id": "05_02",
+          "length": 126,
+          "ms": "Arus ini masih arus terus.",
+          "sec": 2.0944583333333333,
+          "trim": 3700
+        },
+        {
+          "en": "This is where the inverter comes in.",
+          "end": 49673,
+          "frame": 6990,
+          "id": "05_03",
+          "length": 116,
+          "ms": "Di sinilah peranan inverter.",
+          "sec": 1.9200833333333336,
+          "trim": 3591
+        },
+        {
+          "en": "It tracks the maximum power point as sunlight changes.",
+          "end": 108436,
+          "frame": 7134,
+          "id": "05_04",
+          "length": 262,
+          "ms": "Inverter mencari titik kuasa maksimum apabila keamatan cahaya berubah.",
+          "sec": 4.360458333333334,
+          "trim": 3785
+        },
+        {
+          "en": "Electronic switches and filters convert direct current into alternating current.",
+          "end": 116637,
+          "frame": 7424,
+          "id": "05_05",
+          "length": 283,
+          "ms": "Suis elektronik dan penapis menukarkan arus terus kepada arus ulang-alik.",
+          "sec": 4.710958333333333,
+          "trim": 3574
+        },
+        {
+          "en": "Its output is synchronised with the grid, which operates at fifty hertz.",
+          "end": 138340,
+          "frame": 7735,
+          "id": "05_06",
+          "length": 337,
+          "ms": "Keluarannya diselaraskan dengan grid elektrik yang beroperasi pada frekuensi lima puluh hertz.",
+          "sec": 5.612541666666667,
+          "trim": 3639
+        }
+      ],
+      "start": 105,
+      "title": "Daripada DC kepada AC"
+    },
+    {
+      "duration": 30,
+      "first": 8100,
+      "frames": 1800,
+      "id": 6,
+      "lines": [
+        {
+          "en": "For long-distance transmission, the voltage must rise.",
+          "end": 93383,
+          "frame": 8124,
+          "id": "06_00",
+          "length": 225,
+          "ms": "Untuk penghantaran jarak jauh, voltan perlu ditingkatkan.",
+          "sec": 3.737875,
+          "trim": 3674
+        },
+        {
+          "en": "A transformer uses electromagnetic induction to change voltage levels.",
+          "end": 117147,
+          "frame": 8372,
+          "id": "06_01",
+          "length": 284,
+          "ms": "Transformer menggunakan prinsip aruhan elektromagnet untuk mengubah aras voltan.",
+          "sec": 4.732708333333333,
+          "trim": 3562
+        },
+        {
+          "en": "Changing magnetic flux in the core induces a voltage in the secondary winding.",
+          "end": 103818,
+          "frame": 8680,
+          "id": "06_02",
+          "length": 251,
+          "ms": "Perubahan fluks magnet dalam teras mengaruh voltan pada gegelung sekunder.",
+          "sec": 4.179791666666667,
+          "trim": 3503
+        },
+        {
+          "en": "The turns ratio determines the voltage ratio.",
+          "end": 71035,
+          "frame": 8955,
+          "id": "06_03",
+          "length": 169,
+          "ms": "Nisbah lilitan menentukan nisbah voltan.",
+          "sec": 2.81175,
+          "trim": 3553
+        },
+        {
+          "en": "At the same power and power factor, higher voltage allows lower current.",
+          "end": 152174,
+          "frame": 9148,
+          "id": "06_04",
+          "length": 371,
+          "ms": "Bagi jumlah kuasa dan faktor kuasa yang sama, voltan lebih tinggi membolehkan arus dikurangkan.",
+          "sec": 6.183166666666667,
+          "trim": 3778
+        },
+        {
+          "en": "This greatly reduces the energy lost in the cables.",
+          "end": 137018,
+          "frame": 9542,
+          "id": "06_05",
+          "length": 334,
+          "ms": "Apabila arus berkurang, kehilangan tenaga dalam kabel juga dapat dikurangkan dengan ketara.",
+          "sec": 5.561916666666667,
+          "trim": 3532
+        }
+      ],
+      "start": 135,
+      "title": "Transformer kuasa"
+    },
+    {
+      "duration": 30,
+      "first": 9900,
+      "frames": 1800,
+      "id": 7,
+      "lines": [
+        {
+          "en": "Electricity from the solar farm now feeds into the grid.",
+          "end": 121896,
+          "frame": 9925,
+          "id": "07_00",
+          "length": 297,
+          "ms": "Tenaga elektrik daripada ladang solar kini disalurkan ke dalam rangkaian grid elektrik.",
+          "sec": 4.93525,
+          "trim": 3450
+        },
+        {
+          "en": "Circuit breakers can isolate faulty sections.",
+          "end": 86345,
+          "frame": 10248,
+          "id": "07_01",
+          "length": 208,
+          "ms": "Pemutus litar boleh mengasingkan bahagian yang rosak.",
+          "sec": 3.4527916666666667,
+          "trim": 3478
+        },
+        {
+          "en": "High-voltage transmission lines carry energy across large areas.",
+          "end": 149141,
+          "frame": 10481,
+          "id": "07_02",
+          "length": 365,
+          "ms": "Melalui talian penghantaran voltan tinggi, tenaga boleh diagihkan merentasi kawasan yang luas.",
+          "sec": 6.068458333333333,
+          "trim": 3498
+        },
+        {
+          "en": "The grid combines energy from different sources to meet demand.",
+          "end": 119728,
+          "frame": 10871,
+          "id": "07_03",
+          "length": 291,
+          "ms": "Grid menggabungkan tenaga daripada pelbagai sumber untuk memenuhi permintaan pengguna.",
+          "sec": 4.835958333333333,
+          "trim": 3665
+        },
+        {
+          "en": "Our homes draw from this shared network.",
+          "end": 86395,
+          "frame": 11187,
+          "id": "07_04",
+          "length": 207,
+          "ms": "Bekalan ke rumah kita dikongsi melalui rangkaian ini.",
+          "sec": 3.437708333333333,
+          "trim": 3890
+        },
+        {
+          "en": "Generation and demand must stay in balance.",
+          "end": 105386,
+          "frame": 11420,
+          "id": "07_05",
+          "length": 255,
+          "ms": "Penjanaan dan permintaan perlu sentiasa berada dalam keadaan seimbang.",
+          "sec": 4.243625,
+          "trim": 3539
+        }
+      ],
+      "start": 165,
+      "title": "Grid elektrik"
+    },
+    {
+      "duration": 30,
+      "first": 11700,
+      "frames": 1800,
+      "id": 8,
+      "lines": [
+        {
+          "en": "Near consumers, substations lower the voltage in stages.",
+          "end": 121360,
+          "frame": 11739,
+          "id": "08_00",
+          "length": 295,
+          "ms": "Berhampiran kawasan pengguna, pencawang menurunkan voltan secara berperingkat.",
+          "sec": 4.9015,
+          "trim": 3724
+        },
+        {
+          "en": "Power now enters the local distribution network.",
+          "end": 82780,
+          "frame": 12074,
+          "id": "08_01",
+          "length": 199,
+          "ms": "Tenaga kini memasuki rangkaian pengagihan tempatan.",
+          "sec": 3.304333333333333,
+          "trim": 3476
+        },
+        {
+          "en": "In our example, the voltage drops to thirty-three kilovolts, then eleven kilovolts.",
+          "end": 148228,
+          "frame": 12312,
+          "id": "08_02",
+          "length": 362,
+          "ms": "Dalam contoh ini, voltan diturunkan kepada tiga puluh tiga kilovolt, kemudian sebelas kilovolt.",
+          "sec": 6.028291666666667,
+          "trim": 3549
+        },
+        {
+          "en": "Finally, the distribution transformer provides four hundred volts between two phases.",
+          "end": 135121,
+          "frame": 12713,
+          "id": "08_03",
+          "length": 329,
+          "ms": "Akhirnya, transformer pengagihan menyediakan bekalan empat ratus volt antara dua fasa.",
+          "sec": 5.481541666666667,
+          "trim": 3564
+        },
+        {
+          "en": "Between phase and neutral, about two hundred and thirty volts are available for household use.",
+          "end": 155082,
+          "frame": 13082,
+          "id": "08_04",
+          "length": 379,
+          "ms": "Antara fasa dan neutral, bekalan sekitar dua ratus tiga puluh volt sesuai untuk kegunaan di rumah.",
+          "sec": 6.313791666666667,
+          "trim": 3551
+        }
+      ],
+      "start": 195,
+      "title": "Dari grid ke kejiranan"
+    },
+    {
+      "duration": 30,
+      "first": 13500,
+      "frames": 1800,
+      "id": 9,
+      "lines": [
+        {
+          "en": "The meter records how much electrical energy we use in kilowatt-hours.",
+          "end": 152532,
+          "frame": 13536,
+          "id": "09_00",
+          "length": 373,
+          "ms": "Sebelum digunakan, tenaga elektrik melalui meter yang merekodkan penggunaan tenaga dalam kilowatt jam.",
+          "sec": 6.206416666666667,
+          "trim": 3578
+        },
+        {
+          "en": "Kilowatts measure the power being used at any given moment.",
+          "end": 100014,
+          "frame": 13946,
+          "id": "09_01",
+          "length": 241,
+          "ms": "Kilowatt pula mengukur kuasa yang digunakan pada sesuatu ketika.",
+          "sec": 4.013958333333333,
+          "trim": 3679
+        },
+        {
+          "en": "The supply is then divided among circuits at the household distribution board.",
+          "end": 108920,
+          "frame": 14223,
+          "id": "09_02",
+          "length": 263,
+          "ms": "Bekalan kemudiannya diagihkan melalui papan agihan elektrik di dalam rumah.",
+          "sec": 4.3769583333333335,
+          "trim": 3873
+        },
+        {
+          "en": "Protective devices help reduce the risks of overcurrent, short circuits and current leakage.",
+          "end": 166246,
+          "frame": 14522,
+          "id": "09_03",
+          "length": 407,
+          "ms": "Peranti perlindungan membantu mengurangkan risiko akibat arus berlebihan, litar pintas dan kebocoran arus.",
+          "sec": 6.782125,
+          "trim": 3475
+        },
+        {
+          "en": "From here, electricity reaches the sockets we use every day.",
+          "end": 122746,
+          "frame": 14966,
+          "id": "09_04",
+          "length": 298,
+          "ms": "Dari sini, tenaga elektrik sampai ke soket yang kita gunakan setiap hari.",
+          "sec": 4.963,
+          "trim": 3634
+        }
+      ],
+      "start": 225,
+      "title": "Di dalam rumah"
+    },
+    {
+      "duration": 30,
+      "first": 15300,
+      "frames": 1800,
+      "id": 10,
+      "lines": [
+        {
+          "en": "The socket supplies AC, but the battery needs regulated DC.",
+          "end": 137060,
+          "frame": 15335,
+          "id": "10_00",
+          "length": 334,
+          "ms": "Soket membekalkan arus ulang-alik, tetapi bateri memerlukan arus terus yang terkawal.",
+          "sec": 5.558458333333333,
+          "trim": 3657
+        },
+        {
+          "en": "The charger converts it to a lower voltage.",
+          "end": 82196,
+          "frame": 15705,
+          "id": "10_01",
+          "length": 197,
+          "ms": "Pengecas menukarkannya kepada voltan yang lebih rendah.",
+          "sec": 3.2776666666666667,
+          "trim": 3532
+        },
+        {
+          "en": "The phone and charger agree on a suitable power level.",
+          "end": 96099,
+          "frame": 15937,
+          "id": "10_02",
+          "length": 232,
+          "ms": "Telefon dan pengecas bersetuju tentang tahap kuasa yang sesuai.",
+          "sec": 3.85375,
+          "trim": 3609
+        },
+        {
+          "en": "Charging circuitry inside the phone then regulates the current and voltage supplied to the battery.",
+          "end": 139858,
+          "frame": 16205,
+          "id": "10_03",
+          "length": 341,
+          "ms": "Litar pengecasan di dalam telefon kemudian mengawal arus dan voltan yang diterima oleh bateri.",
+          "sec": 5.671,
+          "trim": 3754
+        },
+        {
+          "en": "As the battery charges, lithium ions move through the electrolyte.",
+          "end": 99951,
+          "frame": 16581,
+          "id": "10_04",
+          "length": 241,
+          "ms": "Semasa pengecasan, ion litium bergerak melalui elektrolit.",
+          "sec": 4.011666666666667,
+          "trim": 3671
+        },
+        {
+          "en": "Electrical energy is stored as chemical energy.",
+          "end": 86178,
+          "frame": 16858,
+          "id": "10_05",
+          "length": 207,
+          "ms": "Tenaga elektrik akhirnya disimpan dalam bentuk tenaga kimia.",
+          "sec": 3.4462083333333333,
+          "trim": 3469
+        }
+      ],
+      "start": 255,
+      "title": "Pengecas telefon"
+    },
+    {
+      "duration": 15,
+      "first": 17100,
+      "frames": 900,
+      "id": 11,
+      "lines": [
+        {
+          "en": "From sunlight, through thousands of panels, transformers and power lines, right into our hands.",
+          "end": 193153,
+          "frame": 17133,
+          "id": "11_00",
+          "length": 475,
+          "ms": "Daripada cahaya matahari, melalui ribuan panel, transformer dan rangkaian elektrik, sehinggalah ke dalam genggaman kita.",
+          "sec": 7.902333333333333,
+          "trim": 3497
+        },
+        {
+          "en": "One small connection.",
+          "end": 54203,
+          "frame": 17640,
+          "id": "11_01",
+          "length": 128,
+          "ms": "Satu sambungan yang kecil.",
+          "sec": 2.119458333333333,
+          "trim": 3336
+        },
+        {
+          "en": "An extraordinary journey of energy.",
+          "end": 70364,
+          "frame": 17801,
+          "id": "11_02",
+          "length": 167,
+          "ms": "Sebuah perjalanan tenaga yang luar biasa.",
+          "sec": 2.7820833333333335,
+          "trim": 3594
+        }
+      ],
+      "start": 285,
+      "title": "Satu sambungan"
+    }
+  ],
+  "shots": [
+    [
+      0,
+      "room"
+    ],
+    [
+      4,
+      "plug"
+    ],
+    [
+      9,
+      "phone"
+    ],
+    [
+      11,
+      "opening"
+    ],
+    [
+      15,
+      "fusion"
+    ],
+    [
+      24,
+      "photons"
+    ],
+    [
+      30,
+      "earth"
+    ],
+    [
+      40,
+      "site"
+    ],
+    [
+      48,
+      "piles"
+    ],
+    [
+      55,
+      "install"
+    ],
+    [
+      63,
+      "dashboard"
+    ],
+    [
+      75,
+      "macro"
+    ],
+    [
+      81,
+      "layers"
+    ],
+    [
+      86,
+      "silicon"
+    ],
+    [
+      97,
+      "circuit"
+    ],
+    [
+      105,
+      "string"
+    ],
+    [
+      114,
+      "inverter"
+    ],
+    [
+      118,
+      "mppt"
+    ],
+    [
+      123,
+      "waves"
+    ],
+    [
+      135,
+      "transformer"
+    ],
+    [
+      141,
+      "flux"
+    ],
+    [
+      152,
+      "loss"
+    ],
+    [
+      165,
+      "station"
+    ],
+    [
+      170,
+      "lineup"
+    ],
+    [
+      174,
+      "pylons"
+    ],
+    [
+      181,
+      "grid"
+    ],
+    [
+      195,
+      "town"
+    ],
+    [
+      201,
+      "stepdown"
+    ],
+    [
+      211,
+      "phases"
+    ],
+    [
+      219,
+      "street"
+    ],
+    [
+      225,
+      "service"
+    ],
+    [
+      229,
+      "meter"
+    ],
+    [
+      236,
+      "board"
+    ],
+    [
+      245,
+      "socket"
+    ],
+    [
+      251,
+      "adapter"
+    ],
+    [
+      255,
+      "explode"
+    ],
+    [
+      265,
+      "pd"
+    ],
+    [
+      271,
+      "charge"
+    ],
+    [
+      276,
+      "ions"
+    ],
+    [
+      285,
+      "resume"
+    ],
+    [
+      288,
+      "charging"
+    ],
+    [
+      292,
+      "journey"
+    ],
+    [
+      296,
+      "final"
+    ]
+  ]
+}
