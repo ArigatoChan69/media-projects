@@ -1,8 +1,8 @@
 # Intel vs AMD · Beyond the Numbers
 
-[Back to the video library](../README.md) · [Release](https://github.com/ArigatoChan69/media-projects/releases/tag/intel-vs-amd-v1.0) · [Checksums](SHA256SUMS)
+[Back to the video library](../README.md) · [Open player](https://github.com/ArigatoChan69/media-projects/issues/1#issuecomment-7882977445) · [Release](https://github.com/ArigatoChan69/media-projects/releases/tag/intel-vs-amd-v1.0) · [Checksums](SHA256SUMS)
 
-[![Intel Core Ultra 5 225F vs AMD Ryzen 5 7500F](output/poster.jpg)](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Marzuki_Final.mp4)
+https://github.com/user-attachments/assets/f1f3e359-2875-4abd-acbb-bfffdfc99df9
 
 A 90-second comparison of CPU rendering, gaming, power specifications and the limits of the evidence on lifespan.
 

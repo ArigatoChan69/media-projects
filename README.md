@@ -8,9 +8,9 @@ Choose an original MP4 for full quality. For the embedded films below, you can a
 
 ### Intel vs AMD · Beyond the Numbers · 1:30
 
-[![Intel Core Ultra 5 225F and AMD Ryzen 5 7500F](cpu-comparison/output/poster.jpg)](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Marzuki_Final.mp4)
+https://github.com/user-attachments/assets/f1f3e359-2875-4abd-acbb-bfffdfc99df9
 
-[Download original MP4 · 1080p60](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Marzuki_Final.mp4) &nbsp; · &nbsp; [Preview MP4](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Preview.mp4) &nbsp; · &nbsp; [Offline player with captions](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Player.html)
+[Open player](https://github.com/ArigatoChan69/media-projects/issues/1#issuecomment-7882977445) &nbsp; · &nbsp; [Download original MP4 · 1080p60](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Marzuki_Final.mp4) &nbsp; · &nbsp; [Preview MP4](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Preview.mp4) &nbsp; · &nbsp; [Offline player with captions](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Player.html)
 
 [Browse production files](cpu-comparison/) &nbsp; · &nbsp; [All film downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/intel-vs-amd-v1.0)
 
