@@ -1,0 +1,49 @@
+# Downloads and restore guide
+
+[Back to the video library](README.md)
+
+[Open the private release](https://github.com/ArigatoChan69/media-projects/releases/tag/archive-2026-12-20) to download videos, complete projects and original resources. Sign in to GitHub first.
+
+The folders here let you browse the code. Download the project ZIPs for the media and full working directories. GitHub’s automatic source downloads contain only the files in Git.
+
+## Restore an edit
+
+1. Download the matching **project.zip** below and extract it into an empty folder. The archive contains its own project directory.
+2. For Marzuki, also download **livestream.mkv** and put it in **marzuki-tiktok-studio/source/livestream/**. The five-video delivery ZIP is a separate download.
+3. Follow the project's README for dependencies. The Blender timeline links to the included clean video, so keep the extracted folders together. Installed packages, virtual environments and downloaded speech recognition models stay outside these archives.
+
+[FILES.tsv](FILES.tsv) maps original files to archives. [SHA256SUMS](SHA256SUMS) covers all 20 release downloads. The production extras ZIP holds render segments, working images and audio for reference. Extract it in its own directory.
+
+## Downloads
+
+| Asset | MB |
+|---|---:|
+| [marzuki-tiktok-studio-project.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/marzuki-tiktok-studio-project.zip) | 1015.3 |
+| [solar-energy-documentary-project.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/solar-energy-documentary-project.zip) | 762.0 |
+| [solar-timur-commercial-project.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/solar-timur-commercial-project.zip) | 692.7 |
+| [01_Malam_Paling_Sedih.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/01_Malam_Paling_Sedih.mp4) | 41.4 |
+| [02_Tak_Tahu_Siang_Atau_Malam.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/02_Tak_Tahu_Siang_Atau_Malam.mp4) | 39.6 |
+| [03_Cinta_Dua_Minggu_Sekali.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/03_Cinta_Dua_Minggu_Sekali.mp4) | 40.5 |
+| [04_Pengorbanan_Wan_Azizah.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/04_Pengorbanan_Wan_Azizah.mp4) | 41.3 |
+| [05_Perdana_Menteri_Datang_Dan_Pergi.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/05_Perdana_Menteri_Datang_Dan_Pergi.mp4) | 41.2 |
+| [Cahaya_1080p60.mov](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Cahaya_1080p60.mov) | 169.6 |
+| [Marzuki_TikTok_5.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Marzuki_TikTok_5.zip) | 229.3 |
+| [SolarTimur_Commercial_1080p_60FPS.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/SolarTimur_Commercial_1080p_60FPS.mp4) | 16.8 |
+| [SolarTimur_Commercial_4K_60FPS.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/SolarTimur_Commercial_4K_60FPS.mp4) | 63.4 |
+| [SolarTimur_Commercial_Vertical_1080x1920.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/SolarTimur_Commercial_Vertical_1080x1920.mp4) | 22.8 |
+| [SolarTimur_Delivery.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/SolarTimur_Delivery.zip) | 306.2 |
+| [SolarTimur_Reveal_1080p60.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/SolarTimur_Reveal_1080p60.mp4) | 1.3 |
+| [Solar_Energy_Documentary_1080p60.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Solar_Energy_Documentary_1080p60.mp4) | 117.8 |
+| [Solar_Energy_Documentary_1080p60_Clean.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Solar_Energy_Documentary_1080p60_Clean.mp4) | 121.7 |
+| [Solar_Energy_Documentary_Delivery.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Solar_Energy_Documentary_Delivery.zip) | 745.8 |
+| [livestream.mkv](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/livestream.mkv) | 1201.1 |
+| [production-extras.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/production-extras.zip) | 294.2 |
+
+## Download and check the full collection
+
+Run these commands from a clone of this private repository with an authenticated GitHub CLI. Allow about 6 GB for the downloads before extraction.
+
+```bash
+gh release download archive-2026-12-20 -R ArigatoChan69/media-projects --dir downloads
+(cd downloads && sha256sum -c ../SHA256SUMS)
+```
