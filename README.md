@@ -1,8 +1,18 @@
 # Video library
 
-[Documentary](#documentary) &nbsp; / &nbsp; [Solar Timur](#solar-timur) &nbsp; / &nbsp; [Shorts](#shorts) &nbsp; / &nbsp; [Downloads and restore guide](DOWNLOADS.md)
+[Technology](#technology) &nbsp; / &nbsp; [Documentary](#documentary) &nbsp; / &nbsp; [Solar Timur](#solar-timur) &nbsp; / &nbsp; [Shorts](#shorts) &nbsp; / &nbsp; [Downloads and restore guide](DOWNLOADS.md)
 
-Play the full edits here with sound. For the highest quality, download the original below each player. If your GitHub app hides a player, [open the screening room](https://github.com/ArigatoChan69/media-projects/issues/1).
+Choose an original MP4 for full quality. For the embedded films below, you can also [open the screening room](https://github.com/ArigatoChan69/media-projects/issues/1).
+
+## Technology
+
+### Intel vs AMD · Beyond the Numbers · 1:30
+
+[![Intel Core Ultra 5 225F and AMD Ryzen 5 7500F](cpu-comparison/output/poster.jpg)](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Marzuki_Final.mp4)
+
+[Download original MP4 · 1080p60](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Marzuki_Final.mp4) &nbsp; · &nbsp; [Preview MP4](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Intel_vs_AMD_Preview.mp4) &nbsp; · &nbsp; [Offline player with captions](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Player.html)
+
+[Browse production files](cpu-comparison/) &nbsp; · &nbsp; [All film downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/intel-vs-amd-v1.0)
 
 ## Documentary
 
@@ -95,4 +105,4 @@ https://github.com/user-attachments/assets/65b1b56b-8f9f-43fd-b0fa-6e6a3143ad31
 
 ---
 
-[All 20 original downloads](DOWNLOADS.md#downloads) · [File index](FILES.tsv) · [Checksums](SHA256SUMS)
+[December archive downloads](DOWNLOADS.md#downloads) · [File index](FILES.tsv) · [Checksums](SHA256SUMS)

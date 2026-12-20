@@ -1,0 +1,117 @@
+[
+  [
+    0.46,
+    3,
+    "Ten cores. Twelve threads."
+  ],
+  [
+    3,
+    5.96,
+    "Which processor actually performs better?"
+  ],
+  [
+    6.38,
+    10.32,
+    "Meet the Intel Core Ultra 5 225F,"
+  ],
+  [
+    10.4,
+    13.94,
+    "and the AMD Ryzen 5 7500F."
+  ],
+  [
+    14.25,
+    18.86,
+    "Intel pairs six performance cores with four efficient cores."
+  ],
+  [
+    19.04,
+    24.7,
+    "Each of AMD\u2019s six Zen 4 cores handles two threads at once."
+  ],
+  [
+    25.38,
+    29.94,
+    "In Cinebench, Intel leads by about nineteen percent."
+  ],
+  [
+    30.8,
+    34.55,
+    "In V-Ray, the gap narrows to eleven percent."
+  ],
+  [
+    34.74,
+    36.96,
+    "Both are CPU rendering tests."
+  ],
+  [
+    37.68,
+    41.58,
+    "What happens when the scene gets more complex?"
+  ],
+  [
+    41.82,
+    45.41,
+    "Intel leads in all three Blender benchmarks."
+  ],
+  [
+    45.54,
+    48.96,
+    "But look how close the two get in Classroom."
+  ],
+  [
+    49.36,
+    51.86,
+    "Gaming changes the picture."
+  ],
+  [
+    52,
+    57.9,
+    "Across twelve games, TechSpot found Ryzen thirteen percent faster at medium settings."
+  ],
+  [
+    58.16,
+    61.74,
+    "At ultra, that lead drops to nine percent."
+  ],
+  [
+    62.26,
+    66.26,
+    "Both chips carry a sixty-five watt rating."
+  ],
+  [
+    66.55,
+    70.84,
+    "Neither rating tells you what your system draws from the wall."
+  ],
+  [
+    71.29,
+    73.49,
+    "Which one lasts longer?"
+  ],
+  [
+    73.7,
+    77.45,
+    "Cooling, power quality, and system settings all matter."
+  ],
+  [
+    77.57,
+    80.99,
+    "We lack long-term evidence to name a winner."
+  ],
+  [
+    81.28,
+    84.41,
+    "For these rendering tests, Intel leads."
+  ],
+  [
+    84.55,
+    86.86,
+    "For these games, AMD."
+  ],
+  [
+    87.02,
+    89.49,
+    "Choose for your workload."
+  ]
+]

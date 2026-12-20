@@ -1,0 +1,11 @@
+{
+ "sources":["https://www.intel.com/content/www/us/en/products/sku/241069/intel-core-ultra-5-processor-225f-20m-cache-up-to-4-90-ghz/specifications.html","https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500F.html","https://www.techspot.com/review/3070-intel-core-ultra-5-225f/","https://www.youtube.com/watch?v=uNiMBPwBVio","https://www.computerbase.de/artikel/prozessoren/intel-core-ultra-5-225f-235-test.92075/"],
+ "order":["Intel","AMD"],
+ "hardware":[
+ {"name":"Intel Core Ultra 5 225F","architecture":"Arrow Lake","cores":10,"P":6,"E":4,"threads":10,"maxTurbo_GHz":4.9,"smartCache_MB":20,"basePower_W":65,"maxTurboPower_W":121,"socket":"LGA1851","iGPU":false,"source":0},
+ {"name":"AMD Ryzen 5 7500F","architecture":"Zen 4","cores":6,"threads":12,"maxBoost_GHz":5.0,"L3_MB":32,"defaultTDP_W":65,"socket":"AM5","iGPU":false,"source":1}],
+ "ratings":"Peak frequencies are not sustained rates. Manufacturer power specifications have different definitions and are not wall measurements.",
+ "application":{"source":3,"method":"iHAVECPU livestream description, results summary. H810M-X vs A620AM-H2, RTX 5060 Ti 16 GB and 32 GB DDR5-5600 listed. Version and repetitions not stated for all tests. Higher reported scores are better.","scores":[["Cinebench R23 Multi-Core",15812,13340,"points"],["V-Ray",16162,14502,"score"],["Monster",102.742477,85.950796,"Blender score"],["Junkshop",69.440488,60.823101,"Blender score"],["Classroom",47.884316,45.466727,"Blender score"]]},
+ "gaming":{"source":2,"method":"TechSpot 12-game geometric mean. RTX 5090 OC with 32 GB RAM. Intel Z890 Hero DDR5-8200 CL40, AMD X670E Master DDR5-6000 CL30. Index reconstructed from published rounded relative advantages. Each preset rebased to Intel 100. No FPS.","scores":[["Medium",100,113,"index"],["Ultra",100,109,"index"]]},
+ "calculation":"100 * (leader / other - 1), before display rounding. Raw scores comparable only within a row."
+}

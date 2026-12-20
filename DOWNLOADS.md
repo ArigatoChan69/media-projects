@@ -2,6 +2,14 @@
 
 [Back to the video library](README.md)
 
+## Intel vs AMD · Beyond the Numbers
+
+[Film and project downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/intel-vs-amd-v1.0) · [Rebuild instructions](cpu-comparison/) · [Release checksums](cpu-comparison/SHA256SUMS)
+
+For editing, extract [cpu-comparison-project.zip](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/cpu-comparison-project.zip) and work inside the extracted folder. For offline playback, download [Player.html](https://github.com/ArigatoChan69/media-projects/releases/download/intel-vs-amd-v1.0/Player.html) and open it in your browser.
+
+## December archive
+
 [Open the private release](https://github.com/ArigatoChan69/media-projects/releases/tag/archive-2026-12-20) to download videos, complete projects and original resources. Sign in to GitHub first.
 
 The folders here let you browse the code. Download the project ZIPs for the media and full working directories. GitHub’s automatic source downloads contain only the files in Git.
