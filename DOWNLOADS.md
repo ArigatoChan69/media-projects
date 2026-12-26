@@ -2,6 +2,10 @@
 
 [Back to the video library](README.md)
 
+## Muhamad Marzuki · Punk Zine Lookbook MV
+
+[Film downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/muhamad-marzuki-mv-v1.0) · [Production files & preview](muhamad-marzuki-punk-zine-mv/) · [Release checksums](muhamad-marzuki-punk-zine-mv/SHA256SUMS)
+
 ## Intel vs AMD · Beyond the Numbers
 
 [Film and project downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/intel-vs-amd-v1.0) · [Rebuild instructions](cpu-comparison/) · [Release checksums](cpu-comparison/SHA256SUMS)

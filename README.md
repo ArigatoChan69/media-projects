@@ -1,8 +1,18 @@
 # Video library
 
-[Technology](#technology) &nbsp; / &nbsp; [Documentary](#documentary) &nbsp; / &nbsp; [Solar Timur](#solar-timur) &nbsp; / &nbsp; [Shorts](#shorts) &nbsp; / &nbsp; [Downloads and restore guide](DOWNLOADS.md)
+[Music Video](#music-video) &nbsp; / &nbsp; [Technology](#technology) &nbsp; / &nbsp; [Documentary](#documentary) &nbsp; / &nbsp; [Solar Timur](#solar-timur) &nbsp; / &nbsp; [Shorts](#shorts) &nbsp; / &nbsp; [Downloads and restore guide](DOWNLOADS.md)
 
 Choose an original MP4 for full quality. For the embedded films below, you can also [open the screening room](https://github.com/ArigatoChan69/media-projects/issues/1).
+
+## Music Video
+
+### Muhamad Marzuki · Punk Zine Lookbook MV · 0:15
+
+![Muhamad Marzuki Punk Zine MV Preview](muhamad-marzuki-punk-zine-mv/preview.webp)
+
+[Download original MP4 · 720p24](https://github.com/ArigatoChan69/media-projects/releases/download/muhamad-marzuki-mv-v1.0/Muhamad_Marzuki_MV_15s.mp4) &nbsp; · &nbsp; [Preview MP4 (7.1 MB)](https://github.com/ArigatoChan69/media-projects/releases/download/muhamad-marzuki-mv-v1.0/Muhamad_Marzuki_MV_Preview.mp4)
+
+[Browse production files](muhamad-marzuki-punk-zine-mv/) &nbsp; · &nbsp; [Release downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/muhamad-marzuki-mv-v1.0)
 
 ## Technology
 
