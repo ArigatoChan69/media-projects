@@ -1,0 +1,21 @@
+[package]
+name = "nuclear-electricity"
+version = "1.0.0"
+edition = "2021"
+description = "Production controller for THE JOURNEY OF ELECTRICITY (Dari Sekecil Atom Hingga Menerangi Dunia)"
+authors = ["Marzuki Production Pipeline"]
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.6", features = ["derive"] }
+glam = { version = "0.29", features = ["serde"] }
+rayon = "1.12"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

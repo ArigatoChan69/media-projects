@@ -1,0 +1,511 @@
+1
+00:00:00,800 --> 00:00:02,763
+Pernah tak korang terfikir...
+
+2
+00:00:02,803 --> 00:00:04,766
+setiap kali kita cas telefon,
+
+3
+00:00:04,806 --> 00:00:07,717
+dari mana sebenarnya datangnya elektrik ni?
+
+4
+00:00:07,757 --> 00:00:09,991
+Dan macam mana sesuatu yang lebih
+
+5
+00:00:10,031 --> 00:00:12,942
+kecil daripada habuk boleh menerangi sebuah
+
+6
+00:00:12,982 --> 00:00:14,082
+bandar?
+
+7
+00:00:15,800 --> 00:00:18,329
+Bayangkan sebuah loji sebesar ni.
+
+8
+00:00:18,369 --> 00:00:21,281
+Dari luar, mungkin nampak macam kilang
+
+9
+00:00:21,321 --> 00:00:22,421
+biasa.
+
+10
+00:00:22,461 --> 00:00:25,297
+Tapi di sebalik struktur konkrit yang
+
+11
+00:00:25,337 --> 00:00:27,942
+besar ni, satu proses berlaku pada
+
+12
+00:00:27,982 --> 00:00:29,821
+skala yang sangat kecil.
+
+13
+00:00:29,861 --> 00:00:32,774
+Proses inilah yang menjadi sumber haba
+
+14
+00:00:32,814 --> 00:00:34,576
+untuk menjana elektrik.
+
+15
+00:00:35,800 --> 00:00:38,095
+Semuanya bermula dengan atom uranium.
+
+16
+00:00:38,135 --> 00:00:41,235
+Apabila nukleus uranium tertentu menyerap neutron,
+
+17
+00:00:41,275 --> 00:00:43,632
+ia boleh terbelah menjadi dua bahagian
+
+18
+00:00:43,672 --> 00:00:44,772
+yang lebih kecil.
+
+19
+00:00:44,812 --> 00:00:47,231
+Proses ni dipanggil pembelahan nukleus,
+
+20
+00:00:47,271 --> 00:00:48,573
+atau nuclear fission.
+
+21
+00:00:48,613 --> 00:00:51,590
+Tenaga dibebaskan, bersama beberapa neutron lain
+
+22
+00:00:51,630 --> 00:00:54,358
+yang boleh meneruskan tindak balas berantai.
+
+23
+00:00:54,398 --> 00:00:56,817
+Dalam reaktor, tindak balas ini dikawal
+
+24
+00:00:56,857 --> 00:00:59,462
+untuk menghasilkan haba secara berterusan.
+
+25
+00:01:00,800 --> 00:01:03,588
+Menariknya, haba tadi belum lagi menjadi
+
+26
+00:01:03,628 --> 00:01:04,728
+elektrik.
+
+27
+00:01:04,768 --> 00:01:06,440
+Dalam reaktor jenis ini,
+
+28
+00:01:06,480 --> 00:01:09,338
+air bertekanan tinggi membawa haba keluar
+
+29
+00:01:09,378 --> 00:01:10,702
+dari teras reaktor.
+
+30
+00:01:10,742 --> 00:01:13,321
+Haba itu dipindahkan kepada air dalam
+
+31
+00:01:13,361 --> 00:01:16,358
+satu litar berasingan melalui penjana stim.
+
+32
+00:01:16,398 --> 00:01:19,255
+Kedua-dua aliran air ini tidak bercampur.
+
+33
+00:01:19,295 --> 00:01:21,734
+Air dalam litar kedua pula mendidih
+
+34
+00:01:21,774 --> 00:01:24,841
+dan bertukar menjadi stim bertekanan tinggi.
+
+35
+00:01:25,800 --> 00:01:28,377
+Stim yang terhasil tadi mengalir masuk
+
+36
+00:01:28,417 --> 00:01:29,517
+ke dalam turbin.
+
+37
+00:01:29,557 --> 00:01:32,609
+Apabila stim mengembang melalui susunan bilah
+
+38
+00:01:32,649 --> 00:01:35,565
+ini, tenaganya menyebabkan turbin berputar.
+
+39
+00:01:35,605 --> 00:01:38,453
+Sekarang, tenaga haba dah bertukar menjadi
+
+40
+00:01:38,493 --> 00:01:39,646
+tenaga mekanikal.
+
+41
+00:01:39,686 --> 00:01:41,245
+Selepas melalui turbin,
+
+42
+00:01:41,285 --> 00:01:44,540
+stim disejukkan dalam kondenser sehingga kembali
+
+43
+00:01:44,580 --> 00:01:45,680
+menjadi air.
+
+44
+00:01:45,720 --> 00:01:48,569
+Air ini kemudiannya digunakan semula dalam
+
+45
+00:01:48,609 --> 00:01:49,829
+kitaran yang sama.
+
+46
+00:01:50,800 --> 00:01:53,581
+Tapi turbin yang berputar sahaja masih
+
+47
+00:01:53,621 --> 00:01:54,721
+belum cukup.
+
+48
+00:01:54,761 --> 00:01:58,054
+Aci turbin disambungkan kepada sebuah penjana
+
+49
+00:01:58,094 --> 00:01:59,194
+elektrik.
+
+50
+00:01:59,234 --> 00:02:00,918
+Apabila rotor berputar,
+
+51
+00:02:00,958 --> 00:02:03,958
+medan magnet yang berubah mengaruh voltan
+
+52
+00:02:03,998 --> 00:02:05,535
+pada gegelung stator.
+
+53
+00:02:05,575 --> 00:02:08,210
+Inilah prinsip aruhan elektromagnet.
+
+54
+00:02:08,250 --> 00:02:10,592
+Daripada putaran mekanikal tadi,
+
+55
+00:02:10,632 --> 00:02:13,998
+kita akhirnya memperoleh bekalan elektrik arus
+
+56
+00:02:14,038 --> 00:02:14,850
+ulang-alik tiga fasa.
+
+57
+00:02:15,800 --> 00:02:17,775
+Sekarang kita dah ada elektrik.
+
+58
+00:02:17,815 --> 00:02:20,045
+Tapi kalau elektrik ni nak dihantar
+
+59
+00:02:20,085 --> 00:02:23,526
+beratus-ratus kilometer, sebahagian tenaga akan hilang
+
+60
+00:02:23,566 --> 00:02:25,095
+sebagai haba pada kabel.
+
+61
+00:02:25,135 --> 00:02:28,512
+Jadi, transformer penaik digunakan untuk meningkatkan
+
+62
+00:02:28,552 --> 00:02:29,652
+voltan.
+
+63
+00:02:29,692 --> 00:02:31,030
+Bagi kuasa yang sama,
+
+64
+00:02:31,070 --> 00:02:33,682
+voltan yang lebih tinggi membolehkan arus
+
+65
+00:02:33,722 --> 00:02:34,822
+dikurangkan.
+
+66
+00:02:34,862 --> 00:02:36,583
+Dan apabila arus berkurang,
+
+67
+00:02:36,623 --> 00:02:39,299
+kehilangan tenaga pada talian juga menjadi
+
+68
+00:02:39,339 --> 00:02:39,850
+jauh lebih rendah.
+
+69
+00:02:43,200 --> 00:02:46,359
+Dari sinilah bermulanya perjalanan elektrik merentasi
+
+70
+00:02:46,399 --> 00:02:47,770
+jarak yang sangat jauh.
+
+71
+00:02:47,810 --> 00:02:50,910
+Melalui rangkaian talian penghantaran voltan tinggi,
+
+72
+00:02:50,950 --> 00:02:53,812
+tenaga elektrik boleh dihantar merentasi sungai,
+
+73
+00:02:53,852 --> 00:02:55,759
+bukit, hutan dan kawasan bandar.
+
+74
+00:02:55,799 --> 00:02:57,230
+Di Semenanjung Malaysia,
+
+75
+00:02:57,270 --> 00:03:00,787
+rangkaian penghantaran menggunakan antaranya voltan seratus
+
+76
+00:03:00,827 --> 00:03:01,927
+tiga puluh dua,
+
+77
+00:03:01,967 --> 00:03:03,755
+dua ratus tujuh puluh lima dan
+
+78
+00:03:03,795 --> 00:03:04,987
+lima ratus kilovolt.
+
+79
+00:03:05,027 --> 00:03:07,948
+Semua ini membentuk sebahagian daripada rangkaian
+
+80
+00:03:07,988 --> 00:03:09,598
+grid yang saling berhubung.
+
+81
+00:03:10,800 --> 00:03:13,039
+Tapi bayangkan kalau dua ratus tujuh
+
+82
+00:03:13,079 --> 00:03:15,506
+puluh lima ribu volt disambungkan terus
+
+83
+00:03:15,546 --> 00:03:16,646
+ke rumah kita.
+
+84
+00:03:16,686 --> 00:03:18,987
+Sudah tentu voltan itu terlalu tinggi
+
+85
+00:03:19,027 --> 00:03:20,396
+untuk kegunaan harian.
+
+86
+00:03:20,436 --> 00:03:23,235
+Sebab itulah tenaga elektrik melalui beberapa
+
+87
+00:03:23,275 --> 00:03:24,519
+peringkat pencawang.
+
+88
+00:03:24,559 --> 00:03:27,545
+Di sini, transformer penurun mengurangkan voltan
+
+89
+00:03:27,585 --> 00:03:31,380
+secara berperingkat, manakala peralatan perlindungan membantu
+
+90
+00:03:31,420 --> 00:03:34,717
+mengasingkan bahagian sistem yang mengalami gangguan.
+
+91
+00:03:35,800 --> 00:03:38,106
+Apabila semakin hampir dengan pengguna,
+
+92
+00:03:38,146 --> 00:03:41,220
+voltan diturunkan lagi melalui rangkaian pengagihan.
+
+93
+00:03:41,260 --> 00:03:42,502
+Di kawasan perumahan,
+
+94
+00:03:42,542 --> 00:03:45,734
+transformer tempatan boleh menurunkan sebelas kilovolt
+
+95
+00:03:45,774 --> 00:03:47,903
+kepada empat ratus volt antara fasa,
+
+96
+00:03:47,943 --> 00:03:49,716
+atau dua ratus tiga puluh volt
+
+97
+00:03:49,756 --> 00:03:51,175
+antara fasa dan neutral.
+
+98
+00:03:51,215 --> 00:03:53,935
+Dari sini, bekalan elektrik diagihkan mengikut
+
+99
+00:03:53,975 --> 00:03:54,850
+keperluan setiap pengguna.
+
+100
+00:03:55,800 --> 00:03:58,373
+Bagi kilang yang menggunakan kuasa elektrik
+
+101
+00:03:58,413 --> 00:04:00,747
+yang besar, bekalan boleh diterima pada
+
+102
+00:04:00,787 --> 00:04:02,283
+voltan yang lebih tinggi.
+
+103
+00:04:02,323 --> 00:04:05,495
+Sesetengah kilang mempunyai pencawang dan transformer
+
+104
+00:04:05,535 --> 00:04:06,635
+mereka sendiri.
+
+105
+00:04:06,675 --> 00:04:09,368
+Bekalan tiga fasa kemudiannya digunakan untuk
+
+106
+00:04:09,408 --> 00:04:11,682
+menggerakkan motor, mesin pengeluaran,
+
+107
+00:04:11,722 --> 00:04:14,594
+sistem automasi dan pelbagai peralatan industri.
+
+108
+00:04:15,800 --> 00:04:16,900
+Di kedai pula,
+
+109
+00:04:16,940 --> 00:04:19,285
+elektrik digunakan hampir setiap masa.
+
+110
+00:04:19,325 --> 00:04:21,485
+Daripada lampu dan penghawa dingin,
+
+111
+00:04:21,525 --> 00:04:22,821
+sampai ke peti sejuk,
+
+112
+00:04:22,861 --> 00:04:24,898
+mesin kopi dan sistem pembayaran.
+
+113
+00:04:24,938 --> 00:04:28,023
+Setiap peralatan menukarkan tenaga elektrik kepada
+
+114
+00:04:28,063 --> 00:04:29,850
+bentuk tenaga yang kita perlukan.
+
+115
+00:04:30,800 --> 00:04:33,362
+Akhirnya, elektrik sampai ke rumah kita.
+
+116
+00:04:33,402 --> 00:04:35,900
+Selepas melalui meter dan papan agihan,
+
+117
+00:04:35,940 --> 00:04:38,567
+bekalan elektrik disalurkan ke litar yang
+
+118
+00:04:38,607 --> 00:04:39,707
+berbeza.
+
+119
+00:04:39,747 --> 00:04:42,181
+Bila kita sambungkan pengecas telefon,
+
+120
+00:04:42,221 --> 00:04:45,295
+arus ulang-alik daripada soket ditukarkan kepada
+
+121
+00:04:45,335 --> 00:04:47,577
+arus terus pada voltan yang sesuai.
+
+122
+00:04:47,617 --> 00:04:49,667
+Dan bateri telefon kita pun mula
+
+123
+00:04:49,707 --> 00:04:49,850
+dicas.
+
+124
+00:04:50,800 --> 00:04:52,160
+Dari sekecil atom,
+
+125
+00:04:52,200 --> 00:04:54,089
+hinggalah ke tangan kita.
+
+126
+00:04:54,129 --> 00:04:56,319
+Satu perjalanan yang panjang,
+
+127
+00:04:56,359 --> 00:04:59,230
+untuk sesuatu yang kita gunakan setiap
+
+128
+00:04:59,270 --> 00:04:59,850
+hari.

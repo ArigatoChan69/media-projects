@@ -1,0 +1,42 @@
+=== SCENE 01: The Hook (0s - 15s) ===
+Pernah tak korang terfikir... setiap kali kita cas telefon, dari mana sebenarnya datangnya elektrik ni? Dan macam mana sesuatu yang lebih kecil daripada habuk boleh menerangi sebuah bandar?
+
+=== SCENE 02: The Nuclear Power Station (15s - 35s) ===
+Bayangkan sebuah loji sebesar ni. Dari luar, mungkin nampak macam kilang biasa. Tapi di sebalik struktur konkrit yang besar ni, satu proses berlaku pada skala yang sangat kecil. Proses inilah yang menjadi sumber haba untuk menjana elektrik.
+
+=== SCENE 03: Nuclear Fission (35s - 60s) ===
+Semuanya bermula dengan atom uranium. Apabila nukleus uranium tertentu menyerap neutron, ia boleh terbelah menjadi dua bahagian yang lebih kecil. Proses ni dipanggil pembelahan nukleus, atau nuclear fission. Tenaga dibebaskan, bersama beberapa neutron lain yang boleh meneruskan tindak balas berantai. Dalam reaktor, tindak balas ini dikawal untuk menghasilkan haba secara berterusan.
+
+=== SCENE 04: From Heat to Steam (60s - 85s) ===
+Menariknya, haba tadi belum lagi menjadi elektrik. Dalam reaktor jenis ini, air bertekanan tinggi membawa haba keluar dari teras reaktor. Haba itu dipindahkan kepada air dalam satu litar berasingan melalui penjana stim. Kedua-dua aliran air ini tidak bercampur. Air dalam litar kedua pula mendidih dan bertukar menjadi stim bertekanan tinggi.
+
+=== SCENE 05: The Steam Turbine (85s - 110s) ===
+Stim yang terhasil tadi mengalir masuk ke dalam turbin. Apabila stim mengembang melalui susunan bilah ini, tenaganya menyebabkan turbin berputar. Sekarang, tenaga haba dah bertukar menjadi tenaga mekanikal. Selepas melalui turbin, stim disejukkan dalam kondenser sehingga kembali menjadi air. Air ini kemudiannya digunakan semula dalam kitaran yang sama.
+
+=== SCENE 06: The Generator (110s - 135s) ===
+Tapi turbin yang berputar sahaja masih belum cukup. Aci turbin disambungkan kepada sebuah penjana elektrik. Apabila rotor berputar, medan magnet yang berubah mengaruh voltan pada gegelung stator. Inilah prinsip aruhan elektromagnet. Daripada putaran mekanikal tadi, kita akhirnya memperoleh bekalan elektrik arus ulang-alik tiga fasa.
+
+=== SCENE 07: Step-Up Transformer (135s - 160s) ===
+Sekarang kita dah ada elektrik. Tapi kalau elektrik ni nak dihantar beratus-ratus kilometer, sebahagian tenaga akan hilang sebagai haba pada kabel. Jadi, transformer penaik digunakan untuk meningkatkan voltan. Bagi kuasa yang sama, voltan yang lebih tinggi membolehkan arus dikurangkan. Dan apabila arus berkurang, kehilangan tenaga pada talian juga menjadi jauh lebih rendah.
+
+=== SCENE 08: The High-Voltage Journey (160s - 190s) ===
+Dari sinilah bermulanya perjalanan elektrik merentasi jarak yang sangat jauh. Melalui rangkaian talian penghantaran voltan tinggi, tenaga elektrik boleh dihantar merentasi sungai, bukit, hutan dan kawasan bandar. Di Semenanjung Malaysia, rangkaian penghantaran menggunakan antaranya voltan seratus tiga puluh dua, dua ratus tujuh puluh lima dan lima ratus kilovolt. Semua ini membentuk sebahagian daripada rangkaian grid yang saling berhubung.
+
+=== SCENE 09: Step-Down Substation (190s - 215s) ===
+Tapi bayangkan kalau dua ratus tujuh puluh lima ribu volt disambungkan terus ke rumah kita. Sudah tentu voltan itu terlalu tinggi untuk kegunaan harian. Sebab itulah tenaga elektrik melalui beberapa peringkat pencawang. Di sini, transformer penurun mengurangkan voltan secara berperingkat, manakala peralatan perlindungan membantu mengasingkan bahagian sistem yang mengalami gangguan.
+
+=== SCENE 10: Distribution Network (215s - 235s) ===
+Apabila semakin hampir dengan pengguna, voltan diturunkan lagi melalui rangkaian pengagihan. Di kawasan perumahan, transformer tempatan boleh menurunkan sebelas kilovolt kepada empat ratus volt antara fasa, atau dua ratus tiga puluh volt antara fasa dan neutral. Dari sini, bekalan elektrik diagihkan mengikut keperluan setiap pengguna.
+
+=== SCENE 11: Industrial Factory (235s - 255s) ===
+Bagi kilang yang menggunakan kuasa elektrik yang besar, bekalan boleh diterima pada voltan yang lebih tinggi. Sesetengah kilang mempunyai pencawang dan transformer mereka sendiri. Bekalan tiga fasa kemudiannya digunakan untuk menggerakkan motor, mesin pengeluaran, sistem automasi dan pelbagai peralatan industri.
+
+=== SCENE 12: Commercial Shops (255s - 270s) ===
+Di kedai pula, elektrik digunakan hampir setiap masa. Daripada lampu dan penghawa dingin, sampai ke peti sejuk, mesin kopi dan sistem pembayaran. Setiap peralatan menukarkan tenaga elektrik kepada bentuk tenaga yang kita perlukan.
+
+=== SCENE 13: The Residential House (270s - 290s) ===
+Akhirnya, elektrik sampai ke rumah kita. Selepas melalui meter dan papan agihan, bekalan elektrik disalurkan ke litar yang berbeza. Bila kita sambungkan pengecas telefon, arus ulang-alik daripada soket ditukarkan kepada arus terus pada voltan yang sesuai. Dan bateri telefon kita pun mula dicas.
+
+=== SCENE 14: Finale (290s - 300s) ===
+Dari sekecil atom, hinggalah ke tangan kita. Satu perjalanan yang panjang, untuk sesuatu yang kita gunakan setiap hari.
+

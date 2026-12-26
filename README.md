@@ -26,6 +26,14 @@ https://github.com/user-attachments/assets/f1f3e359-2875-4abd-acbb-bfffdfc99df9
 
 ## Documentary
 
+### The Journey of Electricity · Dari Sekecil Atom Hingga Menerangi Dunia · 0:25
+
+![The Journey of Electricity Preview](nuclear-electricity/preview.webp)
+
+[Download original MP4 · 1080p60 (45 MB, Malay narration + sound)](https://github.com/ArigatoChan69/media-projects/releases/download/nuclear-electricity-v1.0/Nuclear_Electricity_Trailer_1080p60.mp4) &nbsp; · &nbsp; [Preview MP4 (5.4 MB, with sound)](https://github.com/ArigatoChan69/media-projects/releases/download/nuclear-electricity-v1.0/Nuclear_Electricity_Preview.mp4) &nbsp; · &nbsp; [Clean MP4 (no subtitles)](https://github.com/ArigatoChan69/media-projects/releases/download/nuclear-electricity-v1.0/Nuclear_Electricity_Trailer_Clean_1080p60.mp4) &nbsp; · &nbsp; [HTML5 Player](https://github.com/ArigatoChan69/media-projects/releases/download/nuclear-electricity-v1.0/Player.html)
+
+[Browse production files](nuclear-electricity/) &nbsp; · &nbsp; [14-Scene Contact Sheet](nuclear-electricity/previews/contact_sheet_14scenes.png) &nbsp; · &nbsp; [Release downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/nuclear-electricity-v1.0)
+
 ### Solar Energy · 5:00
 
 https://github.com/user-attachments/assets/5fe08579-fc26-4793-8acc-dcb3a0c705d6

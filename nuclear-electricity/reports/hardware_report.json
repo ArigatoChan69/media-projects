@@ -1,0 +1,13 @@
+{
+  "os": "Linux 6.18.60-instabox x86_64",
+  "cpu_cores": 4,
+  "ram_summary": "Mem:           7.8Gi       1.4Gi       5.5Gi       8.6Mi       1.1Gi       6.3Gi",
+  "disk_summary": "/dev/vdb         20G   15G  4.6G  77% /data",
+  "gpu_summary": "CPU-only headless (llvmpipe software OpenGL for EEVEE Next)",
+  "blender_version": "Blender 4.3.2",
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "ffmpeg_version": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "recommended_engine": "BLENDER_EEVEE_NEXT",
+  "estimated_sec_per_frame": 1.6,
+  "estimated_full_18000_hours": 8.0
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "scene_id": 1,
+    "slug": "01_hook",
+    "scene_start_sec": 0.0,
+    "scene_end_sec": 15.0,
+    "vo_start_sec": 0.8,
+    "vo_duration_sec": 12.456,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 2,
+    "slug": "02_power_station",
+    "scene_start_sec": 15.0,
+    "scene_end_sec": 35.0,
+    "vo_start_sec": 15.8,
+    "vo_duration_sec": 17.856,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 3,
+    "slug": "03_nuclear_fission",
+    "scene_start_sec": 35.0,
+    "scene_end_sec": 60.0,
+    "vo_start_sec": 35.8,
+    "vo_duration_sec": 23.256,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 4,
+    "slug": "04_steam_generation",
+    "scene_start_sec": 60.0,
+    "scene_end_sec": 85.0,
+    "vo_start_sec": 60.8,
+    "vo_duration_sec": 23.208,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 5,
+    "slug": "05_turbine",
+    "scene_start_sec": 85.0,
+    "scene_end_sec": 110.0,
+    "vo_start_sec": 85.8,
+    "vo_duration_sec": 23.328,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 6,
+    "slug": "06_generator",
+    "scene_start_sec": 110.0,
+    "scene_end_sec": 135.0,
+    "vo_start_sec": 110.8,
+    "vo_duration_sec": 23.712,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 7,
+    "slug": "07_transformer",
+    "scene_start_sec": 135.0,
+    "scene_end_sec": 160.0,
+    "vo_start_sec": 135.8,
+    "vo_duration_sec": 23.256,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 8,
+    "slug": "08_transmission",
+    "scene_start_sec": 160.0,
+    "scene_end_sec": 190.0,
+    "vo_start_sec": 163.2,
+    "vo_duration_sec": 25.752,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 9,
+    "slug": "09_substation",
+    "scene_start_sec": 190.0,
+    "scene_end_sec": 215.0,
+    "vo_start_sec": 190.8,
+    "vo_duration_sec": 23.328,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 10,
+    "slug": "10_distribution",
+    "scene_start_sec": 215.0,
+    "scene_end_sec": 235.0,
+    "vo_start_sec": 215.8,
+    "vo_duration_sec": 19.392,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 11,
+    "slug": "11_factory",
+    "scene_start_sec": 235.0,
+    "scene_end_sec": 255.0,
+    "vo_start_sec": 235.8,
+    "vo_duration_sec": 18.312,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 12,
+    "slug": "12_commercial",
+    "scene_start_sec": 255.0,
+    "scene_end_sec": 270.0,
+    "vo_start_sec": 255.8,
+    "vo_duration_sec": 13.824,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 13,
+    "slug": "13_residential",
+    "scene_start_sec": 270.0,
+    "scene_end_sec": 290.0,
+    "vo_start_sec": 270.8,
+    "vo_duration_sec": 18.384,
+    "voice": "ms-MY-OsmanNeural"
+  },
+  {
+    "scene_id": 14,
+    "slug": "14_finale",
+    "scene_start_sec": 290.0,
+    "scene_end_sec": 300.0,
+    "vo_start_sec": 290.8,
+    "vo_duration_sec": 8.688,
+    "voice": "ms-MY-OsmanNeural"
+  }
+]

@@ -1,0 +1,177 @@
+[Script Info]
+Title: THE JOURNEY OF ELECTRICITY - Dari Sekecil Atom Hingga Menerangi Dunia
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: KineticSub,Inter,62,&H00F2F5F5,&H00FFD900,&H001F1107,&H9007111F,-1,0,0,0,100,100,1.0,0,1,3.2,1.5,2,160,160,96,1
+Style: TokyoImpact,Inter Display,112,&H00F2F5F5,&H001F94FF,&H001F1107,&H8007111F,-1,0,0,0,100,100,4.0,0,1,4.0,2.0,5,120,120,60,1
+Style: CalloutBadge,Inter,34,&H00FFD900,&H00F2F5F5,&H001F1107,&HC807111F,-1,0,0,0,100,100,2.0,0,3,10.0,0.0,7,90,90,64,1
+Style: ProgressBar,Inter,24,&H60F2F5F5,&H00FFD900,&H001F1107,&HA007111F,-1,0,0,0,100,100,2.5,0,3,8.0,0.0,8,90,90,34,1
+Style: CreditTitle,Inter Display,56,&H00F2F5F5,&H00FFD900,&H001F1107,&H00000000,-1,0,0,0,100,100,8.0,0,1,2.0,0.0,5,120,120,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:01.00,0:00:07.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  1% BATTERY
+Dialogue: 3,0:00:02.20,0:00:04.40,TokyoImpact,,0,0,0,,{\fad(120,180)\fscx92\fscy92\t(0,180,\fscx103\fscy103)\t(180,300,\fscx100\fscy100)}PERNAH TERFIKIR?
+Dialogue: 4,0:00:00.80,0:00:02.76,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Pernah tak korang terfikir...
+Dialogue: 4,0:00:02.80,0:00:04.77,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}setiap kali kita cas telefon,
+Dialogue: 4,0:00:04.81,0:00:07.72,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}dari mana sebenarnya datangnya {\c&H1F94FF&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} ni?
+Dialogue: 4,0:00:07.76,0:00:09.99,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dan macam mana sesuatu yang lebih
+Dialogue: 4,0:00:10.03,0:00:12.94,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}kecil daripada habuk boleh menerangi sebuah
+Dialogue: 4,0:00:12.98,0:00:14.08,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}bandar?
+Dialogue: 1,0:00:15.40,0:00:34.70,ProgressBar,,0,0,0,,{\fad(250,250)}{\c&HFFD900&}REAKTOR{\c&H80F2F5F5&}   •   TURBIN   •   PENJANA   •   PENGHANTARAN   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:00:16.00,0:00:22.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  Simulasi pendidikan • Loji rekaan
+Dialogue: 4,0:00:15.80,0:00:18.33,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Bayangkan sebuah loji sebesar ni.
+Dialogue: 4,0:00:18.37,0:00:21.28,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dari luar, mungkin nampak macam kilang
+Dialogue: 4,0:00:21.32,0:00:22.42,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}biasa.
+Dialogue: 4,0:00:22.46,0:00:25.30,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Tapi di sebalik struktur konkrit yang
+Dialogue: 4,0:00:25.34,0:00:27.94,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}besar ni, satu proses berlaku pada
+Dialogue: 4,0:00:27.98,0:00:29.82,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}skala yang sangat kecil.
+Dialogue: 4,0:00:29.86,0:00:32.77,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Proses inilah yang menjadi sumber {\c&H1F94FF&\b1\fscx108\fscy108}HABA{\c&HF2F5F5&\b1\fscx100\fscy100}
+Dialogue: 4,0:00:32.81,0:00:34.58,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}untuk menjana {\c&H1F94FF&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 1,0:00:35.40,0:00:59.70,ProgressBar,,0,0,0,,{\fad(250,250)}{\c&HFFD900&}REAKTOR{\c&H80F2F5F5&}   •   TURBIN   •   PENJANA   •   PENGHANTARAN   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:00:36.00,0:00:42.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  URANIUM-235
+Dialogue: 3,0:00:43.00,0:00:46.20,TokyoImpact,,0,0,0,,{\fad(150,250)\c&H1F94FF&}PEMBELAHAN NUKLEUS
+Dialogue: 4,0:00:35.80,0:00:38.09,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Semuanya bermula dengan atom {\c&H1F94FF&\b1\fscx108\fscy108}URANIUM{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:00:38.13,0:00:41.24,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Apabila nukleus {\c&H1F94FF&\b1\fscx108\fscy108}URANIUM{\c&HF2F5F5&\b1\fscx100\fscy100} tertentu menyerap neutron,
+Dialogue: 4,0:00:41.28,0:00:43.63,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}ia boleh terbelah menjadi dua bahagian
+Dialogue: 4,0:00:43.67,0:00:44.77,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}yang lebih kecil.
+Dialogue: 4,0:00:44.81,0:00:47.23,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Proses ni dipanggil {\c&H1F94FF&\b1\fscx108\fscy108}PEMBELAHAN NUKLEUS{\c&HF2F5F5&\b1\fscx100\fscy100},
+Dialogue: 4,0:00:47.27,0:00:48.57,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}atau {\c&H1F94FF&\b1\fscx108\fscy108}NUCLEAR FISSION{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:00:48.61,0:00:51.59,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Tenaga dibebaskan, bersama beberapa {\c&H1F94FF&\b1\fscx108\fscy108}NEUTRON{\c&HF2F5F5&\b1\fscx100\fscy100} lain
+Dialogue: 4,0:00:51.63,0:00:54.36,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}yang boleh meneruskan tindak balas berantai.
+Dialogue: 4,0:00:54.40,0:00:56.82,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dalam reaktor, tindak balas ini dikawal
+Dialogue: 4,0:00:56.86,0:00:59.46,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}untuk menghasilkan {\c&H1F94FF&\b1\fscx108\fscy108}HABA{\c&HF2F5F5&\b1\fscx100\fscy100} secara berterusan.
+Dialogue: 1,0:01:00.40,0:01:24.70,ProgressBar,,0,0,0,,{\fad(250,250)}{\c&HFFD900&}REAKTOR{\c&H80F2F5F5&}   •   TURBIN   •   PENJANA   •   PENGHANTARAN   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:01:01.00,0:01:07.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  LITAR PRIMER
+Dialogue: 4,0:01:00.80,0:01:03.59,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Menariknya, {\c&H1F94FF&\b1\fscx108\fscy108}HABA{\c&HF2F5F5&\b1\fscx100\fscy100} tadi belum lagi menjadi
+Dialogue: 4,0:01:03.63,0:01:04.73,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&H1F94FF&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:01:04.77,0:01:06.44,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dalam reaktor jenis ini,
+Dialogue: 4,0:01:06.48,0:01:09.34,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}air bertekanan tinggi membawa {\c&H1F94FF&\b1\fscx108\fscy108}HABA{\c&HF2F5F5&\b1\fscx100\fscy100} keluar
+Dialogue: 4,0:01:09.38,0:01:10.70,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}dari teras reaktor.
+Dialogue: 4,0:01:10.74,0:01:13.32,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&H1F94FF&\b1\fscx108\fscy108}HABA{\c&HF2F5F5&\b1\fscx100\fscy100} itu dipindahkan kepada air dalam
+Dialogue: 4,0:01:13.36,0:01:16.36,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}satu litar berasingan melalui penjana {\c&H1F94FF&\b1\fscx108\fscy108}STIM{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:01:16.40,0:01:19.25,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Kedua-dua aliran air ini tidak bercampur.
+Dialogue: 4,0:01:19.29,0:01:21.73,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Air dalam litar kedua pula mendidih
+Dialogue: 4,0:01:21.77,0:01:24.84,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}dan bertukar menjadi {\c&H1F94FF&\b1\fscx108\fscy108}STIM{\c&HF2F5F5&\b1\fscx100\fscy100} bertekanan tinggi.
+Dialogue: 1,0:01:25.40,0:01:49.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   {\c&HFFD900&}TURBIN{\c&H80F2F5F5&}   •   PENJANA   •   PENGHANTARAN   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:01:26.00,0:01:32.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  STEAM TURBINE
+Dialogue: 4,0:01:25.80,0:01:28.38,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&H1F94FF&\b1\fscx108\fscy108}STIM{\c&HF2F5F5&\b1\fscx100\fscy100} yang terhasil tadi mengalir masuk
+Dialogue: 4,0:01:28.42,0:01:29.52,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}ke dalam {\c&H1F94FF&\b1\fscx108\fscy108}TURBIN{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:01:29.56,0:01:32.61,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Apabila {\c&H1F94FF&\b1\fscx108\fscy108}STIM{\c&HF2F5F5&\b1\fscx100\fscy100} mengembang melalui susunan bilah
+Dialogue: 4,0:01:32.65,0:01:35.56,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}ini, tenaganya menyebabkan {\c&H1F94FF&\b1\fscx108\fscy108}TURBIN{\c&HF2F5F5&\b1\fscx100\fscy100} berputar.
+Dialogue: 4,0:01:35.60,0:01:38.45,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Sekarang, tenaga {\c&H1F94FF&\b1\fscx108\fscy108}HABA{\c&HF2F5F5&\b1\fscx100\fscy100} dah bertukar menjadi
+Dialogue: 4,0:01:38.49,0:01:39.65,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&H1F94FF&\b1\fscx108\fscy108}TENAGA MEKANIKAL{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:01:39.69,0:01:41.25,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Selepas melalui {\c&H1F94FF&\b1\fscx108\fscy108}TURBIN{\c&HF2F5F5&\b1\fscx100\fscy100},
+Dialogue: 4,0:01:41.29,0:01:44.54,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&H1F94FF&\b1\fscx108\fscy108}STIM{\c&HF2F5F5&\b1\fscx100\fscy100} disejukkan dalam kondenser sehingga kembali
+Dialogue: 4,0:01:44.58,0:01:45.68,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}menjadi air.
+Dialogue: 4,0:01:45.72,0:01:48.57,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Air ini kemudiannya digunakan semula dalam
+Dialogue: 4,0:01:48.61,0:01:49.83,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}kitaran yang sama.
+Dialogue: 1,0:01:50.40,0:02:14.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   {\c&HFFD900&}PENJANA{\c&H80F2F5F5&}   •   PENGHANTARAN   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:01:51.00,0:01:57.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  20 kV • 50 Hz • 3 FASA
+Dialogue: 4,0:01:50.80,0:01:53.58,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Tapi {\c&HFFD900&\b1\fscx108\fscy108}TURBIN{\c&HF2F5F5&\b1\fscx100\fscy100} yang berputar sahaja masih
+Dialogue: 4,0:01:53.62,0:01:54.72,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}belum cukup.
+Dialogue: 4,0:01:54.76,0:01:58.05,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Aci {\c&HFFD900&\b1\fscx108\fscy108}TURBIN{\c&HF2F5F5&\b1\fscx100\fscy100} disambungkan kepada sebuah penjana
+Dialogue: 4,0:01:58.09,0:01:59.19,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:01:59.23,0:02:00.92,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Apabila rotor berputar,
+Dialogue: 4,0:02:00.96,0:02:03.96,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}medan magnet yang berubah mengaruh {\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100}
+Dialogue: 4,0:02:04.00,0:02:05.54,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}pada gegelung stator.
+Dialogue: 4,0:02:05.58,0:02:08.21,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Inilah prinsip {\c&HFFD900&\b1\fscx108\fscy108}ARUHAN ELEKTROMAGNET{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:02:08.25,0:02:10.59,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Daripada putaran mekanikal tadi,
+Dialogue: 4,0:02:10.63,0:02:14.00,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}kita akhirnya memperoleh bekalan {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} arus
+Dialogue: 4,0:02:14.04,0:02:14.85,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}ulang-alik {\c&HFFD900&\b1\fscx108\fscy108}TIGA FASA{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 1,0:02:15.40,0:02:39.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   {\c&HFFD900&}PENJANA{\c&H80F2F5F5&}   •   PENGHANTARAN   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:02:16.00,0:02:22.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  20 kV → 275 kV
+Dialogue: 3,0:02:25.00,0:02:30.00,TokyoImpact,,0,0,0,,{\fad(150,250)\c&HFFD900&}20 kV  →  275 kV\N{\fs44\c&HF2F5F5&}P_loss = I²R
+Dialogue: 4,0:02:15.80,0:02:17.78,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Sekarang kita dah ada {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:02:17.82,0:02:20.05,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Tapi kalau {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} ni nak dihantar
+Dialogue: 4,0:02:20.09,0:02:23.53,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}beratus-ratus kilometer, sebahagian tenaga akan hilang
+Dialogue: 4,0:02:23.57,0:02:25.09,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}sebagai {\c&HFFD900&\b1\fscx108\fscy108}HABA{\c&HF2F5F5&\b1\fscx100\fscy100} pada kabel.
+Dialogue: 4,0:02:25.13,0:02:28.51,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Jadi, {\c&HFFD900&\b1\fscx108\fscy108}TRANSFORMER{\c&HF2F5F5&\b1\fscx100\fscy100} penaik digunakan untuk meningkatkan
+Dialogue: 4,0:02:28.55,0:02:29.65,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:02:29.69,0:02:31.03,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Bagi kuasa yang sama,
+Dialogue: 4,0:02:31.07,0:02:33.68,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100} yang lebih tinggi membolehkan arus
+Dialogue: 4,0:02:33.72,0:02:34.82,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}dikurangkan.
+Dialogue: 4,0:02:34.86,0:02:36.58,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dan apabila {\c&HFFD900&\b1\fscx108\fscy108}ARUS{\c&HF2F5F5&\b1\fscx100\fscy100} berkurang,
+Dialogue: 4,0:02:36.62,0:02:39.30,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}kehilangan tenaga pada talian juga menjadi
+Dialogue: 4,0:02:39.34,0:02:39.85,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}jauh lebih rendah.
+Dialogue: 1,0:02:40.40,0:03:09.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   PENJANA   •   {\c&HFFD900&}PENGHANTARAN{\c&H80F2F5F5&}   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:02:41.00,0:02:47.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  132 kV • 275 kV • 500 kV
+Dialogue: 4,0:02:43.20,0:02:46.36,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dari sinilah bermulanya perjalanan {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} merentasi
+Dialogue: 4,0:02:46.40,0:02:47.77,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}jarak yang sangat jauh.
+Dialogue: 4,0:02:47.81,0:02:50.91,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Melalui rangkaian talian penghantaran {\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100} tinggi,
+Dialogue: 4,0:02:50.95,0:02:53.81,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}tenaga {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} boleh dihantar merentasi sungai,
+Dialogue: 4,0:02:53.85,0:02:55.76,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}bukit, hutan dan kawasan bandar.
+Dialogue: 4,0:02:55.80,0:02:57.23,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Di Semenanjung Malaysia,
+Dialogue: 4,0:02:57.27,0:03:00.79,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}rangkaian penghantaran menggunakan antaranya {\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100} seratus
+Dialogue: 4,0:03:00.83,0:03:01.93,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}tiga puluh dua,
+Dialogue: 4,0:03:01.97,0:03:03.76,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}dua ratus tujuh puluh lima dan
+Dialogue: 4,0:03:03.80,0:03:04.99,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}lima ratus {\c&HFFD900&\b1\fscx108\fscy108}KILOVOLT{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:03:05.03,0:03:07.95,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Semua ini membentuk sebahagian daripada rangkaian
+Dialogue: 4,0:03:07.99,0:03:09.60,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}GRID{\c&HF2F5F5&\b1\fscx100\fscy100} yang saling berhubung.
+Dialogue: 1,0:03:10.40,0:03:34.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   PENJANA   •   {\c&HFFD900&}PENGHANTARAN{\c&H80F2F5F5&}   •   PENGAGIHAN   •   PENGGUNA
+Dialogue: 2,0:03:11.00,0:03:17.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  275 kV → 132 kV → 33 kV
+Dialogue: 4,0:03:10.80,0:03:13.04,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Tapi bayangkan kalau dua ratus tujuh
+Dialogue: 4,0:03:13.08,0:03:15.51,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}puluh lima ribu volt disambungkan terus
+Dialogue: 4,0:03:15.55,0:03:16.65,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}ke rumah kita.
+Dialogue: 4,0:03:16.69,0:03:18.99,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Sudah tentu {\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100} itu terlalu tinggi
+Dialogue: 4,0:03:19.03,0:03:20.40,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}untuk kegunaan harian.
+Dialogue: 4,0:03:20.44,0:03:23.24,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Sebab itulah tenaga {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} melalui beberapa
+Dialogue: 4,0:03:23.28,0:03:24.52,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}peringkat {\c&HFFD900&\b1\fscx108\fscy108}PENCAWANG{\c&HF2F5F5&\b1\fscx100\fscy100}.
+Dialogue: 4,0:03:24.56,0:03:27.55,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Di sini, {\c&HFFD900&\b1\fscx108\fscy108}TRANSFORMER{\c&HF2F5F5&\b1\fscx100\fscy100} penurun mengurangkan voltan
+Dialogue: 4,0:03:27.59,0:03:31.38,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}secara berperingkat, manakala peralatan perlindungan membantu
+Dialogue: 4,0:03:31.42,0:03:34.72,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}mengasingkan bahagian sistem yang mengalami gangguan.
+Dialogue: 1,0:03:35.40,0:03:54.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   PENJANA   •   PENGHANTARAN   •   {\c&HFFD900&}PENGAGIHAN{\c&H80F2F5F5&}   •   PENGGUNA
+Dialogue: 2,0:03:36.00,0:03:42.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  33 kV → 11 kV → 400/230 V
+Dialogue: 4,0:03:35.80,0:03:38.11,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Apabila semakin hampir dengan pengguna,
+Dialogue: 4,0:03:38.15,0:03:41.22,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100} diturunkan lagi melalui rangkaian pengagihan.
+Dialogue: 4,0:03:41.26,0:03:42.50,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Di kawasan perumahan,
+Dialogue: 4,0:03:42.54,0:03:45.73,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}TRANSFORMER{\c&HF2F5F5&\b1\fscx100\fscy100} tempatan boleh menurunkan sebelas kilovolt
+Dialogue: 4,0:03:45.77,0:03:47.90,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}kepada {\c&HFFD900&\b1\fscx108\fscy108}EMPAT RATUS VOLT{\c&HF2F5F5&\b1\fscx100\fscy100} antara fasa,
+Dialogue: 4,0:03:47.94,0:03:49.72,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}atau {\c&HFFD900&\b1\fscx108\fscy108}DUA RATUS TIGA PULUH VOLT{\c&HF2F5F5&\b1\fscx100\fscy100}
+Dialogue: 4,0:03:49.76,0:03:51.18,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}antara fasa dan neutral.
+Dialogue: 4,0:03:51.22,0:03:53.93,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dari sini, bekalan {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} diagihkan mengikut
+Dialogue: 4,0:03:53.97,0:03:54.85,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}keperluan setiap pengguna.
+Dialogue: 1,0:03:55.40,0:04:14.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   PENJANA   •   PENGHANTARAN   •   PENGAGIHAN   •   {\c&HFFD900&}PENGGUNA{\c&H80F2F5F5&}
+Dialogue: 2,0:03:56.00,0:04:02.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  11 kV → 400 V • 3 Fasa
+Dialogue: 4,0:03:55.80,0:03:58.37,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Bagi kilang yang menggunakan kuasa {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100}
+Dialogue: 4,0:03:58.41,0:04:00.75,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}yang besar, bekalan boleh diterima pada
+Dialogue: 4,0:04:00.79,0:04:02.28,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100} yang lebih tinggi.
+Dialogue: 4,0:04:02.32,0:04:05.49,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Sesetengah kilang mempunyai pencawang dan {\c&HFFD900&\b1\fscx108\fscy108}TRANSFORMER{\c&HF2F5F5&\b1\fscx100\fscy100}
+Dialogue: 4,0:04:05.53,0:04:06.63,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}mereka sendiri.
+Dialogue: 4,0:04:06.67,0:04:09.37,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Bekalan {\c&HFFD900&\b1\fscx108\fscy108}TIGA FASA{\c&HF2F5F5&\b1\fscx100\fscy100} kemudiannya digunakan untuk
+Dialogue: 4,0:04:09.41,0:04:11.68,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}menggerakkan motor, mesin pengeluaran,
+Dialogue: 4,0:04:11.72,0:04:14.59,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}sistem automasi dan pelbagai peralatan industri.
+Dialogue: 1,0:04:15.40,0:04:29.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   PENJANA   •   PENGHANTARAN   •   PENGAGIHAN   •   {\c&HFFD900&}PENGGUNA{\c&H80F2F5F5&}
+Dialogue: 2,0:04:16.00,0:04:22.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  400/230 V • Komersial
+Dialogue: 4,0:04:15.80,0:04:16.90,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Di kedai pula,
+Dialogue: 4,0:04:16.94,0:04:19.29,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} digunakan hampir setiap masa.
+Dialogue: 4,0:04:19.33,0:04:21.49,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Daripada lampu dan penghawa dingin,
+Dialogue: 4,0:04:21.53,0:04:22.82,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}sampai ke peti sejuk,
+Dialogue: 4,0:04:22.86,0:04:24.90,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}mesin kopi dan sistem pembayaran.
+Dialogue: 4,0:04:24.94,0:04:28.02,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Setiap peralatan menukarkan tenaga {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} kepada
+Dialogue: 4,0:04:28.06,0:04:29.85,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}bentuk tenaga yang kita perlukan.
+Dialogue: 1,0:04:30.40,0:04:49.70,ProgressBar,,0,0,0,,{\fad(250,250)}REAKTOR   •   TURBIN   •   PENJANA   •   PENGHANTARAN   •   PENGAGIHAN   •   {\c&HFFD900&}PENGGUNA{\c&H80F2F5F5&}
+Dialogue: 2,0:04:31.00,0:04:37.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  230 V AC → 5 V DC • Contoh
+Dialogue: 4,0:04:30.80,0:04:33.36,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Akhirnya, {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} sampai ke rumah kita.
+Dialogue: 4,0:04:33.40,0:04:35.90,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Selepas melalui meter dan papan agihan,
+Dialogue: 4,0:04:35.94,0:04:38.57,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}bekalan {\c&HFFD900&\b1\fscx108\fscy108}ELEKTRIK{\c&HF2F5F5&\b1\fscx100\fscy100} disalurkan ke litar yang
+Dialogue: 4,0:04:38.61,0:04:39.71,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}berbeza.
+Dialogue: 4,0:04:39.75,0:04:42.18,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Bila kita sambungkan pengecas telefon,
+Dialogue: 4,0:04:42.22,0:04:45.30,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}{\c&HFFD900&\b1\fscx108\fscy108}ARUS{\c&HF2F5F5&\b1\fscx100\fscy100} ulang-alik daripada soket ditukarkan kepada
+Dialogue: 4,0:04:45.34,0:04:47.58,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}arus terus pada {\c&HFFD900&\b1\fscx108\fscy108}VOLTAN{\c&HF2F5F5&\b1\fscx100\fscy100} yang sesuai.
+Dialogue: 4,0:04:47.62,0:04:49.67,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dan {\c&HFFD900&\b1\fscx108\fscy108}BATERI{\c&HF2F5F5&\b1\fscx100\fscy100} telefon kita pun mula
+Dialogue: 4,0:04:49.71,0:04:49.85,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}dicas.
+Dialogue: 2,0:04:51.00,0:04:57.50,CalloutBadge,,0,0,0,,{\fad(220,260)}▸  DARI SEKECIL ATOM
+Dialogue: 3,0:04:53.00,0:04:56.40,TokyoImpact,,0,0,0,,{\fad(300,300)}DARI SEKECIL ATOM\N{\fs72\c&HFFD900&}HINGGA MENERANGI DUNIA.
+Dialogue: 3,0:04:56.60,0:04:59.60,CreditTitle,,0,0,0,,{\fad(400,600)}A FILM BY MARZUKI
+Dialogue: 4,0:04:50.80,0:04:52.16,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Dari sekecil {\c&HFFD900&\b1\fscx108\fscy108}ATOM{\c&HF2F5F5&\b1\fscx100\fscy100},
+Dialogue: 4,0:04:52.20,0:04:54.09,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}hinggalah ke tangan kita.
+Dialogue: 4,0:04:54.13,0:04:56.32,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}Satu perjalanan yang panjang,
+Dialogue: 4,0:04:56.36,0:04:59.23,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}untuk sesuatu yang kita gunakan setiap
+Dialogue: 4,0:04:59.27,0:04:59.85,KineticSub,,0,0,0,,{\move(960,992,960,968,0,180)\fad(130,140)\fscx96\fscy96\t(0,140,\fscx103\fscy103)\t(140,210,\fscx100\fscy100)}hari.

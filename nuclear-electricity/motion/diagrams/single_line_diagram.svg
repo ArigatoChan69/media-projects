@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" rx="16" fill="#07111F" fill-opacity="0.92" stroke="#00D9FF" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="40" y="42" fill="#F5F5F2" font-family="Inter, sans-serif" font-size="22" font-weight="700">GAMBAR RAJAH SATU GARIS (SINGLE-LINE DIAGRAM) • 50 Hz</text>
+  <line x1="80" y1="165" x2="1120" y2="165" stroke="#00D9FF" stroke-width="4"/>
+  <!-- Generator -->
+  <circle cx="110" cy="165" r="34" fill="#07111F" stroke="#E8BC65" stroke-width="4"/>
+  <text x="110" y="173" text-anchor="middle" fill="#E8BC65" font-family="Inter, sans-serif" font-size="26" font-weight="700">G</text>
+  <text x="110" y="226" text-anchor="middle" fill="#F5F5F2" font-family="Inter, sans-serif" font-size="16">20 kV</text>
+  <!-- Step-Up -->
+  <circle cx="290" cy="165" r="24" fill="#07111F" stroke="#00D9FF" stroke-width="3"/>
+  <circle cx="322" cy="165" r="24" fill="#07111F" stroke="#00D9FF" stroke-width="3"/>
+  <text x="306" y="226" text-anchor="middle" fill="#00D9FF" font-family="Inter, sans-serif" font-size="16" font-weight="700">275 kV</text>
+  <!-- Grid Substation 1 -->
+  <circle cx="540" cy="165" r="24" fill="#07111F" stroke="#00D9FF" stroke-width="3"/>
+  <circle cx="572" cy="165" r="24" fill="#07111F" stroke="#00D9FF" stroke-width="3"/>
+  <text x="556" y="226" text-anchor="middle" fill="#F5F5F2" font-family="Inter, sans-serif" font-size="16">132 kV → 33 kV</text>
+  <!-- Distribution Substation -->
+  <circle cx="800" cy="165" r="24" fill="#07111F" stroke="#FF941F" stroke-width="3"/>
+  <circle cx="832" cy="165" r="24" fill="#07111F" stroke="#FF941F" stroke-width="3"/>
+  <text x="816" y="226" text-anchor="middle" fill="#FF941F" font-family="Inter, sans-serif" font-size="16">11 kV → 400/230 V</text>
+  <!-- Consumers -->
+  <rect x="980" y="105" width="160" height="120" rx="10" fill="#13253D" stroke="#F5F5F2" stroke-width="2"/>
+  <text x="1060" y="142" text-anchor="middle" fill="#F5F5F2" font-family="Inter, sans-serif" font-size="15" font-weight="700">KILANG (11kV/400V)</text>
+  <text x="1060" y="172" text-anchor="middle" fill="#E8BC65" font-family="Inter, sans-serif" font-size="15" font-weight="700">KEDAI (400/230V)</text>
+  <text x="1060" y="202" text-anchor="middle" fill="#00D9FF" font-family="Inter, sans-serif" font-size="15" font-weight="700">RUMAH (230V)</text>
+</svg>

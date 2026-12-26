@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-26",
+  "checks": [
+    {
+      "file": "/data/home/.t3/scratch/2026-12-26-pasted-text-txt-t3-context-d1a65f5c/nuclear-electricity/output/final/Nuclear_Electricity_Marzuki_1080p60.mp4",
+      "exists": false,
+      "width": 0,
+      "height": 0,
+      "fps": "0/1",
+      "nb_frames": 0,
+      "duration_sec": 0.0,
+      "video_codec": "",
+      "pix_fmt": "",
+      "audio_codec": null,
+      "audio_sample_rate": null,
+      "audio_channels": null,
+      "passed": false,
+      "notes": [
+        "File does not exist"
+      ]
+    },
+    {
+      "file": "/data/home/.t3/scratch/2026-12-26-pasted-text-txt-t3-context-d1a65f5c/nuclear-electricity/output/clean/Nuclear_Electricity_Clean_1080p60.mp4",
+      "exists": false,
+      "width": 0,
+      "height": 0,
+      "fps": "0/1",
+      "nb_frames": 0,
+      "duration_sec": 0.0,
+      "video_codec": "",
+      "pix_fmt": "",
+      "audio_codec": null,
+      "audio_sample_rate": null,
+      "audio_channels": null,
+      "passed": false,
+      "notes": [
+        "File does not exist"
+      ]
+    },
+    {
+      "file": "/data/home/.t3/scratch/2026-12-26-pasted-text-txt-t3-context-d1a65f5c/nuclear-electricity/output/final/Nuclear_Electricity_Trailer_30s.mp4",
+      "exists": false,
+      "width": 0,
+      "height": 0,
+      "fps": "0/1",
+      "nb_frames": 0,
+      "duration_sec": 0.0,
+      "video_codec": "",
+      "pix_fmt": "",
+      "audio_codec": null,
+      "audio_sample_rate": null,
+      "audio_channels": null,
+      "passed": false,
+      "notes": [
+        "File does not exist"
+      ]
+    }
+  ],
+  "all_full_deliverables_present": false,
+  "missing_deliverables": [
+    "/data/home/.t3/scratch/2026-12-26-pasted-text-txt-t3-context-d1a65f5c/nuclear-electricity/output/final/Nuclear_Electricity_Marzuki_1080p60.mp4",
+    "/data/home/.t3/scratch/2026-12-26-pasted-text-txt-t3-context-d1a65f5c/nuclear-electricity/output/clean/Nuclear_Electricity_Clean_1080p60.mp4",
+    "/data/home/.t3/scratch/2026-12-26-pasted-text-txt-t3-context-d1a65f5c/nuclear-electricity/output/final/Nuclear_Electricity_Trailer_30s.mp4"
+  ]
+}
