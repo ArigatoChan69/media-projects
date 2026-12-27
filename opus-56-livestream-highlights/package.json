@@ -1,0 +1,29 @@
+{
+  "name": "livestream-highlights",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:01": "remotion render src/index.ts Highlight01 output/01_highlight.mp4 --codec=h264 --audio-codec=aac --fps=60 --concurrency=2 --browser-executable=/usr/bin/chromium",
+    "render:02": "remotion render src/index.ts Highlight02 output/02_highlight.mp4 --codec=h264 --audio-codec=aac --fps=60 --concurrency=2 --browser-executable=/usr/bin/chromium",
+    "render:03": "remotion render src/index.ts Highlight03 output/03_highlight.mp4 --codec=h264 --audio-codec=aac --fps=60 --concurrency=2 --browser-executable=/usr/bin/chromium",
+    "render:04": "remotion render src/index.ts Highlight04 output/04_highlight.mp4 --codec=h264 --audio-codec=aac --fps=60 --concurrency=2 --browser-executable=/usr/bin/chromium",
+    "render:05": "remotion render src/index.ts Highlight05 output/05_highlight.mp4 --codec=h264 --audio-codec=aac --fps=60 --concurrency=2 --browser-executable=/usr/bin/chromium",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.1.2"
+  }
+}

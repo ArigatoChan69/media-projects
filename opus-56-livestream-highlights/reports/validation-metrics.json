@@ -1,0 +1,157 @@
+[
+  {
+    "id": "01",
+    "file": "livestream-highlights/output/01_highlight.mp4",
+    "size_mb": 17.97,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "duration_s": 47.62,
+    "loudness": {
+      "integrated_lufs": -15.01,
+      "true_peak_dbtp": -1.43,
+      "loudness_range_lu": 3.7
+    },
+    "black_runs_gt_0_5s": 0,
+    "checks": {
+      "resolution_1920x1080": true,
+      "fps_60": true,
+      "vcodec_h264": true,
+      "acodec_aac": true,
+      "audio_48khz": true,
+      "duration_30_60s": true,
+      "true_peak_below_minus_1dbtp": true,
+      "no_unexpected_black_runs": true,
+      "srt_exists": true,
+      "thumbnail_exists": true
+    },
+    "passed": true
+  },
+  {
+    "id": "02",
+    "file": "livestream-highlights/output/02_highlight.mp4",
+    "size_mb": 19.54,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "duration_s": 57.41,
+    "loudness": {
+      "integrated_lufs": -15.6,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lu": 8.0
+    },
+    "black_runs_gt_0_5s": 0,
+    "checks": {
+      "resolution_1920x1080": true,
+      "fps_60": true,
+      "vcodec_h264": true,
+      "acodec_aac": true,
+      "audio_48khz": true,
+      "duration_30_60s": true,
+      "true_peak_below_minus_1dbtp": true,
+      "no_unexpected_black_runs": true,
+      "srt_exists": true,
+      "thumbnail_exists": true
+    },
+    "passed": true
+  },
+  {
+    "id": "03",
+    "file": "livestream-highlights/output/03_highlight.mp4",
+    "size_mb": 11.73,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "duration_s": 40.21,
+    "loudness": {
+      "integrated_lufs": -15.68,
+      "true_peak_dbtp": -1.49,
+      "loudness_range_lu": 9.1
+    },
+    "black_runs_gt_0_5s": 0,
+    "checks": {
+      "resolution_1920x1080": true,
+      "fps_60": true,
+      "vcodec_h264": true,
+      "acodec_aac": true,
+      "audio_48khz": true,
+      "duration_30_60s": true,
+      "true_peak_below_minus_1dbtp": true,
+      "no_unexpected_black_runs": true,
+      "srt_exists": true,
+      "thumbnail_exists": true
+    },
+    "passed": true
+  },
+  {
+    "id": "04",
+    "file": "livestream-highlights/output/04_highlight.mp4",
+    "size_mb": 20.39,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "duration_s": 59.82,
+    "loudness": {
+      "integrated_lufs": -15.63,
+      "true_peak_dbtp": -1.5,
+      "loudness_range_lu": 5.5
+    },
+    "black_runs_gt_0_5s": 0,
+    "checks": {
+      "resolution_1920x1080": true,
+      "fps_60": true,
+      "vcodec_h264": true,
+      "acodec_aac": true,
+      "audio_48khz": true,
+      "duration_30_60s": true,
+      "true_peak_below_minus_1dbtp": true,
+      "no_unexpected_black_runs": true,
+      "srt_exists": true,
+      "thumbnail_exists": true
+    },
+    "passed": true
+  },
+  {
+    "id": "05",
+    "file": "livestream-highlights/output/05_highlight.mp4",
+    "size_mb": 21.74,
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "duration_s": 58.3,
+    "loudness": {
+      "integrated_lufs": -16.4,
+      "true_peak_dbtp": -1.3,
+      "loudness_range_lu": 4.5
+    },
+    "black_runs_gt_0_5s": 0,
+    "checks": {
+      "resolution_1920x1080": true,
+      "fps_60": true,
+      "vcodec_h264": true,
+      "acodec_aac": true,
+      "audio_48khz": true,
+      "duration_30_60s": true,
+      "true_peak_below_minus_1dbtp": true,
+      "no_unexpected_black_runs": true,
+      "srt_exists": true,
+      "thumbnail_exists": true
+    },
+    "passed": true
+  }
+]

@@ -1,8 +1,26 @@
 # Video library
 
-[Music Video](#music-video) &nbsp; / &nbsp; [Technology](#technology) &nbsp; / &nbsp; [Documentary](#documentary) &nbsp; / &nbsp; [Solar Timur](#solar-timur) &nbsp; / &nbsp; [Shorts](#shorts) &nbsp; / &nbsp; [Downloads and restore guide](DOWNLOADS.md)
+[Livestream Highlights](#livestream-highlights) &nbsp; / &nbsp; [Music Video](#music-video) &nbsp; / &nbsp; [Technology](#technology) &nbsp; / &nbsp; [Documentary](#documentary) &nbsp; / &nbsp; [Solar Timur](#solar-timur) &nbsp; / &nbsp; [Shorts](#shorts) &nbsp; / &nbsp; [Downloads and restore guide](DOWNLOADS.md)
 
 Choose an original MP4 for full quality. For the embedded films below, you can also [open the screening room](https://github.com/ArigatoChan69/media-projects/issues/1).
+
+## Livestream Highlights
+
+### Farhan Helmy · Opus 5.6 Dumber or Dumb · 5 Highlights (1080p60)
+
+Five short-form landscape highlights (1920×1080, 60 FPS, H.264, AAC 48 kHz, -15 LUFS) edited in Remotion + TypeScript + FFmpeg with word-level Malay-English kinetic subtitles and Apple-keynote SaaS motion graphics.
+
+| # | Highlight | Duration | 1080p60 Original | 720p Preview (<9 MB) | Subtitles |
+|---|-----------|----------|------------------|----------------------|-----------|
+| 01 | **Kenapa Vibe Coding Selalu Rosak? Belajar Semantic Versioning Dulu** | 0:48 | [01_highlight.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/01_highlight.mp4) | [01_highlight_720p.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/01_highlight_720p.mp4) | [SRT](opus-56-livestream-highlights/output/01_highlight.srt) |
+| 02 | **Kat YouTube Pandai Explain Async/Await, Time Interview Sangkut** | 0:57 | [02_highlight.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/02_highlight.mp4) | [02_highlight_720p.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/02_highlight_720p.mp4) | [SRT](opus-56-livestream-highlights/output/02_highlight.srt) |
+| 03 | **Rage-Prompting AI Video Editor: "Is This a Swimming Pool, Bro?!"** | 0:40 | [03_highlight.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/03_highlight.mp4) | [03_highlight_720p.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/03_highlight_720p.mp4) | [SRT](opus-56-livestream-highlights/output/03_highlight.srt) |
+| 04 | **Screenshot vs Real-Time Screen Stream: Cara AI Kawal Komputer** | 1:00 | [04_highlight.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/04_highlight.mp4) | [04_highlight_720p.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/04_highlight_720p.mp4) | [SRT](opus-56-livestream-highlights/output/04_highlight.srt) |
+| 05 | **Go-To-Market Zaman AI: Multi-Channel Tapi Jangan Spam** | 0:58 | [05_highlight.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/05_highlight.mp4) | [05_highlight_720p.mp4](https://github.com/ArigatoChan69/media-projects/releases/download/opus-56-highlights-v1.0/05_highlight_720p.mp4) | [SRT](opus-56-livestream-highlights/output/05_highlight.srt) |
+
+[![Highlight 02 Thumbnail](opus-56-livestream-highlights/output/02_thumbnail.png)](https://github.com/ArigatoChan69/media-projects/releases/tag/opus-56-highlights-v1.0)
+
+[Browse production files](opus-56-livestream-highlights/) &nbsp; · &nbsp; [Highlight Selection Report](opus-56-livestream-highlights/reports/highlight-selection-report.md) &nbsp; · &nbsp; [Technical QA Report](opus-56-livestream-highlights/reports/technical-validation-report.md) &nbsp; · &nbsp; [Release downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/opus-56-highlights-v1.0)
 
 ## Music Video
 

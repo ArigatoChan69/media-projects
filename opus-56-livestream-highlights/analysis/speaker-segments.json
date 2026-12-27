@@ -1,0 +1,62 @@
+{
+  "01": {
+    "id": "01",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "duration": 59.5,
+    "motion_centroid": {
+      "cx_norm": 0.5006,
+      "cy_norm": 0.6059
+    },
+    "preview_frame": "previews/source_01.jpg"
+  },
+  "02": {
+    "id": "02",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "duration": 68.5,
+    "motion_centroid": {
+      "cx_norm": 0.4986,
+      "cy_norm": 0.5276
+    },
+    "preview_frame": "previews/source_02.jpg"
+  },
+  "03": {
+    "id": "03",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "duration": 60.5,
+    "motion_centroid": {
+      "cx_norm": 0.5391,
+      "cy_norm": 0.5047
+    },
+    "preview_frame": "previews/source_03.jpg"
+  },
+  "04": {
+    "id": "04",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "duration": 71.5,
+    "motion_centroid": {
+      "cx_norm": 0.5518,
+      "cy_norm": 0.5384
+    },
+    "preview_frame": "previews/source_04.jpg"
+  },
+  "05": {
+    "id": "05",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60.0,
+    "duration": 69.0,
+    "motion_centroid": {
+      "cx_norm": 0.5399,
+      "cy_norm": 0.5275
+    },
+    "preview_frame": "previews/source_05.jpg"
+  }
+}

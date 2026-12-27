@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:03,300
+korang kena belajar pasal semantic versioning
+
+2
+00:00:03,300 --> 00:00:03,480
+lah.
+
+3
+00:00:04,640 --> 00:00:06,780
+So dia ada major minor patch.
+
+4
+00:00:06,940 --> 00:00:09,980
+So major ni basically breaking changes.
+
+5
+00:00:10,680 --> 00:00:14,740
+So apabila Golang introduce version baru,
+
+6
+00:00:15,540 --> 00:00:18,380
+contoh daripada version 0 to 1,
+
+7
+00:00:18,560 --> 00:00:20,400
+ada breaking changes. Dan korang tengok function-function
+
+8
+00:00:20,400 --> 00:00:21,440
+yang ada atau tak ada kat situ.
+
+9
+00:00:21,440 --> 00:00:24,500
+So sebab apa aku cakap pasal ni adalah
+
+10
+00:00:24,500 --> 00:00:28,000
+sebab bila kau vibe code atau guna AI
+
+11
+00:00:28,000 --> 00:00:30,900
+untuk coding, dia akan install version-version
+
+12
+00:00:30,900 --> 00:00:33,680
+yang sembrono. Ataupun contoh macam kita orang
+
+13
+00:00:33,680 --> 00:00:36,720
+pakai Bun kan dekat box compute kan.
+
+14
+00:00:37,140 --> 00:00:39,200
+So kita kena tengok version tu.
+
+15
+00:00:39,480 --> 00:00:40,920
+Lepas tu kena tengok apa feature yang ada
+
+16
+00:00:40,920 --> 00:00:41,600
+kat version tu. So,
+
+17
+00:00:42,280 --> 00:00:44,020
+and then sebab AI ni dah outdated.
+
+18
+00:00:44,260 --> 00:00:46,740
+Kau campak dia documentation baru dia pandai
+
+19
+00:00:46,740 --> 00:00:47,600
+sikit lah kan. Siapa

@@ -1,0 +1,192 @@
+{
+  "livestream": {
+    "url": "https://www.youtube.com/live/_6t6tKg9Hh0?si=sH5I3J59lwHsVu1Z",
+    "video_id": "_6t6tKg9Hh0",
+    "title": "Opus 5.6 Dumber or Dumb",
+    "uploader": "farhanhelmycode",
+    "speaker": "Farhan Helmy",
+    "upload_date": "2026-12-23",
+    "duration_seconds": 6704,
+    "language": "Malay (ms) with English technical code-switching"
+  },
+  "scoring_weights": {
+    "opening_hook_strength": 0.25,
+    "standalone_context_clarity": 0.20,
+    "educational_or_entertainment_value": 0.20,
+    "emotional_impact": 0.15,
+    "audience_retention_potential": 0.10,
+    "visual_editing_potential": 0.10
+  },
+  "candidates": [
+    {
+      "id": "C01",
+      "slug": "uniten_network_programming_trauma",
+      "start_s": 715.0,
+      "end_s": 786.0,
+      "topic": "UNITEN Advanced Network Programming lab trauma (C# terminal chat before AI)",
+      "scores": { "opening_hook_strength": 82, "standalone_context_clarity": 85, "educational_or_entertainment_value": 80, "emotional_impact": 84, "audience_retention_potential": 80, "visual_editing_potential": 78 },
+      "weighted_score": 81.9,
+      "selected": false,
+      "notes": "Relatable university story, slightly over 60s without heavy trimming."
+    },
+    {
+      "id": "C02",
+      "slug": "api_is_not_just_rest",
+      "start_s": 1024.0,
+      "end_s": 1099.0,
+      "topic": "Realizing API means standard library interfaces, not just REST/GraphQL",
+      "scores": { "opening_hook_strength": 78, "standalone_context_clarity": 82, "educational_or_entertainment_value": 84, "emotional_impact": 68, "audience_retention_potential": 76, "visual_editing_potential": 82 },
+      "weighted_score": 78.7,
+      "selected": false,
+      "notes": "Good beginner dev insight, though slower pacing."
+    },
+    {
+      "id": "C03",
+      "slug": "semver_and_vibe_coding_reality",
+      "start_s": 1198.5,
+      "end_s": 1248.0,
+      "topic": "Why Semantic Versioning & fresh documentation matter when vibe coding with AI",
+      "scores": { "opening_hook_strength": 91, "standalone_context_clarity": 93, "educational_or_entertainment_value": 94, "emotional_impact": 80, "audience_retention_potential": 90, "visual_editing_potential": 92 },
+      "weighted_score": 90.35,
+      "selected": true,
+      "highlight_slot": "01",
+      "notes": "Crisp 49s standalone thesis directly relevant to AI coding workflows."
+    },
+    {
+      "id": "C04",
+      "slug": "async_await_youtube_vs_interview",
+      "start_s": 2120.5,
+      "end_s": 2178.5,
+      "topic": "Explaining async/await non-blocking (1 vs 100 requests) + interview joke",
+      "scores": { "opening_hook_strength": 93, "standalone_context_clarity": 92, "educational_or_entertainment_value": 95, "emotional_impact": 84, "audience_retention_potential": 92, "visual_editing_potential": 96 },
+      "weighted_score": 92.05,
+      "selected": true,
+      "highlight_slot": "02",
+      "notes": "Hilarious relatable hook followed by a clean visualizable explanation of non-blocking concurrency."
+    },
+    {
+      "id": "C05",
+      "slug": "netcat_discovery_for_web_devs",
+      "start_s": 2413.5,
+      "end_s": 2477.5,
+      "topic": "Web developer discovering Netcat (nc) sends raw bytes over TCP without HTTP",
+      "scores": { "opening_hook_strength": 80, "standalone_context_clarity": 84, "educational_or_entertainment_value": 88, "emotional_impact": 78, "audience_retention_potential": 82, "visual_editing_potential": 84 },
+      "weighted_score": 82.7,
+      "selected": false,
+      "notes": "Strong aha moment, overlaps slightly with technical education slot taken by C04."
+    },
+    {
+      "id": "C06",
+      "slug": "balas_dendam_uniten_pitch",
+      "start_s": 2613.5,
+      "end_s": 2653.5,
+      "topic": "Recapping the revenge mission: building the UNITEN C# terminal chat with Opus 5.6",
+      "scores": { "opening_hook_strength": 83, "standalone_context_clarity": 88, "educational_or_entertainment_value": 76, "emotional_impact": 82, "audience_retention_potential": 80, "visual_editing_potential": 78 },
+      "weighted_score": 81.65,
+      "selected": false,
+      "notes": "Good summary, less substantive than C03/C04."
+    },
+    {
+      "id": "C07",
+      "slug": "terminal_chat_works_live",
+      "start_s": 2917.5,
+      "end_s": 2962.5,
+      "topic": "Two-terminal C# chat working live ('Jadi bai! Jadi doh chat!')",
+      "scores": { "opening_hook_strength": 76, "standalone_context_clarity": 74, "educational_or_entertainment_value": 75, "emotional_impact": 86, "audience_retention_potential": 78, "visual_editing_potential": 80 },
+      "weighted_score": 77.5,
+      "selected": false,
+      "notes": "Great payoff for live viewers, weaker standalone opening hook."
+    },
+    {
+      "id": "C08",
+      "slug": "websocket_vs_sse_vs_polling",
+      "start_s": 3116.0,
+      "end_s": 3163.0,
+      "topic": "Comparing WebSockets vs SSE (one-way AI streaming) vs Polling",
+      "scores": { "opening_hook_strength": 79, "standalone_context_clarity": 85, "educational_or_entertainment_value": 88, "emotional_impact": 70, "audience_retention_potential": 80, "visual_editing_potential": 90 },
+      "weighted_score": 81.85,
+      "selected": false,
+      "notes": "Clean technical comparison, C04 has stronger hook and personality."
+    },
+    {
+      "id": "C09",
+      "slug": "startup_founder_wearing_all_hats",
+      "start_s": 3269.5,
+      "end_s": 3300.5,
+      "topic": "Startup founder reality: hiring after funding, doing meetings, support & content solo",
+      "scores": { "opening_hook_strength": 77, "standalone_context_clarity": 84, "educational_or_entertainment_value": 78, "emotional_impact": 82, "audience_retention_potential": 76, "visual_editing_potential": 74 },
+      "weighted_score": 78.95,
+      "selected": false,
+      "notes": "Authentic founder moment, short and lower visual potential than C14."
+    },
+    {
+      "id": "C10",
+      "slug": "computer_use_screenshots_vs_realtime_stream",
+      "start_s": 4369.0,
+      "end_s": 4430.5,
+      "topic": "Technical architecture: Screenshot-based Computer Use vs Real-Time Screen Streaming & Box Compute V2",
+      "scores": { "opening_hook_strength": 88, "standalone_context_clarity": 91, "educational_or_entertainment_value": 94, "emotional_impact": 78, "audience_retention_potential": 89, "visual_editing_potential": 94 },
+      "weighted_score": 89.0,
+      "selected": true,
+      "highlight_slot": "04",
+      "notes": "High-signal AI engineering insight directly from a founder building cloud computer-use infra."
+    },
+    {
+      "id": "C11",
+      "slug": "box_compute_v2_display_engine",
+      "start_s": 4628.0,
+      "end_s": 4675.0,
+      "topic": "Box Compute V2 display streaming engine so agents decide faster on Meta Ads & browsers",
+      "scores": { "opening_hook_strength": 75, "standalone_context_clarity": 80, "educational_or_entertainment_value": 82, "emotional_impact": 72, "audience_retention_potential": 76, "visual_editing_potential": 80 },
+      "weighted_score": 77.55,
+      "selected": false,
+      "notes": "Continuation of C10; C10 is much more self-contained and insightful."
+    },
+    {
+      "id": "C12",
+      "slug": "agent_harness_vs_portable_skills",
+      "start_s": 4964.0,
+      "end_s": 5013.5,
+      "topic": "Why AI agent harnesses & memory aren't portable, but Skills transfer seamlessly",
+      "scores": { "opening_hook_strength": 82, "standalone_context_clarity": 86, "educational_or_entertainment_value": 89, "emotional_impact": 74, "audience_retention_potential": 82, "visual_editing_potential": 85 },
+      "weighted_score": 83.3,
+      "selected": false,
+      "notes": "Strong technical nuance, runner-up to C10."
+    },
+    {
+      "id": "C13",
+      "slug": "rage_prompting_ai_swimming_pool",
+      "start_s": 5382.0,
+      "end_s": 5432.5,
+      "topic": "Voice rage-prompting an AI video editor ('Is this a Barisan Nasional party? Is this a swimming pool?')",
+      "scores": { "opening_hook_strength": 98, "standalone_context_clarity": 94, "educational_or_entertainment_value": 95, "emotional_impact": 97, "audience_retention_potential": 96, "visual_editing_potential": 92 },
+      "weighted_score": 95.65,
+      "selected": true,
+      "highlight_slot": "03",
+      "notes": "Peak viral/entertainment moment of the entire 2-hour stream. Unfiltered, hilarious, instant hook."
+    },
+    {
+      "id": "C14",
+      "slug": "gtm_at_scale_ai_era_stay_human",
+      "start_s": 5628.5,
+      "end_s": 5687.5,
+      "topic": "Go-To-Market in the AI era: old gurus said 1 channel, AI unlocks multi-channel—just stay human & don't spam",
+      "scores": { "opening_hook_strength": 89, "standalone_context_clarity": 93, "educational_or_entertainment_value": 92, "emotional_impact": 86, "audience_retention_potential": 90, "visual_editing_potential": 90 },
+      "weighted_score": 90.15,
+      "selected": true,
+      "highlight_slot": "05",
+      "notes": "Memorable founder takeaway with strong contrast (Old GTM vs AI-Era GTM) and authentic closing advice."
+    },
+    {
+      "id": "C15",
+      "slug": "ai_only_works_after_getting_scolded",
+      "start_s": 5874.0,
+      "end_s": 5913.0,
+      "topic": "Reaction after rage-prompting: 'Setelah aku rasa memang kena maki dia sikit baru dia ni'",
+      "scores": { "opening_hook_strength": 84, "standalone_context_clarity": 72, "educational_or_entertainment_value": 80, "emotional_impact": 86, "audience_retention_potential": 82, "visual_editing_potential": 76 },
+      "weighted_score": 80.1,
+      "selected": false,
+      "notes": "Funny callback to C13, requires prior context from C13."
+    }
+  ]
+}
