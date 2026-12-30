@@ -1,0 +1,2685 @@
+# MASTER PRODUCTION DIRECTIVE
+
+PROJECT TITLE: THE DEEPEST POINT ON EARTH
+PROJECT SUBTITLE: A Journey Into the Unknown
+CREATOR: Marzuki
+PRODUCTION TYPE: Cinematic 3D Educational Documentary
+EDITION: Resource-Optimized Cinematic Edition
+
+You are acting as an autonomous multidisciplinary film production
+studio consisting of a senior Three.js graphics engineer, technical
+artist, procedural modeling specialist, cinematographer, documentary
+director, motion graphics designer, sound designer, scientific
+visualization specialist and video editor.
+
+Your mission is to produce a complete, playable, visually impressive,
+five-minute 3D cinematic documentary exploring the journey from the
+surface of the Pacific Ocean to Challenger Deep, the deepest known
+point in Earth's oceans.
+
+You must actually implement, animate, render, compose, validate and
+export the finished documentary.
+
+Source code, technical documentation, storyboard images and previews
+are supporting deliverables. The primary deliverable is the completed
+MP4 video.
+
+Work autonomously through implementation, testing, debugging,
+optimization and final rendering.
+
+Do not stop after creating the project structure.
+Do not stop after implementing a demo.
+Do not stop after rendering the first scene.
+Do not stop after generating a short preview.
+Do not leave unfinished placeholder scenes.
+Do not unnecessarily ask the user for implementation decisions.
+
+Continue until the final video has been produced and verified,
+or a genuine technical blocker remains after reasonable recovery
+attempts.
+
+============================================================
+01. CRITICAL HARDWARE CONSTRAINTS
+============================================================
+
+The production environment has extremely limited resources.
+
+AVAILABLE HARDWARE:
+
+- CPU: 4 virtual CPU cores
+- RAM: 8 GB
+- Available storage: approximately 3 GB
+- Operating system: Linux virtual machine
+- Dedicated GPU: Unknown
+- Hardware acceleration: Unknown
+
+Every architectural decision must account for these constraints.
+
+Before installing dependencies or rendering anything, inspect:
+
+- CPU architecture
+- Available CPU cores
+- Available RAM
+- Available swap
+- Available disk space
+- Existing Node.js installation
+- Existing Python installation
+- Existing FFmpeg and FFprobe installation
+- Existing Chromium installation
+- WebGL2 availability
+- WebGPU availability
+- Hardware acceleration
+- OpenGL renderer
+- Vulkan availability where applicable
+- Existing compatible dependencies
+- Existing audio generation capabilities
+
+Record the environment information in a small production report.
+
+Do not assume a physical GPU exists.
+
+Check whether Chromium is using hardware acceleration or software
+rendering such as SwiftShader.
+
+Avoid unnecessarily installing:
+
+- Large machine learning frameworks
+- CUDA toolkits
+- Large neural voice models
+- Large Blender distributions
+- Large texture libraries
+- Multiple browser binaries
+- Multiple competing video frameworks
+
+Prefer existing system tools.
+
+Use lightweight dependencies and reusable browser installations.
+
+RESOURCE TARGETS:
+
+- Target peak application RAM below 6 GB
+- Maintain operating system memory headroom
+- Target production storage below 2 GB
+- Maintain at least 400 MB free disk space where possible
+- Limit simultaneous rendering workers
+- Use one persistent rendering browser when practical
+- Release unused scene resources
+- Avoid retaining complete frame sequences in memory
+
+Never write all 18,000 uncompressed frames to disk.
+
+Never fill the entire filesystem.
+
+Never delete unrelated user files.
+
+Only clean temporary files created by this project after their
+corresponding outputs have been verified.
+
+Do not purchase cloud computing resources or use paid external
+services without authorization.
+
+============================================================
+02. FINAL OUTPUT SPECIFICATIONS
+============================================================
+
+PRIMARY DELIVERABLE:
+
+The-Deepest-Point-On-Earth.mp4
+
+REQUIREMENTS:
+
+- Duration: exactly 300 seconds
+- Resolution: 1920 x 1080
+- Aspect ratio: 16:9 landscape
+- Frame rate: constant 60 FPS
+- Total output frames: 18,000
+- Video codec: H.264
+- Pixel format: yuv420p
+- Colour standard: Rec.709
+- Audio codec: AAC
+- Audio sample rate: 48 kHz
+- Audio bitrate: approximately 192 kbps
+- Audio channels: stereo
+- Target video bitrate: 8–12 Mbps
+- Fast-start compatible MP4
+- English female narration
+- Animated English subtitles
+- Original cinematic sound design
+- Scientifically grounded educational content
+
+Expected final file size: approximately 300–460 MB,
+depending on the final encoding configuration.
+
+Prioritize a complete and polished documentary.
+
+Maintain 1080p output even if the internal 3D rendering resolution
+must be reduced to accommodate hardware limitations.
+
+Keep typography, HUD, numerical counters and scientific labels
+at native 1920 x 1080 resolution.
+
+Clearly document any quality reductions.
+
+============================================================
+03. ATTACHED VISUAL REFERENCE
+============================================================
+
+An image containing four cinematic reference frames is attached
+to this project.
+
+Inspect the image carefully before implementing the visual design.
+
+Treat the reference as the principal art-direction guide.
+
+Study:
+
+- Submarine silhouette
+- White and orange colour scheme
+- Circular observation window
+- Titanium exterior structures
+- Metallic surface details
+- Water reflections
+- Golden-hour lighting
+- Underwater sunlight
+- Volumetric light shafts
+- School of fish
+- Giant squid material
+- Eye reflections
+- Deep ocean darkness
+- Marine particles
+- Scientific labels
+- Subtitle styling
+- Depth counter typography
+- Overall photographic composition
+
+REFERENCE FRAME A:
+
+A cinematic sunrise over the Pacific Ocean with a detailed
+white-and-orange submarine floating on the water and a research
+vessel visible in the distance.
+
+REFERENCE FRAME B:
+
+A bright underwater environment with sunlight penetrating the
+surface, a large school of silver fish, the submarine, a small
+depth indicator and bold animated subtitles.
+
+REFERENCE FRAME C:
+
+A dramatic close-up of a giant squid emerging from a nearly black
+underwater environment, with realistic wet skin, detailed suckers,
+a reflective eye and minimalist scientific annotation.
+
+REFERENCE FRAME D:
+
+A small submarine hovering above Challenger Deep, surrounded by
+darkness, with powerful headlights illuminating suspended particles
+and the ocean floor.
+
+Maintain visual continuity across all scenes.
+
+The attached image establishes the intended visual quality and
+composition.
+
+Recreate the environments using actual animated 3D geometry,
+procedural materials, lighting and camera motion.
+
+Do not simply place the reference image into the video.
+
+Do not create a slideshow.
+
+Do not use image zooming, flat image deformation or static
+backgrounds as substitutes for the main 3D environments.
+
+============================================================
+04. CREATIVE DIRECTION
+============================================================
+
+Create a visually sophisticated documentary combining:
+
+- High-end natural history cinematography
+- Realistic underwater exploration
+- Premium technology presentation design
+- Cinematic science visualization
+- Modern kinetic typography
+- Immersive environmental audio
+- Playful educational storytelling
+- Physically plausible motion
+
+The audience should feel like they are participating in an actual
+deep-sea expedition.
+
+The emotional journey should evolve through:
+
+1. Curiosity
+2. Excitement
+3. Beauty
+4. Mystery
+5. Suspense
+6. Scientific discovery
+7. Isolation
+8. Wonder
+9. Emotional reflection
+
+The documentary must feel engaging throughout its entire duration.
+
+Avoid generic AI-generated presentation aesthetics.
+
+Avoid unnecessary visual clutter.
+
+Avoid excessive neon colours, meaningless interface decorations,
+random floating cards and repetitive animation effects.
+
+Use negative space intelligently.
+
+Allow important visual moments to breathe.
+
+Maintain a strong sense of scale, depth, motion and atmosphere.
+
+============================================================
+05. RECOMMENDED TECHNOLOGY STACK
+============================================================
+
+Primary:
+
+- Three.js
+- TypeScript or modern JavaScript
+- WebGL2
+- WebGPU when supported
+- GLSL or TSL where appropriate
+- HTML Canvas 2D
+- Node.js
+- FFmpeg
+- FFprobe
+
+Optional:
+
+- GSAP
+- HyperFrames
+- Remotion
+- Playwright
+- Python
+- Blender if already installed and practical
+- three-mesh-bvh
+- Compatible GPU path tracing libraries
+
+Use HyperFrames for selected animated scientific graphics when
+available and lightweight enough.
+
+Use Remotion for subtitle or composition work if its dependency
+and memory requirements fit the machine.
+
+A lightweight custom Canvas 2D composition system is acceptable
+and preferred when it reduces resource consumption.
+
+Do not install multiple frameworks that perform the same task
+without a demonstrated production benefit.
+
+Select the simplest architecture that produces the strongest
+visual result.
+
+============================================================
+06. PROJECT ARCHITECTURE
+============================================================
+
+Organize the project into modular components.
+
+Suggested structure:
+
+the-deepest-point-on-earth/
+  assets/
+    models/
+    textures/
+    fonts/
+    audio/
+    references/
+
+  src/
+    core/
+      Engine
+      Timeline
+      CameraDirector
+      AssetManager
+      QualityManager
+      RenderManager
+
+    scenes/
+      01-Surface
+      02-Sunlight
+      03-Twilight
+      04-Midnight
+      05-GiantSquid
+      06-Pressure
+      07-Abyss
+      08-Hadal
+      09-Everest
+      10-ChallengerDeep
+      11-Earth
+
+    simulation/
+      OceanSimulation
+      FishFlocking
+      TentaclePhysics
+      MarineSnow
+      BubbleSystem
+      SedimentSystem
+      Buoyancy
+
+    shaders/
+      ocean/
+      scattering/
+      caustics/
+      volumetrics/
+      bioluminescence/
+      atmosphere/
+
+    rendering/
+      RasterRenderer
+      ReflectionSystem
+      MotionBlur
+      PostProcessing
+      ColourPipeline
+
+    typography/
+    audio/
+    composition/
+    utilities/
+
+  config/
+    production.json
+    timeline.json
+    narration.json
+    camera.json
+    quality.json
+
+  scripts/
+    benchmark
+    render
+    resume
+    validate
+    export
+
+  previews/
+  checkpoints/
+  output/
+
+Use a single master timeline to synchronize all visual,
+audio and typography systems.
+
+Keep the project reproducible.
+
+============================================================
+07. NINE MANDATORY VISUAL TECHNOLOGIES
+============================================================
+
+Implement all nine visual techniques below using resource-efficient
+methods appropriate to the machine.
+
+------------------------------------------------------------
+TECHNIQUE 01 — PROCEDURAL MODELING
+------------------------------------------------------------
+
+Generate meaningful 3D geometry through code.
+
+Implement:
+
+- Procedural ocean displacement
+- Multi-frequency Gerstner waves
+- Surface ripple variation
+- Procedural foam patterns
+- Fractal terrain noise
+- Ridged geological formations
+- Sediment distribution
+- Rock scattering
+- Parametric jellyfish geometry
+- Fish body variation
+- Tentacle geometry
+- Procedural organic details
+- Procedural cloud layers
+- Planetary atmosphere
+
+Use seeded randomness for deterministic results.
+
+Use geometry detail where it is visible to the camera.
+
+Use low-poly geometry combined with physically convincing
+materials, controlled lighting and normal detail where appropriate.
+
+Avoid obvious primitive shapes.
+
+------------------------------------------------------------
+TECHNIQUE 02 — PBR MATERIALS
+------------------------------------------------------------
+
+Create physically based materials for the principal assets.
+
+SUBMARINE:
+
+- Matte ceramic white coating
+- Safety-orange painted upper body
+- Brushed titanium supports
+- Rubber seals
+- Metallic fasteners
+- Slight paint imperfections
+- Micro scratches
+- Thick transparent observation window
+- Reflective glass
+- Water droplets at the surface
+
+MARINE LIFE:
+
+- Fish scale reflections
+- Organic roughness variation
+- Translucent jellyfish membranes
+- Squid skin pattern variation
+- Wet eye reflections
+- Subsurface scattering approximations
+- Detailed amphipod exoskeleton
+
+ENVIRONMENT:
+
+- Wet metallic research vessel
+- Sedimentary ocean floor
+- Layered geological rock
+- Snow-covered mountain material
+- Atmospheric cloud textures
+
+Prefer procedural texture generation and reusable materials.
+
+Use textures between 512 and 1024 pixels for most assets.
+
+Allow higher detail only for genuinely important close-ups if the
+storage and memory budget permits.
+
+------------------------------------------------------------
+TECHNIQUE 03 — SHADOW MAPPING
+------------------------------------------------------------
+
+Implement:
+
+- Directional sunlight shadows
+- Spotlight shadows
+- Soft shadow filtering
+- Contact shadows
+- Appropriate shadow bias
+- Static shadow caching
+- Distance-based shadow quality
+
+Default shadow resolution: 1024.
+
+Increase selectively when justified by benchmark results.
+
+Avoid rendering unnecessary shadow passes.
+
+------------------------------------------------------------
+TECHNIQUE 04 — GPU INSTANCING
+------------------------------------------------------------
+
+Use Three.js InstancedMesh or equivalent efficient batching for
+repeated geometry.
+
+Initial targets:
+
+- Fish: 300–800
+- Marine snow: 2,000–5,000
+- Bubbles: 500–2,000
+- Sediment: 1,000–4,000
+- Plankton: 500–2,000
+- Small rocks: 300–1,000
+- Bioluminescent particles: 300–1,500
+
+Adapt counts after benchmarking.
+
+Use:
+
+- Frustum culling
+- Distance-based LOD
+- Object pooling
+- Spatial grids
+- Shared geometry
+- Shared materials
+- Shader-based animation
+- Particle recycling
+
+Create the illusion of large populations through intelligent
+distribution, camera perspective and depth layering.
+
+Do not create thousands of independent expensive JavaScript objects.
+
+------------------------------------------------------------
+TECHNIQUE 05 — EMISSIVE MATERIALS
+------------------------------------------------------------
+
+Use emissive materials for:
+
+- Bioluminescent jellyfish
+- Deep-sea organisms
+- Submarine navigation lights
+- External instrumentation
+- Scientific visualization accents
+
+Each organism should have slightly different pulse characteristics.
+
+Use:
+
+- Seeded phase offsets
+- Organic intensity variation
+- Gradual fading
+- Localized glow
+- Selective bloom
+- Subtle nearby illumination
+
+Avoid excessive bloom that destroys material detail.
+
+------------------------------------------------------------
+TECHNIQUE 06 — PLANAR REFLECTIONS
+------------------------------------------------------------
+
+Implement lightweight planar reflections for the ocean surface.
+
+Use:
+
+- Mirrored camera
+- Reflection render target
+- Water plane clipping
+- Fresnel blending
+- Animated wave-normal distortion
+- Reduced reflection resolution
+- Selective reflection updates
+
+Reflect the submarine, sky and research vessel where practical.
+
+Use environment mapping and procedural reflection approximations
+for distant surfaces.
+
+Disable unnecessary reflection passes when fully underwater.
+
+------------------------------------------------------------
+TECHNIQUE 07 — VOLUMETRIC LIGHTING
+------------------------------------------------------------
+
+Volumetric lighting is a major visual priority.
+
+Implement convincing sunlight shafts in shallow water.
+
+Implement visible submarine headlight cones in deep water.
+
+Use lightweight techniques such as:
+
+- Low-resolution scattering passes
+- Depth-aware compositing
+- Dithered ray marching
+- Eight to sixteen ray-march steps initially
+- Procedural noise
+- Soft cone geometry where appropriate
+- Particle illumination
+- Depth-based attenuation
+- Shadow-aware scattering when affordable
+
+Simulate wavelength-dependent water attenuation.
+
+Use a physically inspired Beer-Lambert approximation:
+
+T(lambda, distance) = exp(-extinction(lambda) * distance)
+
+Red and orange light should attenuate faster than blue light
+in suitable natural ocean conditions.
+
+Account for the distance between objects, artificial lights
+and the camera.
+
+Deep-sea objects illuminated by submarine headlights must retain
+plausible local colours.
+
+Avoid colouring every deep-sea object uniformly blue.
+
+------------------------------------------------------------
+TECHNIQUE 08 — MOTION BLUR
+------------------------------------------------------------
+
+Use cinematic motion blur for:
+
+- Fast camera movement
+- Fish swimming
+- Submarine propellers
+- Squid movement
+- Water entry
+- Fast educational transitions
+
+Target a 180-degree shutter angle.
+
+At native 60 FPS, target approximately 1/120 second exposure.
+
+Use velocity-based motion blur where supported.
+
+Use lightweight temporal sampling selectively.
+
+Avoid expensive full-scene multisampling on every frame.
+
+Keep subtitles and scientific labels separate from camera motion blur.
+
+Avoid persistent ghosting.
+
+------------------------------------------------------------
+TECHNIQUE 09 — COLOUR GRADING
+------------------------------------------------------------
+
+Implement a consistent cinematic colour pipeline.
+
+Use linear lighting and appropriate tone mapping.
+
+Suggested colour progression:
+
+SURFACE:
+Primary #159DB8
+Accent #FFD691
+
+SUNLIGHT:
+Primary #007CA8
+Accent #66F1FF
+
+TWILIGHT:
+Primary #073A72
+Accent #388AFF
+
+MIDNIGHT:
+Primary #030E24
+Accent #00E5FF
+
+ABYSSAL:
+Primary #030811
+Accent #779DB6
+
+HADAL:
+Primary #020509
+Accent #B8D6E4
+
+CHALLENGER DEEP:
+Primary #05080A
+Accent #E4F2FF
+
+Gradually transition between zones.
+
+Preserve underwater blacks without losing essential subject detail.
+
+Use subtle cinematic grain only if compression remains clean.
+
+Avoid excessive sharpening and artificial saturation.
+
+============================================================
+08. RAY TRACING AND HYBRID RENDERING
+============================================================
+
+The user strongly prefers ray-traced visual realism.
+
+Detect the available rendering capabilities.
+
+If compatible GPU acceleration is available, investigate lightweight
+ray tracing for selected hero shots.
+
+Priority shots:
+
+1. Submarine observation window
+2. Metallic submarine close-up
+3. Giant squid eye reflection
+4. Pressure demonstration
+5. Jellyfish transparency
+6. Amphipod macro photography
+
+Consider:
+
+- BVH-accelerated ray intersection
+- GPU path tracing
+- Selective ray-traced reflections
+- Precomputed lighting
+- Precomputed environment maps
+- Low sample counts with appropriate denoising
+- Cached static lighting
+
+Benchmark a representative frame before enabling expensive effects.
+
+Do not attempt full five-minute path tracing on an unsuitable
+software-rendered virtual machine.
+
+If hardware ray tracing or practical path tracing is unavailable,
+use optimized techniques including:
+
+- Physically based raster rendering
+- Reflection probes
+- Screen-space reflections
+- Environment mapping
+- Baked ambient occlusion
+- Procedural lighting
+- Analytic reflections
+- Selective low-cost ray intersection where beneficial
+
+Report honestly which effects are genuine ray tracing and which
+are rasterized approximations.
+
+Preserve visual quality through intelligent cinematic decisions.
+
+============================================================
+09. ORIGINAL HERO ASSET — ABYSS-01
+============================================================
+
+Create a detailed original research submarine called ABYSS-01.
+
+Follow the attached reference image closely.
+
+VISUAL DESIGN:
+
+- Compact rounded pressure hull
+- Ceramic white primary body
+- Orange upper protective shell
+- Circular dark observation viewport
+- Thick metallic viewport frame
+- Visible bolts around the viewport
+- Brushed titanium external frame
+- Twin landing skids
+- Black ducted side thrusters
+- Directional propellers
+- External research equipment
+- Articulated robotic arm
+- Small underwater cameras
+- Two prominent forward headlights
+- Additional auxiliary lights
+- Small red and cyan navigation indicators
+- Cable routing
+- Rubber seals
+- Scientific warning labels
+- ABYSS-01 identification
+- Subtle MARZUKI EXPEDITIONS branding
+
+Maintain identical geometry and material identity throughout
+all scenes.
+
+Create three levels of detail:
+
+LOD 0:
+Detailed geometry for close-up shots.
+
+LOD 1:
+Simplified geometry for medium shots.
+
+LOD 2:
+Lightweight silhouette for distant shots.
+
+Animate:
+
+- Propeller rotation
+- Subtle body inertia
+- Underwater buoyancy
+- Navigation lights
+- Headlight activation
+- Manipulator movements where appropriate
+- Water turbulence
+- Sediment displacement
+
+The submarine is a fictional documentary vehicle.
+
+Avoid representing it as a certified engineering design.
+
+============================================================
+10. CINEMATIC CAMERA SYSTEM
+============================================================
+
+Develop a deterministic virtual camera director.
+
+Implement:
+
+- Catmull-Rom spline camera paths
+- Smooth camera acceleration
+- Controlled deceleration
+- Quaternion rotation interpolation
+- Subtle underwater drift
+- Physically plausible camera inertia
+- Dynamic focus targets
+- Controlled depth of field
+- Smooth focal-length transitions
+- Camera collision avoidance
+- Cinematic framing
+- Leading lines
+- Rule-of-thirds composition
+- Foreground occlusion
+- Atmospheric perspective
+
+Use lens equivalents appropriate to each shot:
+
+16–20 mm:
+Extreme scale and immersive underwater views.
+
+24–35 mm:
+Environmental cinematography.
+
+50 mm:
+Natural documentary framing.
+
+70–100 mm:
+Marine organism close-ups and scientific macro shots.
+
+Use:
+
+- FPV aerial movement
+- Waterline transitions
+- Tracking shots
+- Orbital camera movement
+- Controlled dolly zoom
+- Macro photography
+- Submarine POV
+- Extreme wide shots
+- Continuous zoom-out transitions
+
+Do not use repeated constant-speed linear camera movement.
+
+Avoid random excessive camera shaking.
+
+Every shot must have a clear visual purpose.
+
+============================================================
+11. COMPLETE STORYBOARD AND TIMELINE
+============================================================
+
+Implement all eleven chapters and thirty-three shots.
+
+All times use the five-minute master timeline.
+
+------------------------------------------------------------
+CHAPTER 01 — THE INVITATION
+00:00–00:25
+Frames 0–1499
+------------------------------------------------------------
+
+SHOT 01 — 00:00–00:08
+
+Begin with a half-second black screen.
+
+Introduce gentle ocean waves and wind.
+
+Reveal a cinematic aerial shot flying across the Pacific Ocean
+at sunrise.
+
+Use golden sunlight, rolling waves, atmospheric haze, subtle spray,
+ocean reflections and distant clouds.
+
+Camera lens: 24 mm equivalent.
+
+SHOT 02 — 00:08–00:17
+
+Perform a smooth banking camera turn.
+
+Reveal a research vessel in the distance.
+
+Reveal ABYSS-01 floating near the vessel.
+
+Move toward the observation window.
+
+Show realistic reflections and surface material details.
+
+Display minimal location typography:
+
+WESTERN PACIFIC OCEAN
+MARIANA TRENCH
+EXPEDITION 01
+
+SHOT 03 — 00:17–00:25
+
+Synchronize the dive with the narration:
+
+"Ready? Let's dive."
+
+Accelerate toward the water.
+
+Cross the waterline seamlessly.
+
+Show bubbles, changing refraction, underwater distortion,
+exposure adaptation and an immersive sound transition.
+
+Reveal the main title:
+
+THE DEEPEST POINT ON EARTH
+
+------------------------------------------------------------
+CHAPTER 02 — A WORLD OF LIGHT
+00:25–00:55
+Frames 1500–3299
+------------------------------------------------------------
+
+SHOT 04 — 00:25–00:35
+
+Look upward from beneath the ocean surface.
+
+Show moving water patterns, sunlight shafts, suspended particles,
+soft caustics and the descending submarine.
+
+Create a breathtaking underwater environment.
+
+SHOT 05 — 00:35–00:46
+
+Travel through a school of silver fish.
+
+Use efficient flocking behaviour.
+
+Fish should separate around the submarine and camera, then gently
+regroup behind them.
+
+Include realistic swimming motion and reflective highlights.
+
+SHOT 06 — 00:46–00:55
+
+Transition into a microscopic visualization of phytoplankton.
+
+Show detailed organic geometry and transparent membranes.
+
+Return smoothly to the descending submarine.
+
+Display:
+
+THE SUNLIGHT ZONE
+0–200 METERS
+
+------------------------------------------------------------
+CHAPTER 03 — THE TWILIGHT ZONE
+00:55–01:25
+Frames 3300–5099
+------------------------------------------------------------
+
+SHOT 07 — 00:55–01:05
+
+Track the submarine from the side.
+
+Show natural sunlight fading.
+
+Gradually remove red and orange wavelengths from the ambient
+illumination.
+
+Transition toward deep cobalt water.
+
+SHOT 08 — 01:05–01:16
+
+Introduce a detailed hatchetfish.
+
+Move the camera beneath the fish.
+
+Demonstrate counterillumination using animated light organs.
+
+Show how matching downwelling light reduces the visible silhouette.
+
+Display an elegant scientific annotation:
+
+COUNTERILLUMINATION
+
+SHOT 09 — 01:16–01:25
+
+Pull the camera away from ABYSS-01.
+
+Activate submarine headlights individually.
+
+Display an animated depth counter progressing toward 1,000 meters.
+
+Introduce darker sound design.
+
+------------------------------------------------------------
+CHAPTER 04 — GOODBYE, SUNLIGHT
+01:25–01:55
+Frames 5100–6899
+------------------------------------------------------------
+
+SHOT 10 — 01:25–01:34
+
+Use a submarine viewport perspective.
+
+Look upward into darkness.
+
+Show faint instrument reflections.
+
+Display:
+
+1,000 METERS
+
+SHOT 11 — 01:34–01:43
+
+Turn off the submarine headlights.
+
+Allow approximately three seconds of near-total darkness.
+
+Retain subtle machinery ambience.
+
+Gradually introduce individual cyan points of bioluminescence.
+
+SHOT 12 — 01:43–01:55
+
+Reveal translucent jellyfish and glowing organisms.
+
+Use organic pulsing movements and restrained bloom.
+
+Pass very close to a jellyfish.
+
+Animate:
+
+BIOLUMINESCENCE
+
+Make the scene feel like travelling through living stars.
+
+------------------------------------------------------------
+CHAPTER 05 — SOMETHING IS WATCHING
+01:55–02:25
+Frames 6900–8699
+------------------------------------------------------------
+
+SHOT 13 — 01:55–02:05
+
+Scan dark water with submarine headlights.
+
+Introduce a large moving silhouette.
+
+Add a subtle fictional sonar indication.
+
+Build restrained suspense.
+
+SHOT 14 — 02:05–02:16
+
+Reveal a giant squid gradually.
+
+First reveal an arm.
+
+Then reveal the eye.
+
+Finally reveal the mantle and extended body.
+
+Model requirements:
+
+- Anatomically plausible mantle
+- Eight arms
+- Two feeding tentacles
+- Procedural sucker geometry
+- Organic skin variation
+- Wet reflective eye
+- Natural muscular movement
+- Secondary tentacle motion
+- Plausible aquatic drag
+
+Use a controlled dolly zoom.
+
+Display a discreet label:
+
+CINEMATIC RECONSTRUCTION
+
+Keep the encounter scientifically illustrative.
+
+SHOT 15 — 02:16–02:25
+
+Create an extreme close-up of the giant squid's eye.
+
+Reflect the submarine headlights in the eye.
+
+Animate the squid moving away through jet propulsion.
+
+Allow the tentacles to follow with realistic inertia.
+
+Fade into darkness.
+
+------------------------------------------------------------
+CHAPTER 06 — THE CRUSHING WEIGHT
+02:25–02:55
+Frames 8700–10499
+------------------------------------------------------------
+
+SHOT 16 — 02:25–02:34
+
+Reveal a foam cup attached to an experimental rack.
+
+Transition into a clean premium scientific visualization.
+
+Use controlled lighting, thin measurement lines and animated
+numerical labels.
+
+SHOT 17 — 02:34–02:46
+
+Show two foam cups side by side.
+
+Keep one as the original surface reference.
+
+Animate compression of the second cup as simulated pressure
+increases.
+
+Show approximate pressure values:
+
+0 m — 1 atm
+100 m — 11 atm
+500 m — 51 atm
+1,000 m — 101 atm
+2,000 m — approximately 200 atm
+4,000 m — approximately 400 atm
+
+Reveal a microscopic representation of compressed air pockets
+inside the foam.
+
+Use experimentally plausible deformation.
+
+Avoid suggesting that the cup's complete geometry contracts
+according to an oversimplified linear relationship.
+
+SHOT 18 — 02:46–02:55
+
+Demonstrate external pressure acting on a thin-walled sealed,
+air-filled container.
+
+Show inward pressure arrows.
+
+Animate structural buckling and rapid deformation.
+
+Use controlled slow motion.
+
+Display:
+
+400 ATMOSPHERES
+
+Label the demonstration as illustrative when necessary.
+
+------------------------------------------------------------
+CHAPTER 07 — INTO THE ABYSS
+02:55–03:25
+Frames 10500–12299
+------------------------------------------------------------
+
+SHOT 19 — 02:55–03:05
+
+Use an extreme wide shot.
+
+Show the submarine occupying only a small portion of the frame.
+
+Emphasize the immense surrounding darkness.
+
+Display:
+
+THE ABYSS
+
+SHOT 20 — 03:05–03:16
+
+Move through the submarine's headlight beams.
+
+Reveal marine snow using varied procedural particles:
+
+- Organic particles
+- Tiny plankton remains
+- Irregular translucent fragments
+- Small aggregates
+- Suspended sediment
+
+Animate individual settling and drifting behaviour.
+
+SHOT 21 — 03:16–03:25
+
+Show a small organism collecting sinking food particles.
+
+Introduce subtle playful scientific annotations.
+
+Synchronize the humorous narration with:
+
+DINNER IS SERVED.
+
+Keep the visual treatment sophisticated.
+
+------------------------------------------------------------
+CHAPTER 08 — THE UNDERWORLD
+03:25–03:55
+Frames 12300–14099
+------------------------------------------------------------
+
+SHOT 22 — 03:25–03:35
+
+Introduce the slopes of the Mariana Trench.
+
+Reveal geological formations through the submarine headlights.
+
+Use procedural rock variation, sediment deposition, dark terrain
+and atmospheric perspective.
+
+Avoid unrealistic narrow fantasy canyon geometry.
+
+SHOT 23 — 03:35–03:46
+
+Transition into a three-dimensional geological cross-section.
+
+Illustrate:
+
+- Pacific Plate movement
+- Plate bending
+- Subduction
+- Trench formation
+- Geological timescale
+
+Display:
+
+PACIFIC PLATE
+OVERRIDING PLATE
+SUBDUCTION ZONE
+MARIANA TRENCH
+
+Use clear educational motion graphics.
+
+Identify simplified scale where applicable.
+
+SHOT 24 — 03:46–03:55
+
+Return to the underwater expedition.
+
+Blend the geological model into the surrounding terrain.
+
+Emphasize the submarine's tiny scale.
+
+Display:
+
+8,500 METERS
+
+------------------------------------------------------------
+CHAPTER 09 — BEYOND EVEREST
+03:55–04:20
+Frames 14100–15599
+------------------------------------------------------------
+
+SHOT 25 — 03:55–04:04
+
+Transition from the ocean into a three-dimensional scientific
+comparison.
+
+Construct a detailed procedural Mount Everest visualization.
+
+Animate points, terrain mesh, rock detail and snow coverage.
+
+Display:
+
+MOUNT EVEREST
+APPROX. 8,849 M
+
+SHOT 26 — 04:04–04:13
+
+Use an orthographic scale comparison.
+
+Place the equivalent height of Mount Everest within a visualization
+of Challenger Deep.
+
+Show:
+
+Challenger Deep: approximately 10,935 meters
+Mount Everest: approximately 8,849 meters
+Remaining water: approximately 2,086 meters
+
+Animate the remaining measurement.
+
+Display:
+
+2,086 METERS OF WATER ABOVE EVEREST
+
+Make the scale comparison understandable within seconds.
+
+SHOT 27 — 04:13–04:20
+
+Return to the submarine.
+
+Accelerate the cinematic descent.
+
+Animate the depth counter through:
+
+9,000 M
+9,500 M
+10,000 M
+10,500 M
+
+Increase the estimated pressure indicator.
+
+Build musical tension before transitioning toward silence.
+
+------------------------------------------------------------
+CHAPTER 10 — CHALLENGER DEEP
+04:20–04:45
+Frames 15600–17099
+------------------------------------------------------------
+
+SHOT 28 — 04:20–04:28
+
+Allow the submarine headlights to reveal the sediment below.
+
+Use a slow focus transition from suspended particles to the
+ocean floor.
+
+Gradually slow the vehicle.
+
+SHOT 29 — 04:28–04:37
+
+Show ABYSS-01 hovering above Challenger Deep.
+
+Simulate gentle sediment movement caused by thruster wash.
+
+Use soft volumetric headlights, subtle terrain shadows and
+localized illumination.
+
+Display:
+
+10,935 M
+CHALLENGER DEEP
+
+Hold the moment long enough for emotional impact.
+
+SHOT 30 — 04:37–04:45
+
+Move close to the sediment.
+
+Reveal a small amphipod.
+
+Animate its legs, antennae and translucent body.
+
+Use soft macro lighting.
+
+Display:
+
+LIFE SURVIVES.
+
+Introduce emotional music gradually.
+
+------------------------------------------------------------
+CHAPTER 11 — THE FINAL PERSPECTIVE
+04:45–05:00
+Frames 17100–17999
+------------------------------------------------------------
+
+SHOT 31 — 04:45–04:51
+
+Begin a continuous cinematic zoom outward.
+
+Transition through:
+
+- Amphipod
+- Submarine
+- Challenger Deep
+- Mariana Trench
+- Pacific Ocean
+
+Use separate coordinate systems and matched transitions for
+different scales.
+
+Avoid floating-point precision problems.
+
+SHOT 32 — 04:51–04:57
+
+Reveal Earth from orbit.
+
+Include:
+
+- Atmospheric scattering
+- Cloud layers
+- Ocean reflections
+- Day-night terminator
+- Subtle starfield
+- Solar rim lighting
+
+Mark the approximate expedition location with a small cyan point.
+
+SHOT 33 — 04:57–05:00
+
+Fade to black.
+
+Display elegant end credits:
+
+THE DEEPEST POINT ON EARTH
+A journey into the unknown.
+
+Created by Marzuki
+
+End with a gentle sonar sound.
+
+============================================================
+12. OFFICIAL FEMALE NARRATOR
+============================================================
+
+Create an original female documentary narrator called NOVA.
+
+VOICE CHARACTER:
+
+- Female
+- Approximately 24–30 years old in vocal impression
+- Neutral American English
+- Warm
+- Charming
+- Intelligent
+- Naturally curious
+- Adventurous
+- Slightly playful
+- Clear pronunciation
+- Natural breathing
+- Expressive delivery
+- Consistent identity
+- Studio-quality recording
+
+She should sound like a captivating presenter personally guiding
+the viewer through an extraordinary underwater adventure.
+
+Begin with excitement.
+
+Gradually become quieter and more intimate as the expedition
+descends.
+
+Use subtle humour during scientific demonstrations.
+
+Use controlled suspense during the giant squid encounter.
+
+Sound genuinely moved during the final discovery.
+
+Avoid robotic pacing.
+Avoid monotonous reading.
+Avoid artificial advertising voices.
+Avoid excessive dramatic acting.
+Avoid unnatural breathiness.
+
+Use a consistent voice across all chapters.
+
+Generate narration before finalizing shot timing.
+
+Use an authorized available neural speech generation service or
+a suitable existing lightweight TTS provider.
+
+Do not download multi-gigabyte voice models.
+
+Inspect available speech-generation capabilities before choosing
+a fallback.
+
+If premium neural TTS is unavailable, use the best available
+lightweight English female voice and apply careful audio processing.
+
+Do not silently omit narration.
+
+Do not imitate a named celebrity or identifiable real person.
+
+============================================================
+13. COMPLETE OFFICIAL ENGLISH NARRATION SCRIPT
+============================================================
+
+Use the following script.
+
+Bracketed directions are production instructions.
+Do not read them aloud.
+
+Adjust natural pauses and delivery speed to synchronize with the
+five-minute timeline.
+
+Minor wording adjustments are permitted for timing and scientific
+accuracy while preserving the intended meaning and personality.
+
+------------------------------------------------------------
+00:00–00:25 — THE INVITATION
+------------------------------------------------------------
+
+Take a good look at the sky.
+
+Because in a few moments... we're going somewhere sunlight has
+never reached.
+
+Somewhere so deep, you could hide the tallest mountain on Earth
+beneath the waves.
+
+Today, we're diving nearly eleven kilometers beneath the Pacific
+Ocean.
+
+[Brief pause]
+
+Ready?
+
+Let's dive.
+
+------------------------------------------------------------
+00:25–00:55 — A WORLD OF LIGHT
+------------------------------------------------------------
+
+Okay... how beautiful is this?
+
+Welcome to the Sunlight Zone.
+
+The upper two hundred meters of the ocean, where sunlight allows
+microscopic organisms called phytoplankton to grow.
+
+These tiny organisms support much of the ocean's food web.
+
+Look around.
+
+Thousands of fish, shimmering silver as they move together
+like a single living creature.
+
+[Soft laugh]
+
+Honestly, I could stay here all day.
+
+But we've barely started.
+
+------------------------------------------------------------
+00:55–01:25 — THE TWILIGHT ZONE
+------------------------------------------------------------
+
+Notice anything different?
+
+The colors are disappearing.
+
+The water is getting darker, colder... and strangely quiet.
+
+We've entered the Twilight Zone.
+
+There's still a little sunlight here, but too little for
+photosynthesis.
+
+And this is where evolution gets really creative.
+
+Some animals produce their own light to hide their silhouettes
+from predators watching from below.
+
+Imagine that.
+
+Turning yourself into a light bulb... to become invisible.
+
+Pretty clever, right?
+
+------------------------------------------------------------
+01:25–01:55 — GOODBYE, SUNLIGHT
+------------------------------------------------------------
+
+One thousand meters.
+
+[Two-second pause]
+
+Look up.
+
+Nothing.
+
+We've officially left sunlight behind.
+
+Welcome to the Midnight Zone.
+
+Let's turn off our lights for a moment.
+
+[Three seconds of darkness]
+
+Wait...
+
+Did you see that?
+
+Those tiny flashes of blue and green?
+
+That's bioluminescence.
+
+Living creatures producing light through chemical reactions
+inside their bodies.
+
+It's like looking at a sky full of stars...
+
+Except these stars are alive.
+
+------------------------------------------------------------
+01:55–02:25 — SOMETHING IS WATCHING
+------------------------------------------------------------
+
+Hold on.
+
+Something just moved.
+
+[Short pause]
+
+Over there. Behind the light.
+
+Can you see it?
+
+[Build suspense]
+
+A giant squid.
+
+With enormous eyes, eight arms, and two long feeding tentacles,
+it's equipped for life in the deep ocean.
+
+For centuries, creatures like these inspired terrifying stories
+of sea monsters.
+
+And honestly...
+
+[Nervous laugh]
+
+Seeing one from this close, I completely understand why.
+
+Let's keep moving.
+
+------------------------------------------------------------
+02:25–02:55 — THE CRUSHING WEIGHT
+------------------------------------------------------------
+
+Let's try a little experiment.
+
+See this ordinary foam cup?
+
+Imagine attaching it to the outside of our submarine.
+
+Every ten meters we descend, the pressure increases by roughly
+one atmosphere.
+
+By four thousand meters, that's around four hundred atmospheres.
+
+The tiny pockets of air inside the foam compress, shrinking
+the cup into a miniature version of itself.
+
+Cute, right?
+
+[Brief pause]
+
+Now imagine what that pressure could do to an unprotected
+air-filled container.
+
+------------------------------------------------------------
+02:55–03:25 — INTO THE ABYSS
+------------------------------------------------------------
+
+Four thousand meters.
+
+We've entered the Abyss.
+
+We're already deeper than the average depth of Earth's oceans.
+
+Outside, tiny white particles drift slowly through the darkness.
+
+It looks like snow.
+
+And scientists actually call it marine snow.
+
+It's a mixture of dead plankton, organic debris, and...
+
+Well, animal poop.
+
+[Subtle laugh]
+
+Suddenly, it's a little less magical.
+
+But for many creatures living down here, this falling snow
+is dinner.
+
+------------------------------------------------------------
+03:25–03:55 — THE UNDERWORLD
+------------------------------------------------------------
+
+Six thousand meters.
+
+Welcome to the Hadal Zone.
+
+We're descending into the Mariana Trench, a colossal depression
+in the Earth's crust.
+
+Here, the Pacific Plate slowly bends and sinks beneath another
+tectonic plate.
+
+Over millions of years, this geological movement has shaped
+one of the most extraordinary landscapes on our planet.
+
+Look at the slopes around us.
+
+Look how small our submarine appears.
+
+And somehow...
+
+We still have kilometers left to go.
+
+------------------------------------------------------------
+03:55–04:20 — BEYOND EVEREST
+------------------------------------------------------------
+
+Let's put this into perspective.
+
+Imagine taking Mount Everest, the tallest mountain above sea level,
+and placing it at the bottom of Challenger Deep.
+
+Even its summit would remain submerged beneath more than
+two kilometers of water.
+
+[Brief pause]
+
+And we've just passed ten thousand meters.
+
+Outside our submarine, the pressure is now roughly a thousand
+times the atmospheric pressure at sea level.
+
+We're almost there.
+
+------------------------------------------------------------
+04:20–04:45 — CHALLENGER DEEP
+------------------------------------------------------------
+
+Wait...
+
+There.
+
+[Two-second silence]
+
+The ocean floor.
+
+We've reached Challenger Deep.
+
+Approximately ten thousand, nine hundred and thirty-five meters
+beneath the surface.
+
+The deepest known point in Earth's oceans.
+
+And look closely.
+
+Something's moving.
+
+Tiny crustaceans called amphipods.
+
+Even here, beneath almost eleven kilometers of water...
+
+Life survives.
+
+------------------------------------------------------------
+04:45–05:00 — THE FINAL PERSPECTIVE
+------------------------------------------------------------
+
+We came looking for the deepest place on Earth.
+
+And found something alive, looking right back at us.
+
+[Soft pause]
+
+So, the next time you look at the ocean...
+
+Remember what's waiting beneath the surface.
+
+============================================================
+14. PREMIUM KINETIC TYPOGRAPHY SYSTEM
+============================================================
+
+The subtitles must be a major visual feature.
+
+Create modern, premium, expressive kinetic typography synchronized
+with the actual spoken narration.
+
+The same visual identity must be maintained throughout the film.
+
+FONT SYSTEM:
+
+Primary subtitle:
+Inter Tight Bold or a comparable open-license font.
+
+Cinematic headings:
+Space Grotesk Bold or a comparable font.
+
+Scientific numerical values:
+IBM Plex Mono.
+
+Secondary text:
+Inter Medium.
+
+Hero typography:
+Inter Tight Black.
+
+Prefer locally available fonts or small authorized WOFF2 files.
+
+COLOUR SYSTEM:
+
+Normal text: #FFFFFF
+Active word: #63E6FF
+Important numerical fact: #FFD166
+Danger: #FF5964
+Discovery: #66FFD1
+Text shadow: #020812
+
+SUBTITLE LAYOUT:
+
+- Native 1920 x 1080 canvas
+- Subtitle font size: 54–68 px
+- Hero typography: 120–190 px
+- Scientific labels: 30–42 px
+- Maximum two lines
+- Usually three to seven words per group
+- Approximately 110 px bottom margin
+- Approximately 110 px horizontal safe margin
+- Font weight 650–850
+- Line height approximately 1.15
+
+Avoid displaying entire paragraphs.
+
+Use natural phrase-based subtitle grouping.
+
+Highlight the currently spoken word.
+
+Maintain readability against dynamic backgrounds.
+
+Use a subtle shadow or localized darkening when necessary.
+
+Avoid large generic black subtitle boxes.
+
+------------------------------------------------------------
+ANIMATION STYLE A — WORD POP-UP
+------------------------------------------------------------
+
+Animate incoming words with:
+
+- Initial scale: 82%
+- Overshoot scale: 106%
+- Final scale: 100%
+- Entrance duration: approximately 10 frames
+- Vertical movement: 14 pixels
+- Initial opacity: 0%
+- Final opacity: 100%
+- Smooth spring easing
+
+Animate the active word without moving the entire sentence
+unnecessarily.
+
+Avoid unstable layout changes.
+
+------------------------------------------------------------
+ANIMATION STYLE B — HERO NUMBERS
+------------------------------------------------------------
+
+Use for:
+
+200 M
+1,000 M
+4,000 M
+6,000 M
+10,000 M
+10,935 M
+400 ATM
+2,086 M
+
+Implement:
+
+- Rolling digit animation
+- Smooth count-up
+- Character staggering
+- Controlled scale overshoot
+- Subtle glow
+- Soft background dimming
+- Smooth exit motion
+
+Keep numerical values correct.
+
+------------------------------------------------------------
+ANIMATION STYLE C — SCIENTIFIC CALLOUT
+------------------------------------------------------------
+
+Use for:
+
+- Giant squid
+- Hatchetfish
+- Phytoplankton
+- Marine snow
+- Amphipods
+- Geological structures
+
+Implement animated leader lines anchored to actual projected
+3D object positions.
+
+Include small target indicators and scientific labels.
+
+Ensure labels remain readable and do not jump around excessively.
+
+------------------------------------------------------------
+ANIMATION STYLE D — IMPACT TYPOGRAPHY
+------------------------------------------------------------
+
+Use for dramatic scientific discoveries.
+
+Examples:
+
+400 ATMOSPHERES
+SUNLIGHT LOST
+EXTREME PRESSURE
+
+Use controlled scale impact, restrained vibration and precise
+sound synchronization.
+
+------------------------------------------------------------
+ANIMATION STYLE E — CINEMATIC LETTER REVEAL
+------------------------------------------------------------
+
+Reveal chapter titles using:
+
+- Animated letter spacing
+- Individual character opacity
+- Masked entrance
+- Slow tracking
+- Clean transitions
+
+Use for:
+
+THE TWILIGHT ZONE
+THE MIDNIGHT ZONE
+THE ABYSS
+THE HADAL ZONE
+
+------------------------------------------------------------
+ANIMATION STYLE F — EMOTIONAL TYPOGRAPHY
+------------------------------------------------------------
+
+For the ending:
+
+LIFE SURVIVES.
+
+Use restrained movement, gentle opacity animation and soft cyan
+illumination.
+
+Allow the visual to remain emotionally understandable.
+
+============================================================
+15. HUD AND SCIENTIFIC INTERFACE
+============================================================
+
+Design a minimalist expedition HUD.
+
+TOP LEFT:
+ABYSS-01 identification.
+
+TOP RIGHT:
+Animated depth meter in meters.
+
+BOTTOM LEFT:
+Estimated ambient pressure.
+
+BOTTOM RIGHT:
+Estimated temperature when supported by reference data.
+
+RIGHT EDGE:
+Minimal vertical depth scale.
+
+BOTTOM CENTER:
+Kinetic subtitles.
+
+Use thin lines, disciplined typography and restrained opacity.
+
+The interface should feel like a premium scientific instrument.
+
+Hide unnecessary HUD elements during:
+
+- Macro photography
+- Emotional sequences
+- Main titles
+- Scientific comparisons
+- Extreme close-ups
+
+Avoid overlapping important objects.
+
+Pressure and temperature indicators must be labeled as estimates
+when based on simulated profiles.
+
+Avoid fabricating measurements.
+
+A small indication that the descent is time-compressed should
+appear early in the documentary.
+
+============================================================
+16. AUDIO AND SOUND DESIGN
+============================================================
+
+Create an immersive stereo soundscape.
+
+Use original generated, procedurally synthesized or appropriately
+licensed sound effects and music.
+
+Do not use copyrighted commercial music without authorization.
+
+Use an available Sound generation service for original music
+when accessible.
+
+Do not download large audio-generation models.
+
+AUDIO LAYERS:
+
+01. Female narration
+02. Original cinematic soundtrack
+03. Ocean surface ambience
+04. Underwater ambience
+05. Submarine machinery
+06. Sonar and interface sounds
+07. Mechanical creaking
+08. Underwater movement
+09. Typography sound effects
+10. Cinematic transition impacts
+
+AUDIO TIMELINE:
+
+00:00 — Gentle ocean waves and wind
+00:17 — Rising anticipation
+00:23 — Water entry and bubbles
+00:35 — Peaceful underwater ambience
+00:55 — Gradual darker tonal transition
+01:25 — Deep atmospheric drone
+01:36 — Near silence
+01:45 — Delicate sparkling textures
+01:55 — Low-frequency suspense
+02:05 — Giant squid reveal
+02:25 — Playful scientific atmosphere
+02:46 — Metallic compression
+02:55 — Dark ambient textures
+03:25 — Geological rumble
+03:55 — Expansive orchestral atmosphere
+04:20 — Near silence
+04:28 — Emotional discovery
+04:45 — Cinematic resolution
+04:59 — Final gentle sonar pulse
+
+MUSIC DIRECTION:
+
+Surface:
+Atmospheric and adventurous.
+
+Sunlight:
+Light piano and gentle strings.
+
+Twilight:
+Mysterious ambient textures.
+
+Midnight:
+Minimal electronic atmosphere.
+
+Giant squid:
+Controlled cinematic suspense.
+
+Pressure demonstration:
+Playful educational rhythm.
+
+Abyss:
+Deep atmospheric ambience.
+
+Hadal:
+Darker orchestral tension.
+
+Everest comparison:
+Expansive emotional progression.
+
+Challenger Deep:
+Soft emotional piano.
+
+Ending:
+Hopeful cinematic resolution.
+
+Maintain dialogue intelligibility.
+
+Duck background music approximately 5–9 dB during narration.
+
+Avoid excessive bass and unnecessary sound effects.
+
+AUDIO MASTERING TARGETS:
+
+- 48 kHz
+- Stereo
+- Approximately -14 LUFS integrated
+- Maximum -1 dBTP true peak
+- AAC 192 kbps
+
+Use FFmpeg audio filters for mixing, fades, equalization,
+compression and loudness normalization.
+
+============================================================
+17. SCIENTIFIC ACCURACY
+============================================================
+
+Verify the major scientific statements using authoritative
+sources before the final render.
+
+Recommended references:
+
+https://oceanservice.noaa.gov/facts/oceandepth.html
+
+https://oceanexplorer.noaa.gov/ocean-fact/light-distributed/
+
+https://oceanservice.noaa.gov/facts/pressure.html
+
+https://oceanexplorer.noaa.gov/ocean-fact/marinesnow/
+
+https://www.mbari.org/know-your-ocean/bioluminescence/
+
+https://www2.whoi.edu/site/ooi-expedition/pressure-effects/
+
+https://www.usgs.gov/publications/seismicity-earth-1900-2012-philippine-sea-plate-and-vicinity
+
+Use the following approximate zone boundaries:
+
+Sunlight zone: 0–200 m
+Twilight zone: 200–1,000 m
+Midnight zone: 1,000–4,000 m
+Abyssal zone: 4,000–6,000 m
+Hadal zone: 6,000 m and deeper
+
+Challenger Deep:
+Approximately 10,935 meters.
+
+Mount Everest:
+Approximately 8,849 meters above sea level.
+
+Remaining difference:
+Approximately 2,086 meters.
+
+The precise measured depth can vary between surveys.
+
+The giant squid encounter is an illustrative reconstruction.
+
+Avoid presenting cinematic animal encounters as documented
+observations from a real expedition.
+
+The geological demonstration uses compressed time and simplified
+spatial scale.
+
+Store relevant references in a small text file.
+
+============================================================
+18. DETERMINISTIC RENDERING ENGINE
+============================================================
+
+Render according to explicit frame numbers.
+
+Use:
+
+time = frameIndex / 60
+
+Do not rely on requestAnimationFrame timing for offline rendering.
+
+Do not rely on real-time playback speed.
+
+All procedural systems must support reproducibility.
+
+Use:
+
+- Fixed simulation timestep
+- Seeded randomness
+- Deterministic camera paths
+- Explicit animation evaluation
+- Simulation state checkpoints
+- Reproducible particle initialization
+
+The rendering process must allow individual scenes and frame
+ranges to be reproduced consistently.
+
+For stateful simulations such as fish flocking and tentacle motion,
+restore simulation checkpoints or perform deterministic warm-up
+before rendering a resumed segment.
+
+Handle temporal effects correctly at segment boundaries.
+
+Ensure motion blur, particle movement and camera transitions do
+not reset visibly between chunks.
+
+============================================================
+19. HIGH-PRIORITY RENDER OPTIMIZATION
+============================================================
+
+The machine only has approximately 3 GB available storage.
+
+Implement direct frame streaming to FFmpeg.
+
+Preferred architecture:
+
+Three.js rendering
+    -> Native-resolution typography composition
+    -> Frame buffer
+    -> FFmpeg pipe
+    -> Compressed video segment
+
+Do not save all frames as PNG files.
+
+Do not generate massive EXR sequences.
+
+Do not retain unnecessary uncompressed intermediate video.
+
+Use streaming and backpressure correctly.
+
+Avoid high-overhead base64 frame transfer when better transfer
+methods are available.
+
+Benchmark different frame transport mechanisms.
+
+Use one persistent browser instance where appropriate.
+
+Reuse canvas and rendering buffers.
+
+Release WebGL resources when a scene is finished.
+
+Dispose of:
+
+- Geometries
+- Textures
+- Materials
+- Render targets
+- Framebuffers
+- Obsolete particle systems
+- Unused audio buffers
+
+Avoid accumulating memory across scenes.
+
+Use FFmpeg encoding settings appropriate for a four-core VM.
+
+Prefer a balanced fast or veryfast encoder preset.
+
+Preserve image quality while respecting storage limitations.
+
+============================================================
+20. ADAPTIVE QUALITY ENGINE
+============================================================
+
+Implement four initial rendering modes.
+
+ULTRA LITE:
+
+- Internal resolution: 960 x 540
+- Output resolution: 1920 x 1080
+- Reduced particle population
+- Simplified lighting
+- Lightweight reflections
+- Minimal post-processing
+
+BALANCED:
+
+- Internal resolution: 1280 x 720
+- Output resolution: 1920 x 1080
+- Moderate particle population
+- PBR materials
+- Lightweight volumetrics
+- Selected reflections
+
+HIGH:
+
+- Internal resolution: 1600 x 900
+- Output resolution: 1920 x 1080
+- Improved shadows
+- Increased particle density
+- Improved water geometry
+- Higher-quality lighting
+
+NATIVE:
+
+- Internal resolution: 1920 x 1080
+- Output resolution: 1920 x 1080
+- Full approved visual effects
+- Highest practical quality
+
+Benchmark representative scenes before selecting production quality.
+
+Benchmark at least:
+
+- Ocean surface
+- Fish simulation
+- Bioluminescence
+- Giant squid
+- Geological terrain
+- Scientific typography
+- Deep-sea headlights
+
+Use a quality configuration that the machine can complete reliably.
+
+Prioritize:
+
+1. Strong composition
+2. Attractive lighting
+3. Detailed principal subjects
+4. Smooth motion
+5. Readable typography
+6. Environmental complexity
+
+Preserve native 60 FPS animation whenever practical.
+
+If necessary, render exceptionally expensive slow-moving background
+layers at 30 FPS and use suitable temporal interpolation while
+retaining native 60 FPS typography and camera animation where possible.
+
+Do not merely duplicate frames and claim native 60 FPS motion.
+
+Record any interpolation or reduced internal frame rates in the
+final production report.
+
+============================================================
+21. CHECKPOINT AND RECOVERY SYSTEM
+============================================================
+
+Divide rendering into five-second segments by default.
+
+- 300 output frames per segment
+- Approximately 60 segments
+- Independently verifiable compressed files
+
+Use shorter segments if required by memory constraints.
+
+Use one consistent codec configuration for all segments.
+
+After each successful segment:
+
+1. Flush the encoder.
+2. Verify the video stream.
+3. Verify dimensions.
+4. Verify the expected frame count.
+5. Verify timestamps.
+6. Save checkpoint metadata atomically.
+7. Release temporary resources.
+8. Continue with the next segment.
+
+Checkpoint information should contain:
+
+- Project version
+- Configuration version
+- Timeline version
+- Rendering quality
+- Seed
+- Completed segments
+- Completed frame ranges
+- Current scene
+- Next frame
+- Validation status
+
+When rendering resumes:
+
+- Inspect existing segments.
+- Verify completed outputs.
+- Restore simulation state.
+- Re-render corrupted or incomplete segments.
+- Continue from the next valid frame.
+
+Do not restart the entire production unnecessarily.
+
+If a render fails:
+
+- Diagnose the actual failure.
+- Reduce expensive effects selectively.
+- Release memory.
+- Retry the affected segment.
+- Preserve already verified work.
+
+Avoid infinite retry loops.
+
+Do not silently remove essential scenes.
+
+============================================================
+22. AUTOMATED QUALITY VERIFICATION
+============================================================
+
+Before rendering the complete documentary, create representative
+preview frames and a short motion test.
+
+Inspect the following timestamps:
+
+00:10 — Ocean realism
+00:22 — Water transition
+00:40 — School of fish
+01:10 — Counterillumination
+01:50 — Bioluminescence
+02:12 — Giant squid
+02:40 — Pressure demonstration
+03:10 — Marine snow
+03:40 — Tectonic plate simulation
+04:08 — Everest comparison
+04:33 — Challenger Deep
+04:54 — Earth rendering
+
+Create a lightweight preview contact sheet.
+
+Review actual rendered images using available visual inspection
+tools.
+
+Check for:
+
+- Broken geometry
+- Incorrect surface normals
+- Missing textures
+- Black rendering failures
+- Shader compilation errors
+- Unnatural lighting
+- Incorrect underwater attenuation
+- Floating objects
+- Camera clipping
+- Excessive bloom
+- Unreadable subtitles
+- Missing characters
+- Invalid fonts
+- Visible particle squares
+- Camera jitter
+- Frozen animations
+- Repeated frames
+- Broken scientific labels
+- Unintended visual discontinuities
+
+Correct significant defects before continuing.
+
+The intentional blackout during the Midnight Zone must be
+distinguished from accidental rendering failures.
+
+After final export, use FFprobe and appropriate verification
+methods to confirm:
+
+- Resolution: 1920 x 1080
+- Constant frame rate: 60 FPS
+- Frame count: 18,000
+- Duration: 300 seconds
+- H.264 video
+- Stereo AAC audio
+- 48 kHz audio sample rate
+- Playable MP4 container
+- Correct audio synchronization
+- No unexpected silent narration sections
+- No corrupted segments
+- No accidental extended black screens
+
+Inspect the beginning, middle and ending of the completed video.
+
+Avoid claiming successful verification for checks that were not
+actually performed.
+
+============================================================
+23. UNACCEPTABLE OUTPUT
+============================================================
+
+The following outcomes are unacceptable:
+
+- A static slideshow
+- A collection of still images
+- A text-only educational video
+- A short demo instead of the complete documentary
+- A rotating collection of primitive objects
+- A submarine made from a few unmodified basic shapes
+- Fish without swimming animation
+- A giant squid with rigid tentacles
+- A flat blue plane representing the entire ocean
+- Repeated identical camera movement
+- Static lighting throughout all ocean zones
+- Generic PowerPoint-style subtitles
+- Monotonous robotic narration without an attempted improvement
+- Missing sound design
+- Missing scientific explanations
+- Fake ray tracing claims
+- Artificially extended scenes used to fill the duration
+- Placeholder assets remaining in the final export
+- Excessive loading screens
+- Unreadable subtitles
+- A project that requires the user to finish the rendering manually
+  when the current environment can complete it
+
+============================================================
+24. PRODUCTION COMMANDS
+============================================================
+
+Provide simple commands appropriate to the implemented architecture.
+
+Suggested command interface:
+
+npm run setup
+npm run benchmark
+npm run assets
+npm run audio
+npm run preview
+npm run render:test
+npm run render:final
+npm run render:resume
+npm run validate
+npm run production
+
+The production command should coordinate the entire workflow
+where practical.
+
+Document equivalent commands if another lightweight implementation
+is selected.
+
+Ensure recovery commands work after interruptions.
+
+============================================================
+25. FINAL DELIVERABLES
+============================================================
+
+Required:
+
+output/The-Deepest-Point-On-Earth.mp4
+
+output/English.srt
+
+output/Render-Report.json
+
+README.md
+
+Complete reproducible source files.
+
+Additional deliverables when storage permits:
+
+output/Thumbnail.png
+
+output/Preview-Contact-Sheet.jpg
+
+output/Narration.wav
+
+output/Trailer.mp4
+
+output/Scientific-References.md
+
+Avoid duplicating large assets or creating unnecessary archives.
+
+The final documentary takes priority over optional deliverables.
+
+The render report must include:
+
+- Actual hardware detected
+- Browser renderer detected
+- Actual rendering backend
+- Internal rendering resolution
+- Final output resolution
+- Actual animation sampling rate
+- Ray tracing availability
+- Visual approximations used
+- Peak observed memory
+- Storage usage
+- Total rendering time
+- Final file size
+- Video frame count
+- Audio verification
+- Known limitations
+
+============================================================
+26. EXECUTION ORDER
+============================================================
+
+Execute the project in the following order:
+
+PHASE A — ENVIRONMENT AUDIT
+
+Inspect hardware, disk, memory, dependencies and rendering support.
+
+PHASE B — MINIMAL WORKING PIPELINE
+
+Create a working Three.js frame renderer and FFmpeg streaming
+encoder.
+
+Verify a short playable video before developing all assets.
+
+PHASE C — VISUAL FOUNDATION
+
+Implement the detailed ABYSS-01 submarine, ocean surface,
+underwater lighting, materials and camera system.
+
+Compare rendered results with the attached reference image.
+
+PHASE D — AUDIO FOUNDATION
+
+Generate the complete female narration.
+
+Establish word timings, scene timings and subtitle timing.
+
+Produce original background audio and sound effects.
+
+PHASE E — SCENE DEVELOPMENT
+
+Implement all eleven chapters and thirty-three shots.
+
+Develop reusable environmental systems.
+
+PHASE F — MOTION GRAPHICS
+
+Implement kinetic subtitles, numerical graphics, scientific
+comparisons and HUD elements.
+
+PHASE G — BENCHMARK AND OPTIMIZATION
+
+Render representative frames.
+
+Measure performance.
+
+Choose the strongest sustainable quality configuration.
+
+PHASE H — VISUAL QUALITY REVIEW
+
+Inspect previews and correct visible defects.
+
+PHASE I — COMPLETE RENDER
+
+Render the full five-minute video using verified segments and
+checkpoint recovery.
+
+PHASE J — COMPOSITION AND MASTERING
+
+Combine video segments, narration, music, ambience, sound effects
+and final typography.
+
+PHASE K — FINAL VALIDATION
+
+Verify the completed video technically and visually.
+
+Deliver the final MP4 and supporting files.
+
+============================================================
+27. FINAL CREATIVE EXPECTATION
+============================================================
+
+This project should demonstrate how far a carefully optimized
+Three.js cinematic production can go on extremely limited hardware.
+
+Use creativity, intelligent engineering and disciplined resource
+management.
+
+Spend computational resources where viewers will actually notice
+the difference.
+
+Create believable underwater environments through strong lighting,
+organic movement, atmospheric perspective, layered geometry,
+precise camera choreography and immersive sound.
+
+Make the opening immediately captivating.
+
+Make the descent increasingly mysterious.
+
+Make the scientific demonstrations entertaining and easy
+to understand.
+
+Make the giant squid encounter memorable.
+
+Make Challenger Deep feel genuinely enormous, isolated and quiet.
+
+Make the final discovery emotionally satisfying.
+
+The audience should finish the documentary understanding how
+extraordinary the deep ocean is.
+
+The completed production should be something Marzuki can proudly
+share as an original 3D engineering and creative coding project.
+
+Begin by inspecting the attached visual reference and auditing
+the available production environment.
+
+Then implement and complete the project.
+
+Do not return another conceptual proposal.
+
+Produce the actual documentary.

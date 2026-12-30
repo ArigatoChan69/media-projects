@@ -1,0 +1,23 @@
+{
+  "name": "the-deepest-point-on-earth",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "three": "0.187.0",
+    "puppeteer-core": "24.43.1"
+  },
+  "scripts": {
+    "setup": "bash src/make.sh setup",
+    "assets": "bash src/make.sh assets",
+    "audio": "bash src/make.sh audio",
+    "benchmark": "bash src/make.sh benchmark",
+    "preview": "bash src/make.sh preview",
+    "render:test": "bash src/make.sh test",
+    "render:final": "bash src/make.sh final",
+    "render:resume": "bash src/make.sh final",
+    "validate": "python3 src/validate.py",
+    "production": "bash src/make.sh production",
+    "restore": "python3 src/restore.py",
+    "trailer": "cp work/master work/teaser && python3 src/trailer.py"
+  }
+}

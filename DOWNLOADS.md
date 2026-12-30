@@ -1,6 +1,20 @@
 # Downloads and restore guide
 
-[Back to the video library](README.md)
+[Portfolio](README.md) · [Screening room](LIBRARY.md) · [Release inventory](RELEASES.tsv)
+
+## The Deepest Point on Earth
+
+[Film · 368 MB](https://github.com/ArigatoChan69/media-projects/releases/download/challenger-deep-v1.0/The-Deepest-Point-On-Earth.mp4) · [Trailer · 26 MB](https://github.com/ArigatoChan69/media-projects/releases/download/challenger-deep-v1.0/Trailer.mp4) · [Source and recordings · 65 MB](https://github.com/ArigatoChan69/media-projects/releases/download/challenger-deep-v1.0/Production-Source.zip) · [All ten files](https://github.com/ArigatoChan69/media-projects/releases/tag/challenger-deep-v1.0)
+
+The MP4 includes animated captions. Use the [English SRT](the-deepest-point-on-earth/output/English.srt) for editing. The production ZIP includes all four score recordings and the isolated voice. See [Build instructions](the-deepest-point-on-earth/BUILD.md) for recovery from Git.
+
+## Opus 5.6 · Livestream highlights
+
+[Choose a cut and subtitles](LIBRARY.md#livestream-highlights) · [All twenty assets](https://github.com/ArigatoChan69/media-projects/releases/tag/opus-56-highlights-v1.0) · [Edit files](opus-56-livestream-highlights/)
+
+## The Journey of Electricity
+
+[Captioned trailer](https://github.com/ArigatoChan69/media-projects/releases/download/nuclear-electricity-v1.0/Nuclear_Electricity_Trailer_1080p60.mp4) · [Clean trailer](https://github.com/ArigatoChan69/media-projects/releases/download/nuclear-electricity-v1.0/Nuclear_Electricity_Trailer_Clean_1080p60.mp4) · [Narration and supporting files](https://github.com/ArigatoChan69/media-projects/releases/tag/nuclear-electricity-v1.0)
 
 ## Muhamad Marzuki · Punk Zine Lookbook MV
 
@@ -14,7 +28,7 @@ For editing, extract [cpu-comparison-project.zip](https://github.com/ArigatoChan
 
 ## December archive
 
-[Open the private release](https://github.com/ArigatoChan69/media-projects/releases/tag/archive-2026-12-20) to download videos, complete projects and original resources. Sign in to GitHub first.
+[Open the December release](https://github.com/ArigatoChan69/media-projects/releases/tag/archive-2026-12-20) to download videos, complete projects and original resources.
 
 The folders here let you browse the code. Download the project ZIPs for the media and full working directories. GitHub’s automatic source downloads contain only the files in Git.
 
@@ -24,7 +38,7 @@ The folders here let you browse the code. Download the project ZIPs for the medi
 2. For Marzuki, also download **livestream.mkv** and put it in **marzuki-tiktok-studio/source/livestream/**. The five-video delivery ZIP is a separate download.
 3. Follow the project's README for dependencies. The Blender timeline links to the included clean video, so keep the extracted folders together. Installed packages, virtual environments and downloaded speech recognition models stay outside these archives.
 
-[FILES.tsv](FILES.tsv) maps original files to archives. [SHA256SUMS](SHA256SUMS) covers all 20 release downloads. The production extras ZIP holds render segments, working images and audio for reference. Extract it in its own directory.
+[FILES.tsv](FILES.tsv) maps original files to archives. [SHA256SUMS](SHA256SUMS) covers the 20 downloads from this December release. The production extras ZIP holds render segments, working images and audio for reference. Extract it in its own directory.
 
 ## Downloads
 
@@ -51,9 +65,9 @@ The folders here let you browse the code. Download the project ZIPs for the medi
 | [livestream.mkv](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/livestream.mkv) | 1201.1 |
 | [production-extras.zip](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/production-extras.zip) | 294.2 |
 
-## Download and check the full collection
+## Download and check the December archive
 
-Run these commands from a clone of this private repository with an authenticated GitHub CLI. Allow about 6 GB for the downloads before extraction.
+Run these commands from a clone of this repository using GitHub CLI. Allow about 6 GB for the downloads before extraction.
 
 ```bash
 gh release download archive-2026-12-20 -R ArigatoChan69/media-projects --dir downloads

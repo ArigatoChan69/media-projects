@@ -1,5 +1,9 @@
 # Solar Timur — Let The Sun Pay Your Bills
 
+[Portfolio](../README.md) · [Commercials](../LIBRARY.md#solar-timur) · [Project ZIP](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/solar-timur-commercial-project.zip)
+
+The project ZIP includes the media and working files referenced below. Paths in backticks refer to the extracted project.
+
 An editable Malaysian residential solar commercial. The nine scenes run for 45 seconds at 60 fps. All headline, interface and qualification text is set in the picture. The soundtrack is instrumental.
 
 ## Working files
@@ -38,7 +42,7 @@ npx --no-install remotion browser ensure
 npm run typecheck
 ```
 
-The npm lock pins the production and authoring packages. The skills lock records upstream design references. Agent skills are optional during editing and rendering. Review [software and asset terms](research/licensing.md) for your organisation.
+The npm lock pins the production and authoring packages. The skills lock records upstream design references. Agent skills are optional during editing and rendering. Review software and asset terms (`research/licensing.md`) for your organisation.
 
 ## Preview and render
 
@@ -81,4 +85,4 @@ python3 scripts/audit.py
 
 Changing the March bill also affects scenes 1–3. The original price and simulated new price determine both saving figures in integer sen. The supplied roll is laid out for three whole-number digits and two cents digits. Recompose the price field for wider or shorter values and choose appropriate intermediate stops. The dashboard derives grid import and the percentage from the load and solar values. Regenerate the HyperFrames graph after changing them. The model assumes a positive load and solar no greater than that load.
 
-Timing is authored at 60 fps. Retiming a cut requires adjusting the associated scene animation anchors, cue frames and validation constants. At 48 kHz each frame covers 800 samples. A 120 BPM quarter note spans 30 frames. Check edited work at delivery size and on the intended platform. The original [QC report](quality-control/REPORT.md) applies to the supplied exports only.
+Timing is authored at 60 fps. Retiming a cut requires adjusting the associated scene animation anchors, cue frames and validation constants. At 48 kHz each frame covers 800 samples. A 120 BPM quarter note spans 30 frames. Check edited work at delivery size and on the intended platform. The original QC report (`quality-control/REPORT.md`) applies to the supplied exports only.

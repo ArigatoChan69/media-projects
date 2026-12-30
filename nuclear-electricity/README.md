@@ -1,4 +1,9 @@
-# THE JOURNEY OF ELECTRICITY
+# The Journey of Electricity
+
+[Portfolio](../README.md) · [25-second trailer](../LIBRARY.md#documentary) · [Download MP4](https://github.com/ArigatoChan69/media-projects/releases/download/nuclear-electricity-v1.0/Nuclear_Electricity_Trailer_1080p60.mp4)
+
+**Available cut** · The release contains a 25-second trailer. The production notes below describe the full five-minute timeline.
+
 ### *Dari Sekecil Atom Hingga Menerangi Dunia*
 **A Film by Marzuki**
 

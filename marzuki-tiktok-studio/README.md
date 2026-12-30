@@ -1,8 +1,12 @@
 # Marzuki TikTok Studio
 
-The five final films are in [output/videos](output/videos). Their Malay subtitles are burned in. Use the matching [SRT files](output/subtitles) as sidecars or transcripts. Enabling them over the finished picture would duplicate the captions. The [PNG covers](output/thumbnails) and [Malay post copy](output/metadata) use the same filename stems.
+[Portfolio](../README.md) · [Five shorts](../LIBRARY.md#shorts) · [Project ZIP](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/marzuki-tiktok-studio-project.zip)
 
-Start with the [production report](reports/production_report.md) and [listening notes](reports/listening_notes.md). The interview has been edited for length. Review permission to republish and listen to the highlighted language before posting. Nothing in this project uploads or publishes a video.
+The project ZIP includes the media and working files referenced below. Paths in backticks refer to the extracted project.
+
+The five final films are in `output/videos`. Their Malay subtitles are burned in. Use the matching SRT files (`output/subtitles`) as sidecars or transcripts. Enabling them over the finished picture would duplicate the captions. The PNG covers (`output/thumbnails`) and Malay post copy (`output/metadata`) use the same filename stems.
+
+Start with the production report (`reports/production_report.md`) and listening notes (`reports/listening_notes.md`). The interview has been edited for length. Review permission to republish and listen to the highlighted language before posting. Nothing in this project uploads or publishes a video.
 
 ## Rebuild in the prepared workspace
 
@@ -32,11 +36,11 @@ python scripts/acquire_media.py livestream
 ## Editing and analysis
 
 - Set ranges, ranking and post text in [analyse_candidates.py](scripts/analyse_candidates.py). Ranges are ordered. The out frame is excluded. The stored frame numbers take precedence over rounded time displays.
-- [dialogue.txt](scripts/dialogue.txt) uses source seconds, a slash for a line break and paired stars for emphasis with its onset appended. Put intentional gaps in the stops map in [build_captions.py](scripts/build_captions.py). Keep emphasis inside the phrase.
+- dialogue.txt (`scripts/dialogue.txt`) uses source seconds, a slash for a line break and paired stars for emphasis with its onset appended. Put intentional gaps in the stops map in [build_captions.py](scripts/build_captions.py). Keep emphasis inside the phrase.
 - [overlays.mjs](scripts/overlays.mjs) uses HyperFrames and GSAP in local Chromium. It emits HTML and transparent states. Each composition contains only the text layer. [render.py](scripts/render.py) applies its camera map and composites onto the source pixels. [process_audio.py](scripts/process_audio.py) writes the programmed score stems and final mix.
 - Change the cover frame numbers in [package.py](scripts/package.py) if the edits move. Check the thumbnail options and the cue sheets in previews before replacing the delivery ZIP.
 - The original analysis is preserved. To repeat it, obtain the reference media and the Malay JSON3 track with the acquisition script. The local transcription passes may fetch model files the first time. Each stage caches its work. Move stale checkpoints aside if replacing the media. The settings are tuned to this interview.
-- See [.agents/skills](.agents/skills) for the seven local guides. To recheck the whole set with an activated environment use the following commands. The last recognition pass is optional for regeneration.
+- See `.agents/skills` for the seven local guides. To recheck the whole set with an activated environment use the following commands. The last recognition pass is optional for regeneration.
 
 ```bash
 python scripts/validate.py
@@ -61,4 +65,4 @@ python scripts/track_faces.py --report
 python scripts/rough.py
 ```
 
-[Quality results](reports/quality_control.json) include hashes and frame indices. The [asset ledger](reports/asset_ledger.csv) records the sources and usage of external and original assets. A successful decode cannot certify wording, rights or subjective sound balance.
+Quality results (`reports/quality_control.json`) include hashes and frame indices. The asset ledger (`reports/asset_ledger.csv`) records the sources and usage of external and original assets. A successful decode cannot certify wording, rights or subjective sound balance.

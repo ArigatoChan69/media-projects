@@ -1,0 +1,11 @@
+/work/
+/checkpoints/
+/.venv/
+/node_modules/
+__pycache__/
+*.pyc
+/assets/score*.wav
+/output/*.mp4
+/output/*.wav
+/output/*.zip
+/output/Thumbnail.local.png

@@ -1,5 +1,9 @@
 # From Sunlight to Your Smartphone
 
+[Portfolio](../README.md) · [Documentary](../LIBRARY.md#documentary) · [Project ZIP](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/solar-energy-documentary-project.zip)
+
+The project ZIP includes the media and working files referenced below. Paths in backticks refer to the extracted project.
+
 **Daripada Cahaya Matahari ke Telefon Anda**  
 The Invisible Journey of Solar Energy
 
@@ -7,29 +11,29 @@ Five minutes, eleven chapters and 43 shots. This is the native 1920 × 1080, 60 
 
 ## Watch
 
-- [Captioned film](renders/Solar_Energy_Documentary_1080p60.mp4) with Bahasa Melayu subtitles permanently visible.
-- [Clean film](renders/Solar_Energy_Documentary_1080p60_Clean.mp4) with the same sound and on-screen technical graphics.
-- [QuickTime master](renders/masters/Cahaya_1080p60.mov) with H.264 picture, PCM sound and two optional text tracks.
+- [Captioned film](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Solar_Energy_Documentary_1080p60.mp4) with Bahasa Melayu subtitles permanently visible.
+- [Clean film](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Solar_Energy_Documentary_1080p60_Clean.mp4) with the same sound and on-screen technical graphics.
+- [QuickTime master](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/Cahaya_1080p60.mov) with H.264 picture, PCM sound and two optional text tracks.
 - [Bahasa Melayu](subtitles/malay.srt) and [English](subtitles/english.srt) sidecars for the clean file.
-- [Five thumbnail options](renders/thumbnails/) and [contact sheet](qa/thumbnails.jpg).
+- Five thumbnail options (`renders/thumbnails/`) and contact sheet (`qa/thumbnails.jpg`).
 
 ## Edit
 
-Extract the whole package before opening [Cahaya_Edit.blend](blender/Cahaya_Edit.blend) in Blender 4.3. The Video Sequencer references the clean film using a relative path. Each shot is a trimmed movie strip. The mix plays by default. To remix, mute the mix and enable the narration, music and effects strips. These individual stems are pre-mastering sources. The editable cut uses the finished picture, with the animation itself controlled by the code below.
+Extract the whole package before opening Cahaya_Edit.blend (`blender/Cahaya_Edit.blend`) in Blender 4.3. The Video Sequencer references the clean film using a relative path. Each shot is a trimmed movie strip. The mix plays by default. To remix, mute the mix and enable the narration, music and effects strips. These individual stems are pre-mastering sources. The editable cut uses the finished picture, with the animation itself controlled by the code below.
 
 | Folder | Contents |
 |---|---|
-| [blender/scenes](blender/scenes/) | 26 Cycles camera setups with the 3D geometry and materials |
+| `blender/scenes/` | 26 Cycles camera setups with the 3D geometry and materials |
 | [blender/scripts](blender/scripts/) | Scene generation, edit assembly and media checks |
-| [blender/plates](blender/plates/) | Native 1080p RGB and transparent component renders |
+| `blender/plates/` | Native 1080p RGB and transparent component renders |
 | [src](src/) | Rust layout, timing, waveform samples, chapter scheduling and validation |
 | [data](data/) | Shared timeline, shot paths, plant layout, electrical data and voice timing |
 | [motion](motion/) | HyperFrames title, Motion curves and C++ compositor |
-| [audio](audio/) | 58 speech takes, assembled voice, original score, effects and final mix |
+| `audio/` | 58 speech takes, assembled voice, original score, effects and final mix |
 | [production](production/) | Render, audio, subtitle, export and validation scripts |
-| [qa](qa/) | Frame and audio tests, manifests, render logs and visual samples |
+| `qa/` | Frame and audio tests, manifests, render logs and visual samples |
 
-See the [conformed storyboard](documentation/storyboard.md), [original storyboard](documentation/brief.txt), [cue sheet](documentation/cue_sheet.csv), [technical sources](documentation/technical_references.md), [credits](documentation/credits.md) and [production report](documentation/production_report.md).
+See the [conformed storyboard](documentation/storyboard.md), original storyboard (`documentation/brief.txt`), [cue sheet](documentation/cue_sheet.csv), [technical sources](documentation/technical_references.md), [credits](documentation/credits.md) and [production report](documentation/production_report.md).
 
 ## Rebuild in Linux
 

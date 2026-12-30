@@ -1,0 +1,136 @@
+{
+  "title": "The Deepest Point on Earth",
+  "creator": "Marzuki",
+  "shots": 33,
+  "chapters": 11,
+  "machine": {
+    "os": "Linux x86_64, KVM, AMD EPYC",
+    "onlineCores": 4,
+    "memoryGiB": 7.8,
+    "swapGiB": 4,
+    "initialAvailableMemoryGiB": 5.2,
+    "initialAvailableDiskGiB": 2.7,
+    "node": "22.23.3",
+    "python": "3.13.5",
+    "ffmpegAndFFprobe": "7.1.6",
+    "three": "0.187.0",
+    "chromium": "156.0.8078.159",
+    "WebGL2": true,
+    "browserRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "WebGPU": "API present. No adapter returned in the headless test.",
+    "hardwareAcceleration": "No /dev/dri or system Vulkan ICD found. Browser WebGL2 ran in software.",
+    "audioTools": "ONNX Runtime 1.32.0, NumPy, SciPy, FFmpeg, Sound"
+  },
+  "renderer": "Three.js parametric geometry and indexed mesh export. C++ CPU rasterizer with per-vertex material lighting, depth buffer, projected reflections and particle compositing. Native Cairo / FreeType type. libswscale Rec.709 conversion, streamed I420 into libx264.",
+  "internal3DResolution": [
+    960,
+    540
+  ],
+  "typographyAndOutputResolution": [
+    1920,
+    1080
+  ],
+  "animationSamplesPerSecond": 60,
+  "frameTime": "frameIndex / 60. Every frame is evaluated individually. No synthetic in-between frames.",
+  "rayTracing": "No hardware acceleration detected. No ray or path tracing used.",
+  "measurements": {
+    "smokeTest": "Three.js WebGL2, 960x540 via JPEG to FFmpeg, 60 frames in 2.25 seconds including encoding.",
+    "cpuSecondsForTenFramesIncludingStartupAndRawOutput": {
+      "10_surface": 0.48,
+      "40_fish": 0.53,
+      "110_jellyfish": 0.487,
+      "132_squid": 0.443,
+      "220_geology": 0.321,
+      "248_scale": 0.363,
+      "273_floor": 0.351
+    },
+    "testClip": "120 frames of animated squid at 1080p60, 5.925 seconds including veryfast encoding. Production uses superfast with two concurrent five-second streams.",
+    "timingBasis": "Sum of checkpointed wall-clock rendering passes, including revised segments. Excludes asset creation, audio, interrupted partial work after last checkpoint, delivery and final QA.",
+    "memoryBasis": "Maximum sampled resident set summed over Python coordinator and its active render and encoding workers. Excludes unrelated processes, file cache and separate audio or test jobs."
+  },
+  "sound": "NOVA is a blend of three Kokoro styles with timed inference. Four original instrumental Sound cues, procedural effects, narration-keyed music gain, FFmpeg mastering. One sentence changed to reflect approach to 10,000 m.",
+  "qualityAndLimitations": [
+    "Stylized 3D reconstruction. Surface, bathymetry, vehicle, organism behavior, pressure effects, tectonics and mountain relief are illustrative. Animal sightings and instrument values are simulated.",
+    "Native 1080p text over bilinear-upscaled 540p imagery. Close views can show faceting, fine edge shimmer and particle aliasing.",
+    "Raster materials approximate metal, glass, skin and organic transmission. Lighting uses normal response, rim and specular terms, analytic highlights, contact shading, projected wave reflections and screen-space light cones. No full PBR pipeline, dynamic shadow maps, physical lens blur or volumetric ray marching.",
+    "Analytic school paths, phase-offset appendage deformations, layered noise fields and LOD mesh reuse replace full fluid dynamics and physical creature simulations. Camera choreography uses eased perspective transforms. No GPU instancing or full shutter integration.",
+    "Embedded word emphasis uses model phoneme durations with interpolation for merged words. Synthetic narration uses timed pauses. Temperature telemetry is omitted.",
+    "Black introduction, darkness after lights-out near 01:35, short transition fades and stationary end typography are intentional."
+  ],
+  "recovery": "An interrupted initial pass ended after 22 verified segments. The restart inspected earlier files and rebuilt the affected fish shots before completing the remaining frames.",
+  "trailer": {
+    "seconds": 25,
+    "frames": 1500,
+    "width": 1920,
+    "height": 1080,
+    "frameRate": 60
+  },
+  "posterDimensions": [
+    1920,
+    1080
+  ],
+  "timingBasis": "Durations derived from actual render coordinator clocks, starting at the first full pass.",
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "start_time": "0.000000",
+    "duration": "300.000000",
+    "bit_rate": "9605243",
+    "nb_frames": "18000",
+    "displayTimestampsVerified": 18000,
+    "decodedFrames": 18000,
+    "fastStart": true,
+    "nearBlackIntervalsOver0.24s": [
+      [
+        0.0,
+        0.667
+      ],
+      [
+        96.183,
+        99.233
+      ],
+      [
+        144.683,
+        145.1
+      ]
+    ],
+    "identicalThumbnailIntervalsOver0.24s": [
+      [
+        0.017,
+        0.55
+      ],
+      [
+        96.217,
+        98.217
+      ]
+    ]
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "channel_layout": "stereo",
+    "start_time": "0.000000",
+    "duration": "300.000000",
+    "bit_rate": "199760",
+    "integrated_LUFS": -13.9,
+    "truePeak_dBTP": -1.2,
+    "subtitleGroups": 147,
+    "minimumNarrationRMSdBFS": -25.02,
+    "minimumMixNarrationCorrelationPerCue": 0.793,
+    "verified": "Decoded the AAC, checked signal and zero-lag narration correlation for every timed caption."
+  },
+  "verifiedSegments": 60,
+  "peakObservedRenderProcessTreeRSSBytes": 643588096,
+  "productionStorageBytes": 1157154024,
+  "availableBytes": 1560616960,
+  "renderSeconds": 385.98,
+  "finalFileBytes": 368167640
+}

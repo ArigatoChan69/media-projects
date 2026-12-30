@@ -1,4 +1,6 @@
-# Livestream Highlights Production Workspace
+# Opus 5.6 · Livestream highlights
+
+[Portfolio](../README.md) · [Five highlights](../LIBRARY.md#livestream-highlights) · [All downloads](https://github.com/ArigatoChan69/media-projects/releases/tag/opus-56-highlights-v1.0)
 
 Autonomous editorial production pipeline transforming the 111.7-minute YouTube livestream **Opus 5.6 Dumber or Dumb** (`farhanhelmycode`) into 5 polished, 1920×1080 60 FPS landscape short-form highlights using **Remotion**, **TypeScript**, **FFmpeg**, **faster-whisper-large-v3-turbo**, and **HyperFrames**.
 
