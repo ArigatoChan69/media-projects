@@ -1,0 +1,8 @@
+<!doctype html><html><head><style>
+@font-face{font-family:Title;src:url(assets/InterDisplay-Black.otf)}@font-face{font-family:Small;src:url(assets/InterDisplay-Bold.otf)}*{margin:0}body{background:#08171f}
+</style></head><body>
+<div id="economy" data-composition-id="economy" data-width="1080" data-height="1920" data-start="0" data-duration="110" data-fps="60"><canvas width="1080" height="1920" id="out"></canvas></div>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script>window.__timelines={economy:gsap.timeline({paused:true}).to({t:0},{t:110,duration:110,ease:'none'})}</script>
+<script type="module" src="scenes/film.mjs"></script>
+<script src="node_modules/hyperframes/dist/hyperframe.runtime.iife.js"></script></body></html>

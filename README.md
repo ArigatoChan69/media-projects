@@ -26,6 +26,7 @@ At 1,000 meters, the lights on ABYSS-01 go out. In the darkness, the first livin
 
 | Project | Edition | Explore |
 | --- | --- | --- |
+| [RM100 masih boleh beli apa?](malaysian-economy/) | 110-second Malay economic documentary | [Watch](https://github.com/ArigatoChan69/media-projects/releases/download/economy-v1.0/Malaysian_Economy_Final.mp4) · [Sources](malaysian-economy/exports/Economic_Research_Report.md) |
 | [20 liter, dua harga](malaysia-news-cinematic/) | 56-second Malay news short | [Watch](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia_News_Final.mp4) · [Sources](malaysia-news-cinematic/exports/Research_and_Sources.md) |
 | [From Sunlight to Your Smartphone](solar-energy-documentary/) | 5-minute Malay documentary | [Watch](LIBRARY.md#documentary) · [English captions](solar-energy-documentary/subtitles/english.srt) |
 | [Solar Timur](solar-timur-commercial/) | 45-second commercial, vertical cut and logo reveal | [Watch](LIBRARY.md#solar-timur) · [4K master](https://github.com/ArigatoChan69/media-projects/releases/download/archive-2026-12-20/SolarTimur_Commercial_4K_60FPS.mp4) |

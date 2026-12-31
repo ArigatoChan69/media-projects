@@ -1,17 +1,21 @@
 ---
 name: malaysia-news-cinematic
-description: Produce cinematic vertical Malaysian news explainers in the approved “20 liter, dua harga” style. Use for new Malay news shorts, requests to reuse the RON95 documentary look, or edits to this series.
+description: Produce cinematic vertical Malaysian news explainers in the approved “20 liter, dua harga” style. Use for Malay news shorts, data-led documentaries, economic explainers, or requests for the RON95 or RM100 episode style.
 ---
 
 # Malaysia News Cinematic
 
 Use the approved RON95 episode as the visual reference. Inspect [the 27-shot contact sheet](references/shot-sheet.jpg) in reading order. The final row ends after three images. The [editable reference episode](https://github.com/ArigatoChan69/media-projects/tree/main/malaysia-news-cinematic) contains the renderer, captions, audio workflow and timing. Work in a new episode folder. Retain the reference master.
 
+## Choose the format
+
+Preserve the same palette, typography, subtitle timing and sound across both formats. For a quick news short use the Episode 01 timings below. For a longer or analytical film, read [Episode 02 production notes](references/deep-dive.md) and inspect [its shot sheet](references/economy.jpg). Follow the requested duration and subject. For a supplied topic, research competing explanations within it and choose the question the evidence supports.
+
 ## Find the story
 
-For a latest-news request, check Asia/Kuala_Lumpur time and screen about ten candidates, prioritising 24 hours and expanding to 72 if needed. Give equal weight to freshness, public relevance, curiosity, visual potential and verification. Pick one, check the primary document against independent coverage, separate announcement and effective dates, and recheck before export. Record URLs, dates, calculations and limits. Never recycle the example prices as current facts.
+For an open-ended latest-news request, check Asia/Kuala_Lumpur time and screen about ten candidates, prioritising 24 hours and expanding to 72 if needed. Give equal weight to freshness, public relevance, curiosity, visual potential and verification. Pick one, check the primary document against independent coverage, separate announcement and effective dates, and recheck before export. Record URLs, dates, calculations and limits. Never recycle the example prices as current facts.
 
-## Direct the film
+## Short episode pacing and shared style
 
 - Open on a familiar physical detail and a question the audience can answer by the end. Reveal the news by 10 seconds, explain its mechanism by 23, uncover the key comparison by 38, and bring it home to an ordinary Malaysian before the payoff. In the reference, two receipts for equal litres resolve the opening question. Invent a fresh visual proof for each story.
 - Aim for 45–60 seconds and 20–30 purposeful shots. Alternate tactile macros, recognisably Malaysian places, human context, measured 3D comparisons and paper or instrument close-ups. Use motivated cuts and restrained wipes, with room to read totals. Keep diagrams proportional. Label reconstructions “Visual ilustrasi” and credit the primary source on screen.
@@ -22,4 +26,4 @@ For a latest-news request, check Asia/Kuala_Lumpur time and screen about ten can
 
 ## Deliver
 
-Render the film when requested. Use deterministic 60 fps motion, native portrait graphics, five-second recoverable segments and a low-resolution review first. Export captioned and clean H.264 High yuv420p MP4s at 15–25 Mbps with faststart and AAC 48 kHz. Check every shot, speech, captions, black frames, freezes, timestamps, duration, loudness and peaks. Include a vertical cover, script, caption with 4–6 hashtags, research, asset rights, QC report and editable project. Keep private generation state, credentials and build caches out of archives. Publish only when requested.
+Render the film when requested. Use deterministic 60 fps motion, native portrait graphics, five-second recoverable segments and a low-resolution review first. Export captioned and clean H.264 High yuv420p MP4s at 15–25 Mbps for shorts or 18–30 Mbps for deep dives with faststart and AAC 48 kHz. Check every shot, speech, captions, black frames, freezes, timestamps, duration, loudness and peaks. Include a vertical cover, script, caption with 4–6 hashtags, research, asset rights, QC report and editable project. Keep private generation state, credentials and build caches out of archives. Publish only when requested.

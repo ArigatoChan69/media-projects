@@ -2,6 +2,12 @@
 
 [Portfolio](README.md) · [Screening room](LIBRARY.md) · [Release inventory](RELEASES.tsv)
 
+## RM100 masih boleh beli apa?
+
+[Captioned film](https://github.com/ArigatoChan69/media-projects/releases/download/economy-v1.0/Malaysian_Economy_Final.mp4) · [Clean film](https://github.com/ArigatoChan69/media-projects/releases/download/economy-v1.0/Malaysian_Economy_Clean.mp4) · [Editable project](https://github.com/ArigatoChan69/media-projects/releases/download/economy-v1.0/Malaysian_Economy_Source.zip)
+
+Illustrative scenes and synthetic Malay narration. The included Meta MMS Malay speech model is licensed under CC BY-NC 4.0. Keep use noncommercial unless rights are cleared or the model and narration are replaced. · [Episode files](malaysian-economy/)
+
 ## 20 liter, dua harga
 
 [Captioned film](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia_News_Final.mp4) · [Clean film](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia_News_Clean.mp4) · [Editable project](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia-News-Cinematic.zip)

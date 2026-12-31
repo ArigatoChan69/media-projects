@@ -1,0 +1,316 @@
+indicator,period,value,unit,source
+CPI,2021-11,124.0,2010=100,C
+headline,2021-11,3.3,pct YoY,C
+cost100,2021-11,100.0,MYR for Nov 2021 RM100 basket,calc C
+power100,2021-11,100.0,Nov 2021 MYR,calc C
+CPI,2021-12,124.5,2010=100,C
+headline,2021-12,3.2,pct YoY,C
+cost100,2021-12,100.4,MYR for Nov 2021 RM100 basket,calc C
+power100,2021-12,99.6,Nov 2021 MYR,calc C
+CPI,2022-01,124.9,2010=100,C
+headline,2022-01,2.3,pct YoY,C
+cost100,2022-01,100.73,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-01,99.28,Nov 2021 MYR,calc C
+CPI,2022-02,125.2,2010=100,C
+headline,2022-02,2.2,pct YoY,C
+cost100,2022-02,100.97,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-02,99.04,Nov 2021 MYR,calc C
+CPI,2022-03,125.6,2010=100,C
+headline,2022-03,2.2,pct YoY,C
+cost100,2022-03,101.29,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-03,98.73,Nov 2021 MYR,calc C
+CPI,2022-04,125.9,2010=100,C
+headline,2022-04,2.3,pct YoY,C
+cost100,2022-04,101.53,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-04,98.49,Nov 2021 MYR,calc C
+CPI,2022-05,126.6,2010=100,C
+headline,2022-05,2.8,pct YoY,C
+cost100,2022-05,102.1,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-05,97.95,Nov 2021 MYR,calc C
+CPI,2022-06,127.4,2010=100,C
+headline,2022-06,3.4,pct YoY,C
+cost100,2022-06,102.74,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-06,97.33,Nov 2021 MYR,calc C
+CPI,2022-07,127.9,2010=100,C
+headline,2022-07,4.4,pct YoY,C
+cost100,2022-07,103.15,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-07,96.95,Nov 2021 MYR,calc C
+CPI,2022-08,128.2,2010=100,C
+headline,2022-08,4.7,pct YoY,C
+cost100,2022-08,103.39,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-08,96.72,Nov 2021 MYR,calc C
+CPI,2022-09,128.3,2010=100,C
+headline,2022-09,4.5,pct YoY,C
+cost100,2022-09,103.47,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-09,96.65,Nov 2021 MYR,calc C
+CPI,2022-10,128.6,2010=100,C
+headline,2022-10,4.0,pct YoY,C
+cost100,2022-10,103.71,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-10,96.42,Nov 2021 MYR,calc C
+CPI,2022-11,129.0,2010=100,C
+headline,2022-11,4.0,pct YoY,C
+cost100,2022-11,104.03,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-11,96.12,Nov 2021 MYR,calc C
+CPI,2022-12,129.2,2010=100,C
+headline,2022-12,3.8,pct YoY,C
+cost100,2022-12,104.19,MYR for Nov 2021 RM100 basket,calc C
+power100,2022-12,95.98,Nov 2021 MYR,calc C
+CPI,2023-01,129.5,2010=100,C
+headline,2023-01,3.7,pct YoY,C
+cost100,2023-01,104.44,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-01,95.75,Nov 2021 MYR,calc C
+CPI,2023-02,129.8,2010=100,C
+headline,2023-02,3.7,pct YoY,C
+cost100,2023-02,104.68,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-02,95.53,Nov 2021 MYR,calc C
+CPI,2023-03,129.9,2010=100,C
+headline,2023-03,3.4,pct YoY,C
+cost100,2023-03,104.76,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-03,95.46,Nov 2021 MYR,calc C
+CPI,2023-04,130.0,2010=100,C
+headline,2023-04,3.3,pct YoY,C
+cost100,2023-04,104.84,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-04,95.38,Nov 2021 MYR,calc C
+CPI,2023-05,130.2,2010=100,C
+headline,2023-05,2.8,pct YoY,C
+cost100,2023-05,105.0,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-05,95.24,Nov 2021 MYR,calc C
+CPI,2023-06,130.4,2010=100,C
+headline,2023-06,2.4,pct YoY,C
+cost100,2023-06,105.16,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-06,95.09,Nov 2021 MYR,calc C
+CPI,2023-07,130.5,2010=100,C
+headline,2023-07,2.0,pct YoY,C
+cost100,2023-07,105.24,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-07,95.02,Nov 2021 MYR,calc C
+CPI,2023-08,130.7,2010=100,C
+headline,2023-08,2.0,pct YoY,C
+cost100,2023-08,105.4,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-08,94.87,Nov 2021 MYR,calc C
+CPI,2023-09,130.8,2010=100,C
+headline,2023-09,1.9,pct YoY,C
+cost100,2023-09,105.48,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-09,94.8,Nov 2021 MYR,calc C
+CPI,2023-10,130.9,2010=100,C
+headline,2023-10,1.8,pct YoY,C
+cost100,2023-10,105.56,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-10,94.73,Nov 2021 MYR,calc C
+CPI,2023-11,130.9,2010=100,C
+headline,2023-11,1.5,pct YoY,C
+cost100,2023-11,105.56,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-11,94.73,Nov 2021 MYR,calc C
+CPI,2023-12,131.2,2010=100,C
+headline,2023-12,1.5,pct YoY,C
+cost100,2023-12,105.81,MYR for Nov 2021 RM100 basket,calc C
+power100,2023-12,94.51,Nov 2021 MYR,calc C
+CPI,2024-01,131.4,2010=100,C
+headline,2024-01,1.5,pct YoY,C
+cost100,2024-01,105.97,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-01,94.37,Nov 2021 MYR,calc C
+CPI,2024-02,132.1,2010=100,C
+headline,2024-02,1.8,pct YoY,C
+cost100,2024-02,106.53,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-02,93.87,Nov 2021 MYR,calc C
+CPI,2024-03,132.2,2010=100,C
+headline,2024-03,1.8,pct YoY,C
+cost100,2024-03,106.61,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-03,93.8,Nov 2021 MYR,calc C
+CPI,2024-04,132.4,2010=100,C
+headline,2024-04,1.8,pct YoY,C
+cost100,2024-04,106.77,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-04,93.66,Nov 2021 MYR,calc C
+CPI,2024-05,132.8,2010=100,C
+headline,2024-05,2.0,pct YoY,C
+cost100,2024-05,107.1,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-05,93.37,Nov 2021 MYR,calc C
+CPI,2024-06,133.0,2010=100,C
+headline,2024-06,2.0,pct YoY,C
+cost100,2024-06,107.26,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-06,93.23,Nov 2021 MYR,calc C
+CPI,2024-07,133.1,2010=100,C
+headline,2024-07,2.0,pct YoY,C
+cost100,2024-07,107.34,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-07,93.16,Nov 2021 MYR,calc C
+CPI,2024-08,133.2,2010=100,C
+headline,2024-08,1.9,pct YoY,C
+cost100,2024-08,107.42,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-08,93.09,Nov 2021 MYR,calc C
+CPI,2024-09,133.2,2010=100,C
+headline,2024-09,1.8,pct YoY,C
+cost100,2024-09,107.42,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-09,93.09,Nov 2021 MYR,calc C
+CPI,2024-10,133.4,2010=100,C
+headline,2024-10,1.9,pct YoY,C
+cost100,2024-10,107.58,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-10,92.95,Nov 2021 MYR,calc C
+CPI,2024-11,133.3,2010=100,C
+headline,2024-11,1.8,pct YoY,C
+cost100,2024-11,107.5,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-11,93.02,Nov 2021 MYR,calc C
+CPI,2024-12,133.4,2010=100,C
+headline,2024-12,1.7,pct YoY,C
+cost100,2024-12,107.58,MYR for Nov 2021 RM100 basket,calc C
+power100,2024-12,92.95,Nov 2021 MYR,calc C
+CPI,2025-01,133.6,2010=100,C
+headline,2025-01,1.7,pct YoY,C
+cost100,2025-01,107.74,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-01,92.81,Nov 2021 MYR,calc C
+CPI,2025-02,134.1,2010=100,C
+headline,2025-02,1.5,pct YoY,C
+cost100,2025-02,108.15,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-02,92.47,Nov 2021 MYR,calc C
+CPI,2025-03,134.1,2010=100,C
+headline,2025-03,1.4,pct YoY,C
+cost100,2025-03,108.15,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-03,92.47,Nov 2021 MYR,calc C
+CPI,2025-04,134.3,2010=100,C
+headline,2025-04,1.4,pct YoY,C
+cost100,2025-04,108.31,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-04,92.33,Nov 2021 MYR,calc C
+CPI,2025-05,134.4,2010=100,C
+headline,2025-05,1.2,pct YoY,C
+cost100,2025-05,108.39,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-05,92.26,Nov 2021 MYR,calc C
+CPI,2025-06,134.5,2010=100,C
+headline,2025-06,1.1,pct YoY,C
+cost100,2025-06,108.47,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-06,92.19,Nov 2021 MYR,calc C
+CPI,2025-07,134.7,2010=100,C
+headline,2025-07,1.2,pct YoY,C
+cost100,2025-07,108.63,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-07,92.06,Nov 2021 MYR,calc C
+CPI,2025-08,134.9,2010=100,C
+headline,2025-08,1.3,pct YoY,C
+cost100,2025-08,108.79,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-08,91.92,Nov 2021 MYR,calc C
+CPI,2025-09,135.2,2010=100,C
+headline,2025-09,1.5,pct YoY,C
+cost100,2025-09,109.03,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-09,91.72,Nov 2021 MYR,calc C
+CPI,2025-10,135.1,2010=100,C
+headline,2025-10,1.3,pct YoY,C
+cost100,2025-10,108.95,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-10,91.78,Nov 2021 MYR,calc C
+CPI,2025-11,135.1,2010=100,C
+headline,2025-11,1.4,pct YoY,C
+cost100,2025-11,108.95,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-11,91.78,Nov 2021 MYR,calc C
+CPI,2025-12,135.5,2010=100,C
+headline,2025-12,1.6,pct YoY,C
+cost100,2025-12,109.27,MYR for Nov 2021 RM100 basket,calc C
+power100,2025-12,91.51,Nov 2021 MYR,calc C
+CPI,2026-01,135.7,2010=100,C
+headline,2026-01,1.6,pct YoY,C
+cost100,2026-01,109.44,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-01,91.38,Nov 2021 MYR,calc C
+CPI,2026-02,136.0,2010=100,C
+headline,2026-02,1.4,pct YoY,C
+cost100,2026-02,109.68,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-02,91.18,Nov 2021 MYR,calc C
+CPI,2026-03,136.4,2010=100,C
+headline,2026-03,1.7,pct YoY,C
+cost100,2026-03,110.0,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-03,90.91,Nov 2021 MYR,calc C
+CPI,2026-04,136.9,2010=100,C
+headline,2026-04,1.9,pct YoY,C
+cost100,2026-04,110.4,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-04,90.58,Nov 2021 MYR,calc C
+CPI,2026-05,137.1,2010=100,C
+headline,2026-05,2.0,pct YoY,C
+cost100,2026-05,110.56,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-05,90.44,Nov 2021 MYR,calc C
+CPI,2026-06,137.1,2010=100,C
+headline,2026-06,1.9,pct YoY,C
+cost100,2026-06,110.56,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-06,90.44,Nov 2021 MYR,calc C
+CPI,2026-07,137.1,2010=100,C
+headline,2026-07,1.8,pct YoY,C
+cost100,2026-07,110.56,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-07,90.44,Nov 2021 MYR,calc C
+CPI,2026-08,137.5,2010=100,C
+headline,2026-08,1.9,pct YoY,C
+cost100,2026-08,110.89,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-08,90.18,Nov 2021 MYR,calc C
+CPI,2026-09,137.6,2010=100,C
+headline,2026-09,1.8,pct YoY,C
+cost100,2026-09,110.97,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-09,90.12,Nov 2021 MYR,calc C
+CPI,2026-10,137.7,2010=100,C
+headline,2026-10,1.9,pct YoY,C
+cost100,2026-10,111.05,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-10,90.05,Nov 2021 MYR,calc C
+CPI,2026-11,137.6,2010=100,C
+headline,2026-11,1.9,pct YoY,C
+cost100,2026-11,110.97,MYR for Nov 2021 RM100 basket,calc C
+power100,2026-11,90.12,Nov 2021 MYR,calc C
+real GDP,2021-01,-0.2,pct YoY quarter starting,G
+real GDP,2021-04,16.3,pct YoY quarter starting,G
+real GDP,2021-07,-4.2,pct YoY quarter starting,G
+real GDP,2021-10,3.5,pct YoY quarter starting,G
+real GDP,2022-01,5.1,pct YoY quarter starting,G
+real GDP,2022-04,9.2,pct YoY quarter starting,G
+real GDP,2022-07,14.6,pct YoY quarter starting,G
+real GDP,2022-10,7.4,pct YoY quarter starting,G
+real GDP,2023-01,5.7,pct YoY quarter starting,G
+real GDP,2023-04,2.7,pct YoY quarter starting,G
+real GDP,2023-07,3.1,pct YoY quarter starting,G
+real GDP,2023-10,2.9,pct YoY quarter starting,G
+real GDP,2024-01,4.2,pct YoY quarter starting,G
+real GDP,2024-04,6.0,pct YoY quarter starting,G
+real GDP,2024-07,5.5,pct YoY quarter starting,G
+real GDP,2024-10,5.0,pct YoY quarter starting,G
+real GDP,2025-01,4.4,pct YoY quarter starting,G
+real GDP,2025-04,4.6,pct YoY quarter starting,G
+real GDP,2025-07,5.3,pct YoY quarter starting,G
+real GDP,2025-10,6.2,pct YoY quarter starting,G
+real GDP,2026-01,5.4,pct YoY quarter starting,G
+real GDP,2026-04,6.0,pct YoY quarter starting,G
+real GDP,2026-07,5.5,pct YoY quarter starting,G
+fixed investment,2026Q3,8.1,pct YoY,G
+private consumption,2026Q3,4.3,pct YoY,G
+food and beverages,2026-11,1.8,pct YoY,C
+housing and utilities,2026-11,2.4,pct YoY,C
+transport,2026-11,3.0,pct YoY,C
+formal citizen median wage,2026-06,3000,MYR/month,W
+formal citizen median wage growth,2026-06,4.8,pct YoY,W
+approx real median growth,2026-06,2.85,pct YoY,calc W C
+nominal GDP,2026Q3,578.7,MYR bn,G
+real GDP SA,2026Q3,1.5,pct QoQ,G
+manufacturing,2026Q3,7.7,pct YoY,G
+core inflation,2026-11,1.6,pct YoY,C
+unemployment,2026-10,3.0,pct,L
+output per hour,2026Q3,4.4,pct YoY,P
+FDI net inflows,2026Q3,14.3,MYR bn,F
+OPR,2026-11-05,2.75,pct,B
+household debt,2026-06,83.2,pct GDP,H
+federal debt,2026-06,63.1,pct GDP,H
+fiscal deficit estimate,2026,3.6,pct GDP,H
+GDP per capita,2025,13139.50,current USD,U
+Gini,2024,0.390,ratio,I
+goods exports,2026-11,236.89,MYR bn,T
+goods trade,2026-11,431.81,MYR bn,T
+approved investments,2026 Jan-Sep,350.4,MYR bn,A
+formal median June levels,2022-06,2478,MYR/month,W
+formal employees,2022-06,6495500,individuals,W
+June wage in June 2022 prices,2022-06,2478.0,June 2022 MYR,calc W C
+formal median June levels,2023-06,2600,MYR/month,W
+formal employees,2023-06,6599800,individuals,W
+June wage in June 2022 prices,2023-06,2540.18,June 2022 MYR,calc W C
+formal median June levels,2024-06,2745,MYR/month,W
+formal employees,2024-06,6731000,individuals,W
+June wage in June 2022 prices,2024-06,2629.42,June 2022 MYR,calc W C
+formal median June levels,2025-06,2864,MYR/month,W
+formal employees,2025-06,6969700,individuals,W
+June wage in June 2022 prices,2025-06,2712.81,June 2022 MYR,calc W C
+formal median June levels,2026-06,3000,MYR/month,W
+formal employees,2026-06,7196639,individuals,W
+June wage in June 2022 prices,2026-06,2787.75,June 2022 MYR,calc W C
+federal expenditure revised estimate,2026,444.1,MYR bn,H
+goods imports,2026-11,194.92,MYR bn,T
+trade surplus,2026-11,41.97,MYR bn,T
+FX bid,2026-12-31 08:00 MYT,4.165,MYR/USD,X
+FX ask,2026-12-31 08:00 MYT,4.176,MYR/USD,X
+Gini,2022,0.404,ratio,I
+real median from levels,2026-06,2.76,pct YoY,calc W C
+RON95 unsubsidised,2026-12-31 to 2027-01-06,3.37,MYR/L,E
+RON95 subsidy eligible,2026-12-31 to 2027-01-06,1.38,MYR/L,E

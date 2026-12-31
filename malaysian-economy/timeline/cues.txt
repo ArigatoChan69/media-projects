@@ -1,0 +1,73 @@
+113.912
+0 0.16 Seratus ringgit hari ini,
+1 1.37 masih boleh beli sebanyak dulu?
+2 3.1 Cuba kita undur
+3 3.99 lima tahun.
+4 5.3 Sebelum itu, mari
+5 6.73 lihat ekonomi Malaysia sekarang.
+6 8.99 Pada suku ketiga
+7 10.32 tahun dua ribu dua puluh enam,
+8 12.82 ekonomi kita berkembang
+9 14.0 lima perpuluhan lima peratus
+10 15.45 berbanding setahun sebelumnya.
+11 17.93 Antara penyumbangnya, pelaburan
+12 19.75 dan perbelanjaan isi rumah.
+13 21.97 Tapi bila pengeluaran negara bertambah,
+14 23.9 gaji kita belum tentu
+15 25.36 naik sama banyak.
+16 26.4 Mari lihat harga pula.
+17 28.07 Pada bulan November,
+18 29.39 kadar inflasi tahunan
+19 30.55 ialah satu perpuluhan sembilan peratus.
+20 32.87 Maknanya secara purata,
+21 34.14 harga masih lebih tinggi
+22 35.7 daripada November tahun lepas.
+23 37.7 Macam mana pula kalau
+24 38.96 kita bandingkan dengan
+25 40.11 lima tahun lepas?
+26 41.43 Bayangkan satu bakul
+27 42.55 barangan dan perkhidmatan
+28 43.76 bernilai seratus ringgit
+29 44.92 pada November dua ribu
+30 46.24 dua puluh satu.
+31 47.68 Ikut indeks harga pengguna,
+32 49.34 kos bakul itu sekarang
+33 50.66 hampir seratus sebelas ringgit.
+34 52.42 Kalau bajet kita kekal
+35 53.93 seratus ringgit,
+36 54.77 kuasa belinya tinggal
+37 55.79 kira-kira sembilan puluh ringgit
+38 57.57 pada nilai lima tahun lepas.
+39 59.34 Tapi ada satu lagi
+40 60.46 bahagian cerita ini.
+41 61.95 Apa jadi pada gaji?
+42 63.31 Kita padankan gaji dan harga
+43 65.08 untuk bulan yang sama.
+44 66.42 Pada bulan Jun,
+45 67.19 gaji penengah pekerja formal
+46 68.79 warganegara Malaysia mencecah
+47 71.0 tiga ribu ringgit sebulan.
+48 72.83 Naik empat perpuluhan lapan peratus
+49 74.56 berbanding setahun sebelumnya.
+50 76.52 Dalam tempoh yang sama,
+51 77.66 harga naik satu perpuluhan
+52 79.25 sembilan peratus.
+53 80.54 Selepas ambil kira inflasi,
+54 82.09 kuasa beli gaji penengah
+55 83.32 naik hampir tiga peratus.
+56 84.97 Adakah semua orang
+57 86.07 dapat kenaikan itu?
+58 87.5 Tak semestinya.
+59 88.62 Angka penengah boleh berubah
+60 90.01 bila kumpulan pekerja berubah.
+61 91.99 Lagipun, kalau sewa rumah
+62 93.52 makan separuh gaji anda,
+63 94.81 kenaikan sewa lebih terasa.
+64 96.53 Jadi, seratus ringgit memang
+65 97.94 beli kurang daripada dulu.
+66 99.44 Tapi untuk tahu sama ada
+67 100.88 hidup kita makin selesa,
+68 103.02 lihat dua perkara.
+69 104.41 Berapa banyak pendapatan kita naik,
+70 106.54 dan berapa banyak kos
+71 107.68 hidup kita sendiri berubah?
