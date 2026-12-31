@@ -2,6 +2,12 @@
 
 [Portfolio](README.md)  ·  [Downloads](DOWNLOADS.md)  ·  [All releases](https://github.com/ArigatoChan69/media-projects/releases)
 
+## 20 liter, dua harga
+
+Two drivers fill up with 20 litres of RON95. Why can their receipts differ by RM27.60? This Malay short compares the unsubsidised price with BUDI95 for eligible drivers who have enough quota, using the rates in effect from 31 December 2026 to 6 January 2027.
+
+[Captioned film](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia_News_Final.mp4) · [Clean film](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia_News_Clean.mp4) · [Editable project](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia-News-Cinematic.zip) · [Episode files](malaysia-news-cinematic/)
+
 ## The Deepest Point on Earth
 
 [![ABYSS-01 at sunrise](the-deepest-point-on-earth/output/Thumbnail.png)](the-deepest-point-on-earth/)

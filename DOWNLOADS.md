@@ -2,6 +2,12 @@
 
 [Portfolio](README.md) · [Screening room](LIBRARY.md) · [Release inventory](RELEASES.tsv)
 
+## 20 liter, dua harga
+
+[Captioned film](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia_News_Final.mp4) · [Clean film](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia_News_Clean.mp4) · [Editable project](https://github.com/ArigatoChan69/media-projects/releases/download/ron95-v1.0/Malaysia-News-Cinematic.zip)
+
+Illustrative scenes and synthetic Malay narration. The included Meta MMS Malay speech model is licensed under CC BY-NC 4.0. Keep use noncommercial unless rights are cleared or the model and narration are replaced. · [Episode files](malaysia-news-cinematic/)
+
 ## The Deepest Point on Earth
 
 [Film · 368 MB](https://github.com/ArigatoChan69/media-projects/releases/download/challenger-deep-v1.0/The-Deepest-Point-On-Earth.mp4) · [Trailer · 26 MB](https://github.com/ArigatoChan69/media-projects/releases/download/challenger-deep-v1.0/Trailer.mp4) · [Source and recordings · 65 MB](https://github.com/ArigatoChan69/media-projects/releases/download/challenger-deep-v1.0/Production-Source.zip) · [All ten files](https://github.com/ArigatoChan69/media-projects/releases/tag/challenger-deep-v1.0)
